@@ -37,6 +37,9 @@ nav a:hover{text-decoration:underline}
 .hero{padding-top:clamp(20px,3vw,40px);padding-bottom:0}
 .hero h1{font-size:clamp(44px,7vw,84px);margin-bottom:16px}
 .hero .lede{font-size:clamp(18px,2vw,21px);max-width:44ch;color:#d8d2f5}
+.intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center}
+.me-photo{width:clamp(120px,15vw,190px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid rgba(243,240,255,.85)}
+@media(max-width:600px){.intro{grid-template-columns:minmax(0,1fr)}.me-photo{width:120px}}
 .fig{position:relative;height:clamp(240px,34vw,400px);margin-top:12px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .cap{position:absolute;right:0;bottom:22px;max-width:30ch;font-size:14px;color:#cfc8f0;text-align:right}
@@ -83,6 +86,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <meta property="og:description" content="Anita Gregory, PhD — researcher and educator studying cultural loneliness, cross-cultural communication, and the experience of American expatriates.">
 <meta property="og:url" content="https://anitagregory.com/">
 <meta property="og:image" content="https://anitagregory.com/assets/social.png">
+<link rel="preload" as="image" href="/assets/headshot.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -99,8 +103,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <header class="jacket band hero" id="top">
   <div class="wrap">
+    <div class="intro">
+    <img class="me-photo" src="/assets/headshot.jpg" width="800" height="800" alt="Anita Gregory">
+    <div>
     <h1>Anita Gregory, PhD</h1>
     <p class="lede">I study cultural loneliness: the isolation of being the one who always has to translate yourself. My work draws on years of teaching and living across cultures, and on qualitative research with American expatriates.</p>
+    </div>
+    </div>
     <div class="fig">
       <svg id="pic" role="img" aria-label="Two overlapping circles of unequal size. Small coral marks flow mostly from the smaller circle into the larger one, with only a few flowing back."></svg>
       <p class="cap">Two cultures meeting. Most of the <b>interpretive work</b> flows one way.</p>
