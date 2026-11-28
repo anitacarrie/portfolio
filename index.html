@@ -62,6 +62,13 @@ ul.courses li{break-inside:avoid;margin-bottom:6px}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
 .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .contact .addr{font-family:Newsreader,Georgia,serif;font-size:clamp(22px,3vw,30px);overflow-wrap:anywhere}
+.signup{display:grid;gap:8px;align-content:center}
+.signup label{font-weight:600}
+.signup-row{display:flex;flex-wrap:wrap;gap:10px}
+.signup input{flex:1 1 14em;min-height:48px;padding:0 14px;font:inherit;font-size:16px;border-radius:99px;border:1.5px solid #cfc8f0;background:#fff;color:#1c1a24}
+.signup input:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.jacket .signup .btn{background:var(--coral);color:#1c1a24}
+.jacket .signup .note{color:#cfc8f0}
 footer{font-size:14px;color:#cfc8f0}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .note{font-size:13px;color:var(--soft);margin-top:10px}
@@ -78,6 +85,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <a href="#teaching">Teaching</a>
   <a href="/writing/">Writing</a>
   <a href="#cv">CV</a>
+  <a href="#updates">Subscribe</a>
   <a href="#contact">Contact</a>
 </nav>
 
@@ -167,6 +175,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <p><b>Teaching since 2009</b>, in the US and abroad</p>
       <p><b>Research</b>: cultural loneliness, expatriate experience, cross-cultural communication</p>
     </div>
+  </div>
+</section>
+
+<section class="band jacket" id="updates">
+  <div class="wrap grid2">
+    <div>
+      <h2>Get occasional updates</h2>
+      <p style="color:#d8d2f5">New writing on cultural loneliness and cross-cultural communication, plus practical guides for students. A few times a year, never more than that.</p>
+    </div>
+    <form class="signup" action="https://app.kit.com/forms/10256160/subscriptions" method="post">
+  <label for="su-email">Email address</label>
+  <div class="signup-row"><input id="su-email" name="email_address" type="email" required autocomplete="email" placeholder="you@example.com"><button class="btn" type="submit">Subscribe</button></div>
+  <p class="note">A few emails a year. Unsubscribe anytime.</p>
+</form>
   </div>
 </section>
 

@@ -37,3 +37,14 @@ details.toggle[open] summary{border-bottom:1px solid var(--line)}
 footer{background:var(--jacket);color:#cfc8f0;font-size:14px;padding:28px max(5vw,16px)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 footer a{color:#cfc8f0}
+.jacket{background:var(--jacket);color:var(--jink)}
+.signup-band{padding:clamp(28px,5vw,56px) max(5vw,16px)}
+.signup-band h2{margin-top:0;color:var(--jink)}
+.signup{display:grid;gap:8px}
+.signup label{font-weight:600}
+.signup-row{display:flex;flex-wrap:wrap;gap:10px}
+.signup input{flex:1 1 14em;min-height:48px;padding:0 14px;font:inherit;font-size:16px;border-radius:99px;border:1.5px solid #cfc8f0;background:#fff;color:#1c1a24}
+.signup input:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;border:0;font:inherit;font-weight:600;cursor:pointer;background:var(--coral);color:#1c1a24}
+.note{font-size:14px;color:#cfc8f0;margin:0}
+footer{border-top:1px solid rgba(255,255,255,.12)}
