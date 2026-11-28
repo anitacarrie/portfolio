@@ -97,10 +97,12 @@ def page(title, body, desc='', signup=True):
 '''
 
 def fmt_date(p):
-    d = (p.get('published_at') or '')[:10]
-    if not d: return '', ''
+    raw = p.get('published_at') or ''
+    if not raw: return '', ''
     import datetime
-    dt = datetime.date.fromisoformat(d)
+    from zoneinfo import ZoneInfo
+    dt = datetime.datetime.fromisoformat(raw.replace('Z', '+00:00')).astimezone(ZoneInfo('America/New_York')).date()
+    d = dt.isoformat()
     return d, dt.strftime('%b %-d, %Y')
 
 def crumbs(slug):
