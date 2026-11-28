@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anitagregory.com/sitemap.xml
