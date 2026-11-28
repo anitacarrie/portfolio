@@ -76,7 +76,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <a class="me" href="#top">Anita Gregory, PhD</a>
   <a href="#research">Research</a>
   <a href="#teaching">Teaching</a>
-  <a href="#writing">Writing</a>
+  <a href="/writing/">Writing</a>
   <a href="#cv">CV</a>
   <a href="#contact">Contact</a>
 </nav>
@@ -107,7 +107,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <span class="tag">Dissertation</span>
         <h3>Loneliness among American expatriates</h3>
         <p>My dissertation is a qualitative study of how Americans living abroad experience loneliness and how they make sense of it. All participants are protected by pseudonyms and regional anonymization.</p>
-        <p>PhD in Global Leadership and Change, 2026.</p>
+        <p>PhD in Global Leadership and Change, Tiffin University, 2026.</p>
       </div>
     </div>
     <div class="cols3">
@@ -123,7 +123,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div>
       <h2>Teaching</h2>
       <p>I have taught English and related subjects in the United States and abroad since 2009. My classes focus on writing that works in the real world: clear, purposeful and aimed at a specific reader.</p>
-      <p>I teach courses in:</p>
+      <p>Courses I have taught include:</p>
       <ul class="courses">
         <li>Technical writing</li>
         <li>Composition</li>
@@ -136,9 +136,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       </ul>
     </div>
     <ul class="inst">
-      <li><b>Central Ohio Technical College</b><span>Technical Writing (ENGL-208), Composition</span></li>
-      <li><b>Western Governors University</b><span>Instruction and course support</span></li>
-      <li><b>Tiffin University</b><span>English and communications</span></li>
+      <li><b>Western Governors University</b><span>Full-time faculty</span></li>
+      <li><b>Central Ohio Technical College</b><span>Part-time faculty: Technical Writing (ENGL-208), Composition</span></li>
     </ul>
   </div>
 </section>
@@ -146,11 +145,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="band" id="writing">
   <div class="wrap">
     <h2>Writing for students</h2>
-    <p>Short, practical guides to college writing, plus open-source course materials I am building for my students and for anyone teaching writing.</p>
+    <p>Short, practical guides to college writing, plus free open textbooks: anthologies of British and American literature and an introduction to global leadership.</p>
     <ul class="posts" id="posts"></ul>
     <div class="row">
-      <a class="btn" href="https://anitagregory.ghost.io/">Read all posts</a>
-      <a class="btn ghost" href="https://anitagregory.ghost.io/">Open textbooks</a>
+      <a class="btn" href="/writing/">Read all posts</a>
+      <a class="btn ghost" href="/open-textbooks/">Open textbooks</a>
     </div>
   </div>
 </section>
@@ -164,7 +163,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     </div>
     <div class="panel">
       <span class="tag">At a glance</span>
-      <p><b>PhD</b>, Global Leadership and Change, 2026</p>
+      <p><b>PhD</b>, Global Leadership and Change, Tiffin University, 2026</p>
       <p><b>Teaching since 2009</b>, in the US and abroad</p>
       <p><b>Research</b>: cultural loneliness, expatriate experience, cross-cultural communication</p>
     </div>
@@ -189,15 +188,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <script>
 {
   const posts=[
-    ["Adjusting to Writing for College","2024-07-17","Jul 17, 2024"],
-    ["Do We Have to Avoid Contractions in Academic Writing?","2024-07-17","Jul 17, 2024"],
-    ["An Introduction to Comma Splices and How to Correct Them","2024-07-14","Jul 14, 2024"],
-    ["How to School: What I Wish I Knew, and What I Tell My Students","2022-04-29","Apr 29, 2022"],
-    ["What Studying Looks Like","2022-04-24","Apr 24, 2022"],
-    ["So You Aren't Fluent: Four Reasons You Didn't Waste Your Time Learning That Language","2022-04-16","Apr 16, 2022"]
+    ["Adjusting to Writing for College","2024-07-17","Jul 17, 2024","adjusting-to-writing-for-college"],
+    ["Do We Have to Avoid Contractions in Academic Writing?","2024-07-17","Jul 17, 2024","do-we-have-to-avoid-contractions-in-academic-writing"],
+    ["An Introduction to Comma Splices and How to Correct Them","2024-07-14","Jul 14, 2024","an-introduction-to-comma-splices-and-how-to-correct-them"],
+    ["How to School: What I Wish I Knew, and What I Tell My Students","2022-04-29","Apr 29, 2022","how-to-school"],
+    ["What Studying Looks Like","2022-04-24","Apr 24, 2022","what-studying-looks-like"],
+    ["So You Aren't Fluent: Four Reasons You Didn't Waste Your Time Learning That Language","2022-04-16","Apr 16, 2022","so-you-arent-fluent"]
   ];
   const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  document.getElementById('posts').innerHTML=posts.map(p=>`<li><a href="https://anitagregory.ghost.io/">${esc(p[0])}</a><time datetime="${p[1]}">${p[2]}</time></li>`).join('');
+  document.getElementById('posts').innerHTML=posts.map(p=>`<li><a href="/${esc(p[3])}/">${esc(p[0])}</a><time datetime="${p[1]}">${p[2]}</time></li>`).join('');
 
   const s=document.getElementById('pic');
   const still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
