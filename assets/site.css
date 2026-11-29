@@ -50,3 +50,6 @@ footer a{color:#cfc8f0}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;border:0;font:inherit;font-weight:600;cursor:pointer;background:var(--coral);color:#1c1a24}
 .note{font-size:14px;color:#cfc8f0;margin:0}
 footer{border-top:1px solid rgba(255,255,255,.12)}
+.callout{align-items:flex-start;gap:14px}
+.callout .kg-callout-emoji{flex:none;font-size:22px;line-height:1.4}
+.callout .kg-callout-text{flex:1;min-width:0}
