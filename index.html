@@ -219,7 +219,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h2>Get in touch</h2>
     <p>I welcome conversations about research collaboration, speaking, guest lectures and teaching.</p>
     <ul class="reach">
-      <li><span>Email</span><a href="mailto:anita@anitagregory.com">anita@anitagregory.com</a></li>
+      <li><span>Email</span><a id="em" data-u="anita" data-d="anitagregory.com" href="/#contact">anita [at] anitagregory [dot] com</a></li>
       <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/anitagregory">linkedin.com/in/anitagregory</a></li>
     </ul>
   </div>
@@ -243,6 +243,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     ["So You Aren't Fluent: Four Reasons You Didn't Waste Your Time Learning That Language","2022-04-16","Apr 16, 2022","so-you-arent-fluent"]
   ];
   const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const em=document.getElementById('em');
+  if(em){const addr=em.dataset.u+String.fromCharCode(64)+em.dataset.d;em.textContent=addr;em.href='mai'+'lto:'+addr;}
   document.getElementById('posts').innerHTML=posts.map(p=>`<li><a href="/${esc(p[3])}/">${esc(p[0])}</a><time datetime="${p[1]}">${p[2]}</time></li>`).join('');
 
   const s=document.getElementById('pic');
