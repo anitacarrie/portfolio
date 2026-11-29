@@ -58,3 +58,5 @@ footer{border-top:1px solid rgba(255,255,255,.12)}
 .license>a{flex:none;line-height:0}
 .license img{flex:none;width:88px!important;height:31px!important;max-width:none;margin:3px 0 0!important}.license p{margin:0}
 @media (prefers-color-scheme:dark){.license{border-color:#3a3350;color:#b9b3cc}}
+.rights{border-top:1px solid #ddd6f3;margin-top:3em;padding-top:1.2em;font-size:.85rem;color:#5b5670}
+@media (prefers-color-scheme:dark){.rights{border-color:#3a3350;color:#b9b3cc}}
