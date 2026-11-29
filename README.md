@@ -11,3 +11,4 @@ The earlier WGU course portfolio is preserved on the `wgu-course-project` branch
 - `_tools/build.py <ghost-export-dir> <site-dir>` regenerated the migrated Ghost pages (one-time; the export is not in this repo because it contains subscriber emails).
 - `_tools/assets.py` makes the favicon, social preview image, sitemap and robots.txt, and adds icon/share tags to any page missing them. Re-run it after adding pages.
 - New posts: add `/<slug>/index.html` using an existing post as the template, add it to `/writing/` and the homepage list, then run `_tools/assets.py`.
+- `_tools/card.py "Quote" out.png ["Kicker"] ["Subtitle"]` makes a 1080x1350 LinkedIn quote card in the site's style. Needs `npm install @fontsource/newsreader @fontsource/inter` in the working folder and Playwright with Chrome.
