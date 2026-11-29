@@ -53,3 +53,4 @@ footer{border-top:1px solid rgba(255,255,255,.12)}
 .callout{align-items:flex-start;gap:14px}
 .callout .kg-callout-emoji{flex:none;font-size:22px;line-height:1.4}
 .callout .kg-callout-text{flex:1;min-width:0}
+.back{margin-top:2.4em;padding-top:1em;border-top:1px solid var(--line);font-size:15px}
