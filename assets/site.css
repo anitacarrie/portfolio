@@ -68,3 +68,4 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .tb-list li:last-child{border-bottom:1px solid var(--line)}
 .tb-list a{font-family:Newsreader,Georgia,serif;font-size:22px}
 .tb-list p{margin:4px 0 0;color:var(--soft);font-size:15px}
+@media(min-width:601px){nav{position:sticky;top:0;z-index:5}html{scroll-padding-top:90px}}
