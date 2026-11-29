@@ -66,7 +66,10 @@ ul.courses li{break-inside:avoid;margin-bottom:6px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;background:var(--jacket);color:var(--jink);text-decoration:none;font-weight:500;border:0;font:inherit;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
 .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.contact .addr{font-family:Newsreader,Georgia,serif;font-size:clamp(22px,3vw,30px);overflow-wrap:anywhere}
+.reach{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,max-content));gap:16px 56px}
+.reach li{display:grid;gap:4px}
+.reach span{font-size:14px;color:var(--soft)}
+.reach a{font-family:Newsreader,Georgia,serif;font-size:clamp(21px,2.4vw,26px);overflow-wrap:anywhere}
 .signup{display:grid;gap:8px;align-content:center}
 .signup label{font-weight:600}
 .signup-row{display:flex;flex-wrap:wrap;gap:10px}
@@ -215,8 +218,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <h2>Get in touch</h2>
     <p>I welcome conversations about research collaboration, speaking, guest lectures and teaching.</p>
-    <p class="addr"><a href="mailto:anita@anitagregory.com">anita@anitagregory.com</a></p>
-    <p><a href="https://www.linkedin.com/in/anitagregory">LinkedIn</a></p>
+    <ul class="reach">
+      <li><span>Email</span><a href="mailto:anita@anitagregory.com">anita@anitagregory.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/anitagregory">linkedin.com/in/anitagregory</a></li>
+    </ul>
   </div>
 </section>
 
