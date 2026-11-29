@@ -135,8 +135,8 @@ for p in published:
 items = ''.join(
     f'<li><a href="/{s}/">{html.escape(by_slug[s]["title"])}</a><time datetime="{fmt_date(by_slug[s])[0]}">{fmt_date(by_slug[s])[1]}</time></li>'
     for s in POSTS)
-write('writing', page('Writing for students', f'''<main class="band"><div class="prose"><h1>Writing for students</h1>
-<p>Short, practical guides to college writing, written for my students and free for anyone to use or share in class.</p></div>
+write('writing', page('My thoughts on writing', f'''<main class="band"><div class="prose"><h1>My thoughts on writing</h1>
+<p>Short guides for better college writing and beyond.</p></div>
 <ul class="posts wrap">{items}</ul></main>''', 'Practical guides to college and academic writing by Anita Gregory, PhD.'))
 
 print('pages written:', len(published) + 1)
