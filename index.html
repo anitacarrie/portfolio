@@ -18,7 +18,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121019);--ink:light-dark(#1c1a24,#ece9f5);--soft:light-dark(#5b5768,#b3aec4);--jacket:light-dark(#2b2350,#1d1838);--jink:#f3f0ff;--lilac:light-dark(#e6e0fa,#272140);--line:light-dark(#dcd7ea,#332c4f);--coral:#ff6b4a;--link:light-dark(#4a3aa8,#b9adff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
+html{scroll-padding-top:100px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--link);text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
@@ -102,8 +102,11 @@ footer{font-size:14px;color:#cfc8f0}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .note{font-size:13px;color:var(--soft);margin-top:10px}
 @media(max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){ul.courses{columns:1}.cap{position:static;text-align:left;margin:0 0 18px;max-width:none}.fig{height:220px}nav{position:static}nav .me{width:100%}}
+@media(max-width:600px){ul.courses{columns:1}.cap{position:static;text-align:left;margin:0 0 18px;max-width:none}.fig{height:220px}nav{position:static}nav .me{width:100%}html{scroll-padding-top:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero-cta .btn{background:var(--coral);color:#1c1a24}
+.hero-cta .btn.ghost{background:transparent;color:var(--jink);border:1.5px solid var(--jink)}
 </style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://anitagregory.com/">
@@ -137,6 +140,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h1>Anita Gregory, PhD</h1>
     <p class="role">Researcher, educator, and writer</p>
     <p class="lede">I study cultural loneliness: the isolation of being the one who always has to translate yourself. My work draws on years of teaching and living across cultures, and on qualitative research with American expatriates.</p>
+    <div class="row hero-cta"><a class="btn" href="#research">Explore my research</a><a class="btn ghost" href="/writing/">Read my writing</a></div>
     </div>
     </div>
     <div class="fig">

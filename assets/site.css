@@ -60,3 +60,11 @@ footer{border-top:1px solid rgba(255,255,255,.12)}
 @media (prefers-color-scheme:dark){.license{border-color:#3a3350;color:#b9b3cc}}
 .rights{border-top:1px solid #ddd6f3;margin-top:3em;padding-top:1.2em;font-size:.85rem;color:#5b5670}
 @media (prefers-color-scheme:dark){.rights{border-color:#3a3350;color:#b9b3cc}}
+nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:var(--coral)}
+.posts .ex{grid-column:2;margin:2px 0 0;color:var(--soft);font-size:15px;line-height:1.5}
+@media(max-width:520px){.posts .ex{grid-column:1}}
+.tb-list{list-style:none;padding:0;margin:.6em 0 1.8em}
+.tb-list li{border-top:1px solid var(--line);padding:14px 0}
+.tb-list li:last-child{border-bottom:1px solid var(--line)}
+.tb-list a{font-family:Newsreader,Georgia,serif;font-size:22px}
+.tb-list p{margin:4px 0 0;color:var(--soft);font-size:15px}
