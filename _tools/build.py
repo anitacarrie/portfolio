@@ -124,7 +124,7 @@ for p in published:
     iso, nice = fmt_date(p)
     is_post = p['type'] == 'post'
     meta = f'<p class="meta"><time datetime="{iso}">{nice}</time></p>' if is_post and iso else ''
-    top = '<p class="crumbs"><a href="/writing/">Writing for students</a></p>' if is_post else crumbs(slug)
+    top = '<p class="crumbs"><a href="/writing/">My thoughts on writing</a></p>' if is_post else crumbs(slug)
     desc = p.get('custom_excerpt') or BeautifulSoup(p['html'] or '', 'html.parser').get_text(' ', strip=True)[:155]
     body = f'''<main class="band"><article class="prose">{top}<h1>{html.escape(p["title"])}</h1>{meta}
 {clean(p["html"] or "")}
