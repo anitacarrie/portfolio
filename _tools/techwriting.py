@@ -1004,6 +1004,7 @@ iv=f"""{CR}<h1>Preparing for the Interview</h1>
 <li>Be specific and honest. If you don’t know something, say how you’d find out.</li>
 <li>For video interviews, test your camera, microphone, and lighting beforehand, and look at the camera when you speak.</li>
 </ul>
+<p>To see what <em>not</em> to do, try the <a href="/lab-what-not-to-do-in-an-interview/">What Not to Do in an Interview</a> lab.</p>
 <h2 id="after">After the interview</h2>
 <p>Send a short thank-you email within a day. Thank the interviewer by name, mention something specific from your conversation, and restate your interest in the position.</p>
 <h2 id="mock">The mock interview</h2>
@@ -1017,13 +1018,42 @@ iv=f"""{CR}<h1>Preparing for the Interview</h1>
 {BACK}"""
 page("preparing-for-the-interview","Preparing for the Interview","How to prepare for a job interview: research, the STAR method, common questions, video interviews, thank-you notes, and the mock interview.",iv)
 
+
+# ---------------- Lab: bad interview ----------------
+rows=[("Arriving late, or without a résumé or anything to write with","Arrive ten minutes early, with copies of your résumé and a notepad."),
+("Dressing too casually","Dress one step more formally than the workplace’s everyday dress."),
+("Checking or answering a phone","Silence your phone and put it away before you walk in."),
+("Chewing gum, eating, or slouching","Sit up, keep your hands still, and make natural eye contact."),
+("Not knowing anything about the company or the job","Research the employer and reread the posting beforehand."),
+("Criticizing a past employer or coworkers","Stay positive: talk about what you learned and what you’re looking for next."),
+("Giving vague, rambling, or one-word answers","Use specific examples, such as STAR stories, and keep answers to a minute or two."),
+("Oversharing personal problems","Keep the focus on your qualifications and the job."),
+("Asking only about pay, breaks, or time off","Ask about the work, the team, and what success looks like; save pay for later in the process."),
+("Leaving without a thank-you","Thank the interviewer in person, then send a short thank-you email within a day.")]
+tbl='<div class="tablewrap"><table><caption>Common unprofessional interview behaviors</caption><thead><tr><th scope="col">Behavior</th><th scope="col">What to do instead</th></tr></thead><tbody>'+"".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a,b in rows)+'</tbody></table></div>'
+bi=f"""{CR}<h1>Lab: What Not to Do in an Interview</h1>
+<p class="lede">Imagine meeting someone for the first time and realizing they’re unprepared and unaware of their surroundings. How would that affect your trust in them? We usually think about an interaction from our own point of view. This lab asks you to see an interview from the interviewer’s side.</p>
+<aside class="callout"><div class="kg-callout-text"><strong>Self-check.</strong> Watch the video, make your list, then open the panel below and compare.</div></aside>
+<h2 id="video">Watch</h2>
+<p>This short video shows a job interview full of unprofessional behavior. Some of it is exaggerated, but every behavior happens in real interviews, often without the candidate realizing how they come across.</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/akjwDe081lA" title="Job Interview (Bad Example), by Briya Classes" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="note"><a href="https://youtu.be/akjwDe081lA">Watch on YouTube</a>. Turn on captions with the CC button.</p>
+<h2 id="task">Your task</h2>
+<p>List at least five unprofessional behaviors you notice in the video. For each one, write what the candidate should have done instead.</p>
+<details><summary>Check your thinking: common unprofessional behaviors</summary><p>You may have spotted these and others. Compare your list:</p>{tbl}</details>
+<p>For more on getting ready, see <a href="/preparing-for-the-interview/">Preparing for the Interview</a>.</p>
+<h2 id="credits">Credits</h2>
+<ul class="refs"><li>Briya Classes. (n.d.). <em>Job interview (bad example)</em> [Video]. YouTube. <a href="https://youtu.be/akjwDe081lA">https://youtu.be/akjwDe081lA</a></li></ul>
+{BACK}"""
+page("lab-what-not-to-do-in-an-interview","Lab: What Not to Do in an Interview","A self-check lab: watch a video of a bad job interview, list unprofessional behaviors, and say what the candidate should have done instead.",bi)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
 ("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
 ("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Lab: Peer Review of a Brochure Draft","lab-peer-review-brochure"),L("Usability and Accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
-("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Preparing for the Interview","preparing-for-the-interview")]),
+("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
 ("Research and persuasion",[L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
 u='<div class="units">'+"".join(f'<h2>{n}</h2><ul>{"".join(i)}</ul>' for n,i in units)+'</div>'
