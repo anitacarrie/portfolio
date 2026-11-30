@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing Instructions | Anita Gregory</title>
+<meta name="description" content="How to write clear, testable instructions: parts of a set of instructions, writing steps, notices, screenshots, testing, an example, and the Instructions assignment.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://anitagregory.com/writing-instructions/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Writing Instructions | Anita Gregory">
+<meta property="og:description" content="How to write clear, testable instructions: parts of a set of instructions, writing steps, notices, screenshots, testing, an example, and the Instructions assignment.">
+<meta property="og:url" content="https://anitagregory.com/writing-instructions/">
+<meta property="og:image" content="https://anitagregory.com/assets/social.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body><nav aria-label="Main"><a class="me" href="/">Anita Gregory, PhD</a><a href="/#about">About</a><a href="/#research">Research</a><a href="/#teaching">Teaching</a><a href="/open-textbooks/" aria-current="page">Open textbooks</a><a href="/writing/">Writing</a><a href="/#cv">CV</a><a href="/#contact">Contact</a></nav>
+<main class="band"><article class="prose tw"><p class="crumbs"><a href="/open-textbooks/">Open Textbooks</a> › <a href="/technical-writing/">Technical Writing</a></p><h1>Writing Instructions</h1>
+<p class="lede">Instructions tell a reader how to complete a task, one step at a time. They’re one of the most common technical documents, and one of the easiest to get wrong, because the writer already knows how to do the task and forgets what a beginner doesn’t know.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#detail">Why detail matters</a></li><li><a href="#parts">Parts of a set of instructions</a></li><li><a href="#steps">Writing the steps</a></li><li><a href="#notices">Notes, cautions, and warnings</a></li><li><a href="#visuals">Visuals and screenshots</a></li><li><a href="#test">Testing your instructions</a></li><li><a href="#example">A short example</a></li><li><a href="#assignment">Assignment: Instructions</a></li></ol></div>
+
+<h2 id="detail">Why detail matters</h2>
+<p>A classic classroom exercise asks students to write instructions for making a peanut butter and jelly sandwich, and then has someone follow them exactly as written. Steps like “put peanut butter on bread” fall apart fast: Open the jar first? With what? How much? Which side of the bread?</p>
+<div class="pair"><div class="ex before"><p class="tag">Not enough detail</p><p><strong>How to Make a Peanut Butter and Jelly Sandwich</strong></p><ol><li>Put peanut butter on bread.</li><li>Put jelly on bread.</li><li>Eat.</li></ol></div><div class="ex after"><p class="tag">Enough detail</p><p><strong>How to Make a Peanut Butter and Jelly Sandwich</strong></p><p class="note">You’ll need: two slices of bread, peanut butter, jelly, a butter knife, and a plate.</p><ol><li>Place two slices of bread side by side on the plate.</li><li>Open the peanut butter jar.</li><li>Use the knife to spread about two tablespoons of peanut butter evenly over one slice.</li><li>Wipe the knife clean, then open the jelly jar.</li><li>Spread about two tablespoons of jelly over the other slice.</li><li>Place one slice on top of the other, spread sides facing in.</li><li>Close both jars.</li></ol></div></div>
+<p>The second version names the materials, gives amounts, uses one action per step, and ends with the task finished. Scientists care about this for the same reason technical writers do: a procedure is only useful if someone else can repeat it and get the same result.</p>
+
+<h2 id="parts">Parts of a set of instructions</h2>
+<dl class="qualities">
+<dt>Title</dt><dd>Name the task, usually starting with “How to”: <em>How to Save a Google Doc as a PDF</em>.</dd>
+<dt>Purpose</dt><dd>One or two sentences on why the task is useful and about how long it takes.</dd>
+<dt>Audience</dt><dd>Say who the instructions are for and what they should already know, if anything.</dd>
+<dt>Requirements</dt><dd>List the equipment, software, accounts, or files the reader needs before starting.</dd>
+<dt>Warnings</dt><dd>Put anything that could cause harm, data loss, or cost before the step it applies to.</dd>
+<dt>Steps</dt><dd>Numbered, in order, one action each.</dd>
+<dt>Visuals</dt><dd>Screenshots, diagrams, or photos for steps that are hard to describe in words.</dd>
+<dt>Wrap-up</dt><dd>What the reader should see when they’re done, plus troubleshooting tips and where to get help.</dd>
+</dl>
+
+<h2 id="steps">Writing the steps</h2>
+<ul>
+<li><strong>Do the task yourself first,</strong> and write down every step as you go, including the ones that feel too obvious to mention.</li>
+<li><strong>Number the steps</strong> in the order the reader performs them.</li>
+<li><strong>Give each step one action,</strong> and start it with an action verb: <em>Click</em>, <em>Select</em>, <em>Type</em>, <em>Open</em>.</li>
+<li><strong>Use second person and the imperative mood.</strong> Write <em>Click Save</em>, not <em>The user should click Save</em>.</li>
+<li><strong>Name interface elements exactly as they appear,</strong> and set them in bold: <em>Select <strong>File</strong> &gt; <strong>Download</strong></em>.</li>
+<li><strong>Tell readers what should happen</strong> after important steps, so they know they’re on track: <em>A dialog box opens.</em></li>
+<li><strong>Define terms</strong> your audience may not know, either in the step or in a short glossary.</li>
+</ul>
+
+<h2 id="notices">Notes, cautions, and warnings</h2>
+<p>Put notices before the step they apply to; a warning after the step comes too late. Use the label that matches the risk, and use it consistently.</p>
+<div class="tablewrap"><table>
+<caption>Common notice labels</caption>
+<thead><tr><th scope="col">Label</th><th scope="col">Use it when</th></tr></thead>
+<tbody>
+<tr><th scope="row">Note</th><td data-label="Use it when">The reader would benefit from extra information or a tip.</td></tr>
+<tr><th scope="row">Caution</th><td data-label="Use it when">The reader could lose data, damage equipment, or suffer minor injury.</td></tr>
+<tr><th scope="row">Warning</th><td data-label="Use it when">The reader could be seriously injured.</td></tr>
+<tr><th scope="row">Danger</th><td data-label="Use it when">The reader will be killed or seriously injured if they don’t avoid the hazard.</td></tr>
+</tbody></table></div>
+<p>Instructions for online tasks rarely need <em>Warning</em> or <em>Danger</em>, but <em>Caution</em> comes up often: deleting files, changing account settings, or making a payment.</p>
+
+<h2 id="visuals">Visuals and screenshots</h2>
+<p>For software and online tasks, screenshots show readers exactly where to click. Make them work:</p>
+<ul>
+<li>Crop each screenshot to the part of the screen that matters.</li>
+<li>Annotate it with an arrow, box, or highlight pointing to the button or field.</li>
+<li>Place it right after the step it illustrates, and label it (<em>Figure 1. The Download menu</em>).</li>
+<li>Remove personal information such as names, email addresses, and account numbers.</li>
+<li>Add alt text that says what the image shows, so readers using screen readers still get the information.</li>
+</ul>
+
+<h2 id="test">Testing your instructions</h2>
+<p>The only way to know whether instructions work is to watch someone use them. Ask a person from your intended audience, ideally someone who hasn’t done the task before, to follow your instructions exactly while you watch without helping. Note every place they pause, guess, or ask a question, then revise those steps.</p>
+
+<h2 id="example">A short example</h2>
+<div class="ex after"><p class="tag">Example</p>
+<p><strong>How to Save a Google Doc as a PDF</strong></p>
+<p><strong>Purpose:</strong> Many instructors and employers ask for files in PDF format, which looks the same on every device. This task takes about two minutes.</p>
+<p><strong>You’ll need:</strong> A Google account and a document open in Google Docs.</p>
+<ol>
+<li><strong>STEP ONE:</strong> Open the document you want to save.</li>
+<li><strong>STEP TWO:</strong> Click <strong>File</strong> in the menu bar at the top of the page.</li>
+<li><strong>STEP THREE:</strong> Point to <strong>Download</strong>. A list of file types appears.</li>
+<li><strong>STEP FOUR:</strong> Click <strong>PDF Document (.pdf)</strong>. The PDF downloads to your computer.</li>
+<li><strong>STEP FIVE:</strong> Open your <strong>Downloads</strong> folder and check that the file opens and looks correct.</li>
+</ol>
+<p><strong>Need help?</strong> If the file doesn’t download, check whether your browser blocked the download, or see Google’s Docs Editors Help Center.</p>
+</div>
+
+<h2 id="assignment">Assignment: Instructions</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>Write instructions, three to five pages long including visuals, for completing a task in an online environment. Your audience is a general, nontechnical reader. Possible topics include creating a webpage, setting up a programming template, downloading and installing software, using a research database, or scanning files or websites for viruses.</p>
+<p>Your instructions must include:</p>
+<ol>
+<li>A purpose statement: why these instructions are useful and about how long the task takes.</li>
+<li>A list of required equipment or programs, and any warnings.</li>
+<li>Numbered steps in bold (for example, <strong>STEP ONE:</strong>), each limited to one action.</li>
+<li>At least two clear visuals, such as annotated screenshots.</li>
+<li>Definitions of any terms a general audience may not know.</li>
+<li>Follow-up or contact information at the end.</li>
+</ol>
+<p>Perform the task yourself as you write, and test your instructions with someone from a general audience before you submit them. Format the document in Times New Roman, 12-point, and cite any sources in APA or MLA style.</p>
+</div>
+<h2 id="sources">Sources and further reading</h2>
+<p>This chapter is adapted from my course materials for the Instructions assignment. The peanut butter and jelly exercise is a long-standing classroom activity; Science Buddies offers a version, <a href="https://www.scientificamerican.com/article/robot-make-me-a-sandwich/">“Robot, Make Me a Sandwich!”</a>, published with <em>Scientific American</em>. The notice labels follow the signal words used in the ANSI Z535 safety-sign standards.</p>
+<p class="back"><a href="/technical-writing/">← Back to Technical Writing</a></p><div class="license"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license"><img src="/assets/cc-by-nc-sa.svg" alt="Creative Commons BY-NC-SA 4.0 license" width="88" height="31"></a><p>Commentary, study questions and original materials © Anita Gregory, PhD, licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a>. You may share and adapt them for non-commercial purposes with credit, as long as you share your version under the same license. Reprinted texts are in the public domain.</p></div></article></main>
+<section class="signup-band jacket"><div class="prose"><h2>Get occasional updates</h2><p>New writing and student guides, a few times a year.</p><form class="signup" action="https://app.kit.com/forms/10256160/subscriptions" method="post">
+  <label for="su-email">Email address</label>
+  <div class="signup-row"><input id="su-email" name="email_address" type="email" required autocomplete="email" placeholder="you@example.com"><button class="btn" type="submit">Subscribe</button></div>
+  <p class="note">A few emails a year. Unsubscribe anytime. I use your email only to send these updates and never share or sell it.</p>
+</form></div></section>
+<footer class="jacket"><div class="wrap"><span>© 2026 Anita Gregory</span><a href="/">anitagregory.com</a></div></footer></body></html>

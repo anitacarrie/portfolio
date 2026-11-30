@@ -96,3 +96,10 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .tw .email p{margin:.5em 0}.tw .email .k{font-weight:600}
 .tw blockquote.src{color:var(--ink)}.tw blockquote.src .attr{font-size:.88em;color:var(--soft)}
 .tw .refs li,.tw .ref-entry{padding-left:2em;text-indent:-2em;list-style:none}.tw .refs{padding-left:0}
+@media(max-width:600px){.tw table:not(.words) thead{position:absolute;left:-9999px}
+.tw table:not(.words),.tw table:not(.words) tbody,.tw table:not(.words) tr,.tw table:not(.words) th,.tw table:not(.words) td{display:block;width:auto}
+.tw table:not(.words) tr{border:1px solid var(--line);border-radius:10px;margin:0 0 12px;padding:6px 0}
+.tw table:not(.words) tbody th{background:var(--lilac);border-radius:8px 8px 0 0;margin:-6px 0 4px;white-space:normal}
+.tw table:not(.words) td{border:0;padding:4px 12px}
+.tw table:not(.words) td[data-label]::before{content:attr(data-label) ": ";font-weight:600}}
+@media(max-width:600px){.tw table:not(.words) caption{display:block;width:auto}}

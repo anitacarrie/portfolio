@@ -10,6 +10,16 @@ def page(slug,title,desc,body):
         h=re.sub(rf'(<meta {k} content=")[^"]*',lambda m:m.group(1)+d,h)
     h=re.sub(r'(<meta property="og:title" content=")[^"]*',lambda m:m.group(1)+t,h)
     h=h.replace("/teaching-philosophy/",f"/{slug}/")
+    def lab(m):
+        t=m.group(0); hd=re.findall(r'<th scope="col">(.*?)</th>',t)
+        def row(r):
+            cells=re.findall(r'<t[hd][^>]*>.*?</t[hd]>',r.group(0)); out=[]
+            for k,c in enumerate(cells):
+                if c.startswith("<td") and k<len(hd) and hd[k]: c=c.replace("<td>",f'<td data-label="{re.sub("<[^>]+>","",hd[k])}">',1)
+                out.append(c)
+            return "<tr>"+"".join(out)+"</tr>"
+        return re.sub(r"(?s)<tbody>.*?</tbody>",lambda b:re.sub(r"(?s)<tr>.*?</tr>",row,b.group(0)),t)
+    body=re.sub(r"(?s)<table.*?</table>",lab,body)
     os.makedirs(slug,exist_ok=True)
     open(f"{slug}/index.html","w").write(h+'<article class="prose tw">'+body+'</article>'+TAIL)
 CR='<p class="crumbs"><a href="/open-textbooks/">Open Textbooks</a> › <a href="/technical-writing/">Technical Writing</a></p>'
@@ -229,12 +239,210 @@ cite=f'''{CR}<h1>Citing Sources and Avoiding Plagiarism</h1>
 {BACK}'''
 page("citing-sources-and-avoiding-plagiarism","Citing Sources and Avoiding Plagiarism","When and how to cite sources in technical writing, with four ways to use a source, from plagiarism to an effective paraphrase, and the APA reference.",cite)
 
+
+# ---------------- Style ----------------
+style=f"""{CR}<h1>Style in Technical Writing</h1>
+<p class="lede">Style is how you say something: your word choices, sentence structure, tone, and voice. Two writers can share the same facts and still produce documents that feel completely different. In technical writing, the right style is the one that gets your reader to understand and act with the least effort.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#style">What style means</a></li><li><a href="#tone">Tone</a></li><li><a href="#sentences">Sentence structure</a></li><li><a href="#concise">Being concise</a></li><li><a href="#voice">Active and passive voice</a></li><li><a href="#inclusive">Inclusive language</a></li><li><a href="#plain">Plain language and Simplified Technical English</a></li><li><a href="#practice">Practice</a></li></ol></div>
+
+<h2 id="style">What style means</h2>
+<p>Every writer has a style, and every field has conventions. Academic style tends toward longer sentences, careful qualification, and a thesis developed over paragraphs. Technical style puts the main point first, uses shorter sentences and lists, and chooses the plainest word that is still precise. Neither is better; each fits its purpose. Your job is to recognize which situation you’re in and adjust.</p>
+
+<h2 id="tone">Tone</h2>
+<p>Tone is the writer’s attitude toward the subject and the reader, and it’s part of style. Readers pick up tone quickly, especially in email, so choose it on purpose.</p>
+<div class="tablewrap"><table>
+<caption>Common tones and when to use them</caption>
+<thead><tr><th scope="col">Tone</th><th scope="col">Sounds like</th><th scope="col">Use it for</th></tr></thead>
+<tbody>
+<tr><th scope="row">Objective</th><td>Neutral, factual, no opinion</td><td>Reports, specifications, instructions</td></tr>
+<tr><th scope="row">Authoritative</th><td>Confident and direct</td><td>Policies, safety procedures, requirements</td></tr>
+<tr><th scope="row">Persuasive</th><td>Reasoned and focused on benefits</td><td>Proposals, recommendations, cover letters</td></tr>
+<tr><th scope="row">Serious</th><td>Formal and careful</td><td>Bad news, incident reports, legal or financial matters</td></tr>
+<tr><th scope="row">Friendly</th><td>Warm but still professional</td><td>Customer email, onboarding material, help articles</td></tr>
+<tr><th scope="row">Encouraging</th><td>Positive and motivating</td><td>Training material, feedback, announcements</td></tr>
+<tr><th scope="row">Casual</th><td>Relaxed and conversational</td><td>Quick messages to close colleagues; rarely in formal documents</td></tr>
+</tbody></table></div>
+
+<h2 id="sentences">Sentence structure</h2>
+<p>English has four basic sentence types. Each is built from <em>clauses</em>: an independent clause can stand alone as a sentence, and a dependent clause can’t.</p>
+<div class="tablewrap"><table>
+<caption>The four sentence types</caption>
+<thead><tr><th scope="col">Type</th><th scope="col">Structure</th><th scope="col">Example</th></tr></thead>
+<tbody>
+<tr><th scope="row">Simple</th><td>One independent clause</td><td>The server restarts at midnight.</td></tr>
+<tr><th scope="row">Compound</th><td>Two independent clauses joined by a comma and a conjunction, or by a semicolon</td><td>The server restarts at midnight, and the backup runs at 1 a.m.</td></tr>
+<tr><th scope="row">Complex</th><td>An independent clause plus at least one dependent clause</td><td>Because the server restarts at midnight, save your work before you leave.</td></tr>
+<tr><th scope="row">Compound-complex</th><td>Two or more independent clauses plus at least one dependent clause</td><td>Because the server restarts at midnight, save your work before you leave, and check your files when you log in the next morning.</td></tr>
+</tbody></table></div>
+<p>Technical writing leans on simple and compound sentences because readers can absorb them in one pass. Complex sentences are useful for showing cause, condition, or timing (<em>because</em>, <em>if</em>, <em>when</em>), but put the main clause where readers find it quickly. Academic writing uses more complex and compound-complex sentences to show how ideas relate.</p>
+<p>A few habits keep technical sentences readable:</p>
+<ul>
+<li><strong>Put the subject first.</strong> Let readers know who or what the sentence is about right away.</li>
+<li><strong>Lead with the main clause.</strong> <em>Save your work before 11:45 p.m. if you’re still logged in</em> is easier to act on than burying the instruction at the end.</li>
+<li><strong>Don’t start sentences with <em>it</em> when it’s unclear what <em>it</em> means</strong>, or with <em>there is</em>, <em>there are</em>, or <em>here is</em>. <em>There are three steps you need to complete</em> becomes <em>Complete three steps.</em></li>
+<li><strong>Don’t string clauses together with <em>and</em> and <em>but</em>.</strong> If a sentence has three of them, split it.</li>
+<li><strong>Vary sentence length, but keep it short and simple.</strong> A mix keeps writing from sounding robotic. See <a href="/technical-writing-the-art-of-clarity/#kiss">Keep it short and simple</a>.</li>
+</ul>
+
+<h2 id="concise">Being concise</h2>
+<p>Every word should have a job. Use strong action verbs, and cut words that repeat or pad.</p>
+<div class="tablewrap"><table class="words">
+<caption>Wordy phrases and concise alternatives</caption>
+<thead><tr><th scope="col">Wordy</th><th scope="col">Concise</th></tr></thead>
+<tbody>
+<tr><td>due to the fact that</td><td>because, since</td></tr>
+<tr><td>at this point in time</td><td>now</td></tr>
+<tr><td>the pool was round in shape</td><td>the pool was round</td></tr>
+<tr><td>in my personal opinion</td><td>I recommend (or cut it)</td></tr>
+<tr><td>make a decision</td><td>decide</td></tr>
+<tr><td>conduct an investigation of</td><td>investigate</td></tr>
+<tr><td>each and every</td><td>each, every</td></tr>
+</tbody></table></div>
+<p><em>Round</em> already describes a shape, so <em>in shape</em> adds nothing. And an opinion is always personal, so <em>personal</em> is redundant.</p>
+<ul>
+<li><strong>Avoid clichés and idioms.</strong> A cliché is an overused expression, such as <em>at the end of the day</em> or <em>think outside the box</em>. An idiom is a phrase whose meaning isn’t literal, such as <em>touch base</em> or <em>ballpark figure</em>. Both are vague, and idioms often confuse readers working in a second language.</li>
+<li><strong>Avoid circumlocution,</strong> or talking around a point. <em>We are not in a position to be able to approve the request at this time</em> means <em>We can’t approve the request now.</em></li>
+<li><strong>Separate fact from opinion.</strong> When you give a recommendation, own it: <em>I recommend</em> or <em>I suggest</em>. Avoid <em>I feel</em> and <em>I believe</em>, which sound unsure and invite readers to dismiss the point.</li>
+</ul>
+
+<h2 id="voice">Active and passive voice</h2>
+<p>In <strong>active voice</strong>, the subject performs the action: <em>The committee approved the budget.</em> Use it by default; it’s shorter, clearer, and shows who is responsible.</p>
+<p>In <strong>passive voice</strong>, the subject receives the action: <em>The budget was approved.</em> Use it when the actor is unknown or unimportant, when the action matters more than the actor (as in many lab reports), or when you need to be tactful (<em>An error was made in your bill</em>). For more examples, see <a href="/technical-writing-the-art-of-clarity/#active">Use active voice</a>.</p>
+
+<h2 id="inclusive">Inclusive language</h2>
+<p>Your audience may include people of any gender. Language that assumes otherwise can distract or alienate readers.</p>
+<ul>
+<li><strong>Use the plural when you can.</strong> <em>Employees should submit their timesheets</em> avoids the pronoun problem entirely.</li>
+<li><strong>Use singular <em>they</em> for a person whose gender is unknown or irrelevant.</strong> <em>Each applicant should bring their ID.</em> APA style, which this course uses, endorses singular <em>they</em>. Some readers still notice it; rewriting in the plural is a good option when you want to avoid the debate.</li>
+<li><strong>Use second person in instructions.</strong> <em>You</em> is clear and direct, and it sidesteps third-person pronouns.</li>
+<li><strong>Avoid gendered titles and greetings.</strong> Use <em>Dear Hiring Committee</em> instead of <em>Dear Sir</em> or <em>Gentlemen</em>, and use <em>Ms.</em> rather than guessing <em>Miss</em> or <em>Mrs.</em> Choose neutral job titles such as <em>chair</em>, <em>firefighter</em>, and <em>server</em>.</li>
+</ul>
+
+<h2 id="plain">Plain language and Simplified Technical English</h2>
+<p><strong>Plain language</strong> is writing your audience can understand the first time they read it. U.S. federal agencies are required to use it in documents for the public under the Plain Writing Act of 2010, and many businesses, health systems, and courts have adopted it too.</p>
+<p><strong>Simplified Technical English</strong>, also called controlled English, goes further. It limits writers to an approved vocabulary, with one meaning per word, and to strict rules for sentence length and structure. The aerospace industry developed it so that maintenance manuals could be understood by technicians around the world, many of whom read English as a second language. Today it’s maintained as the ASD-STE100 specification and used well beyond aerospace.</p>
+
+<h2 id="practice">Practice</h2>
+<ol class="questions">
+<li>Rewrite this sentence in an objective tone, then in a friendly tone: <em>Your request was denied because you missed the deadline.</em></li>
+<li>Write one example of each sentence type about a task from your job or major.</li>
+<li>Make this concise: <em>Due to the fact that the meeting room is small in size, it is my personal opinion that we should consider the option of moving the meeting.</em></li>
+<li>Revise for inclusive language: <em>Each nurse should check his schedule before he leaves.</em></li>
+<li>Find a cliché or idiom in an email or post you’ve read recently. How would a reader new to English interpret it?</li>
+</ol>
+<h2 id="sources">Sources and further reading</h2>
+<p>This chapter is adapted from my course presentation, <em>Style in Technical Writing</em>.</p>
+<ul class="refs">
+<li>American Psychological Association. (2020). <em>Publication manual of the American Psychological Association</em> (7th ed.).</li>
+<li>ASD. (n.d.). <em>ASD-STE100 Simplified Technical English</em>. <a href="https://www.asd-ste100.org/">https://www.asd-ste100.org/</a></li>
+<li>Plain Writing Act of 2010, Pub. L. No. 111-274, 124 Stat. 2861 (2010).</li>
+</ul>
+{BACK}"""
+page("style-in-technical-writing","Style in Technical Writing","Style, tone, sentence structure, conciseness, active and passive voice, inclusive language, plain language, and Simplified Technical English.",style)
+
+# ---------------- Writing Instructions ----------------
+pbj_bad='<p><strong>How to Make a Peanut Butter and Jelly Sandwich</strong></p><ol><li>Put peanut butter on bread.</li><li>Put jelly on bread.</li><li>Eat.</li></ol>'
+pbj_good='<p><strong>How to Make a Peanut Butter and Jelly Sandwich</strong></p><p class="note">You’ll need: two slices of bread, peanut butter, jelly, a butter knife, and a plate.</p><ol><li>Place two slices of bread side by side on the plate.</li><li>Open the peanut butter jar.</li><li>Use the knife to spread about two tablespoons of peanut butter evenly over one slice.</li><li>Wipe the knife clean, then open the jelly jar.</li><li>Spread about two tablespoons of jelly over the other slice.</li><li>Place one slice on top of the other, spread sides facing in.</li><li>Close both jars.</li></ol>'
+instr=f"""{CR}<h1>Writing Instructions</h1>
+<p class="lede">Instructions tell a reader how to complete a task, one step at a time. They’re one of the most common technical documents, and one of the easiest to get wrong, because the writer already knows how to do the task and forgets what a beginner doesn’t know.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#detail">Why detail matters</a></li><li><a href="#parts">Parts of a set of instructions</a></li><li><a href="#steps">Writing the steps</a></li><li><a href="#notices">Notes, cautions, and warnings</a></li><li><a href="#visuals">Visuals and screenshots</a></li><li><a href="#test">Testing your instructions</a></li><li><a href="#example">A short example</a></li><li><a href="#assignment">Assignment: Instructions</a></li></ol></div>
+
+<h2 id="detail">Why detail matters</h2>
+<p>A classic classroom exercise asks students to write instructions for making a peanut butter and jelly sandwich, and then has someone follow them exactly as written. Steps like “put peanut butter on bread” fall apart fast: Open the jar first? With what? How much? Which side of the bread?</p>
+{pair(pbj_bad,pbj_good,"Not enough detail","Enough detail")}
+<p>The second version names the materials, gives amounts, uses one action per step, and ends with the task finished. Scientists care about this for the same reason technical writers do: a procedure is only useful if someone else can repeat it and get the same result.</p>
+
+<h2 id="parts">Parts of a set of instructions</h2>
+<dl class="qualities">
+<dt>Title</dt><dd>Name the task, usually starting with “How to”: <em>How to Save a Google Doc as a PDF</em>.</dd>
+<dt>Purpose</dt><dd>One or two sentences on why the task is useful and about how long it takes.</dd>
+<dt>Audience</dt><dd>Say who the instructions are for and what they should already know, if anything.</dd>
+<dt>Requirements</dt><dd>List the equipment, software, accounts, or files the reader needs before starting.</dd>
+<dt>Warnings</dt><dd>Put anything that could cause harm, data loss, or cost before the step it applies to.</dd>
+<dt>Steps</dt><dd>Numbered, in order, one action each.</dd>
+<dt>Visuals</dt><dd>Screenshots, diagrams, or photos for steps that are hard to describe in words.</dd>
+<dt>Wrap-up</dt><dd>What the reader should see when they’re done, plus troubleshooting tips and where to get help.</dd>
+</dl>
+
+<h2 id="steps">Writing the steps</h2>
+<ul>
+<li><strong>Do the task yourself first,</strong> and write down every step as you go, including the ones that feel too obvious to mention.</li>
+<li><strong>Number the steps</strong> in the order the reader performs them.</li>
+<li><strong>Give each step one action,</strong> and start it with an action verb: <em>Click</em>, <em>Select</em>, <em>Type</em>, <em>Open</em>.</li>
+<li><strong>Use second person and the imperative mood.</strong> Write <em>Click Save</em>, not <em>The user should click Save</em>.</li>
+<li><strong>Name interface elements exactly as they appear,</strong> and set them in bold: <em>Select <strong>File</strong> &gt; <strong>Download</strong></em>.</li>
+<li><strong>Tell readers what should happen</strong> after important steps, so they know they’re on track: <em>A dialog box opens.</em></li>
+<li><strong>Define terms</strong> your audience may not know, either in the step or in a short glossary.</li>
+</ul>
+
+<h2 id="notices">Notes, cautions, and warnings</h2>
+<p>Put notices before the step they apply to; a warning after the step comes too late. Use the label that matches the risk, and use it consistently.</p>
+<div class="tablewrap"><table>
+<caption>Common notice labels</caption>
+<thead><tr><th scope="col">Label</th><th scope="col">Use it when</th></tr></thead>
+<tbody>
+<tr><th scope="row">Note</th><td>The reader would benefit from extra information or a tip.</td></tr>
+<tr><th scope="row">Caution</th><td>The reader could lose data, damage equipment, or suffer minor injury.</td></tr>
+<tr><th scope="row">Warning</th><td>The reader could be seriously injured.</td></tr>
+<tr><th scope="row">Danger</th><td>The reader will be killed or seriously injured if they don’t avoid the hazard.</td></tr>
+</tbody></table></div>
+<p>Instructions for online tasks rarely need <em>Warning</em> or <em>Danger</em>, but <em>Caution</em> comes up often: deleting files, changing account settings, or making a payment.</p>
+
+<h2 id="visuals">Visuals and screenshots</h2>
+<p>For software and online tasks, screenshots show readers exactly where to click. Make them work:</p>
+<ul>
+<li>Crop each screenshot to the part of the screen that matters.</li>
+<li>Annotate it with an arrow, box, or highlight pointing to the button or field.</li>
+<li>Place it right after the step it illustrates, and label it (<em>Figure 1. The Download menu</em>).</li>
+<li>Remove personal information such as names, email addresses, and account numbers.</li>
+<li>Add alt text that says what the image shows, so readers using screen readers still get the information.</li>
+</ul>
+
+<h2 id="test">Testing your instructions</h2>
+<p>The only way to know whether instructions work is to watch someone use them. Ask a person from your intended audience, ideally someone who hasn’t done the task before, to follow your instructions exactly while you watch without helping. Note every place they pause, guess, or ask a question, then revise those steps.</p>
+
+<h2 id="example">A short example</h2>
+<div class="ex after"><p class="tag">Example</p>
+<p><strong>How to Save a Google Doc as a PDF</strong></p>
+<p><strong>Purpose:</strong> Many instructors and employers ask for files in PDF format, which looks the same on every device. This task takes about two minutes.</p>
+<p><strong>You’ll need:</strong> A Google account and a document open in Google Docs.</p>
+<ol>
+<li><strong>STEP ONE:</strong> Open the document you want to save.</li>
+<li><strong>STEP TWO:</strong> Click <strong>File</strong> in the menu bar at the top of the page.</li>
+<li><strong>STEP THREE:</strong> Point to <strong>Download</strong>. A list of file types appears.</li>
+<li><strong>STEP FOUR:</strong> Click <strong>PDF Document (.pdf)</strong>. The PDF downloads to your computer.</li>
+<li><strong>STEP FIVE:</strong> Open your <strong>Downloads</strong> folder and check that the file opens and looks correct.</li>
+</ol>
+<p><strong>Need help?</strong> If the file doesn’t download, check whether your browser blocked the download, or see Google’s Docs Editors Help Center.</p>
+</div>
+
+<h2 id="assignment">Assignment: Instructions</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>Write instructions, three to five pages long including visuals, for completing a task in an online environment. Your audience is a general, nontechnical reader. Possible topics include creating a webpage, setting up a programming template, downloading and installing software, using a research database, or scanning files or websites for viruses.</p>
+<p>Your instructions must include:</p>
+<ol>
+<li>A purpose statement: why these instructions are useful and about how long the task takes.</li>
+<li>A list of required equipment or programs, and any warnings.</li>
+<li>Numbered steps in bold (for example, <strong>STEP ONE:</strong>), each limited to one action.</li>
+<li>At least two clear visuals, such as annotated screenshots.</li>
+<li>Definitions of any terms a general audience may not know.</li>
+<li>Follow-up or contact information at the end.</li>
+</ol>
+<p>Perform the task yourself as you write, and test your instructions with someone from a general audience before you submit them. Format the document in Times New Roman, 12-point, and cite any sources in APA or MLA style.</p>
+</div>
+<h2 id="sources">Sources and further reading</h2>
+<p>This chapter is adapted from my course materials for the Instructions assignment. The peanut butter and jelly exercise is a long-standing classroom activity; Science Buddies offers a version, <a href="https://www.scientificamerican.com/article/robot-make-me-a-sandwich/">“Robot, Make Me a Sandwich!”</a>, published with <em>Scientific American</em>. The notice labels follow the signal words used in the ANSI Z535 safety-sign standards.</p>
+{BACK}"""
+page("writing-instructions","Writing Instructions","How to write clear, testable instructions: parts of a set of instructions, writing steps, notices, screenshots, testing, an example, and the Instructions assignment.",instr)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette")]),
-("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Audience, Purpose, and Context"),L("Building Your Own Style Guide")]),
+("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Building Your Own Style Guide")]),
 ("Designing documents",[L("Document Design and Visuals"),L("Usability and Accessibility")]),
-("Everyday workplace writing",[L("Writing Instructions"),L("Letters, Memos, and Email")]),
+("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
 ("Getting the job",[L("Résumés and Cover Letters"),L("Preparing for the Interview")]),
 ("Research and persuasion",[L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
