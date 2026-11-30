@@ -103,3 +103,7 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .tw table:not(.words) td{border:0;padding:4px 12px}
 .tw table:not(.words) td[data-label]::before{content:attr(data-label) ": ";font-weight:600}}
 @media(max-width:600px){.tw table:not(.words) caption{display:block;width:auto}}
+.tw ol.quiz{padding-left:1.4em}.tw ol.quiz>li{margin:0 0 14px}.tw ol.quiz>li>p{margin:.2em 0 .4em}
+.tw details{border:1px solid var(--line);border-radius:10px;padding:8px 14px}
+.tw details summary{cursor:pointer;font-weight:600;color:var(--link)}
+.tw details[open] summary{margin-bottom:6px}.tw details p{margin:.3em 0}

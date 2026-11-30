@@ -225,9 +225,15 @@ cite=f'''{CR}<h1>Citing Sources and Avoiding Plagiarism</h1>
 <h3 id="own">4. In your own words: best practice</h3>
 {box("Effective",'<p>Since 2010, federal law has required agencies to write documents for the public in plain language. The goal is practical: people should be able to understand and act on information about benefits, services, and requirements the first time they read it. The law treats plain writing as more than short sentences. It means writing that is organized and suited to its audience and field (Plain Writing Act of 2010, 2010). For technical writers, that standard is a useful model even outside government.</p>',"after")}
 <p><strong>Why it works:</strong> The writer explains the idea in their own sentence structure and vocabulary, adds context and their own point, and cites the source. It shows understanding, not just copying.</p>
-<h2 id="reference">The APA reference</h2>
+<h2 id="quiz">Is this plagiarism? Try it yourself</h2>
+<p>Imagine you’re writing a paper about why forbidden things are so tempting, and one of your sources is Beatrix Potter’s <em>The Tale of Peter Rabbit</em>, first published in 1902. Mrs. Rabbit tells her children:</p>
+<blockquote class="src"><p>“You may go into the fields or down the lane, but don’t go into Mr. McGregor’s garden.”</p><p class="attr">— Beatrix Potter, <em>The Tale of Peter Rabbit</em></p></blockquote>
+<p>Peter, of course, goes straight to the garden. Decide whether each sentence below is plagiarism, then open the answer.</p>
+<ol class="quiz"><li><p>Parents tell children they may go into the fields or down the lane, but not into the garden.</p><details><summary>Is this plagiarism?</summary><p><strong>Yes.</strong> The phrase “go into the fields or down the lane” comes word for word from Potter, with no quotation marks and no citation.</p></details></li><li><p>Parents tell children they “may go into the fields or down the lane.”</p><details><summary>Is this plagiarism?</summary><p><strong>Yes.</strong> The quotation marks show the words belong to someone else, but there’s no citation, so readers can’t tell whose they are.</p></details></li><li><p>Parents tell children they may go into the fields or down the lane (Potter, 1902/2004).</p><details><summary>Is this plagiarism?</summary><p><strong>Yes.</strong> The citation is there, but without quotation marks the sentence presents Potter’s exact words as your own.</p></details></li><li><p>Parents tell children they “may go into the fields or down the lane” (Potter, 1902/2004).</p><details><summary>Is this plagiarism?</summary><p><strong>No.</strong> The quotation is marked and cited, so this is acceptable. Still, most instructors would rather you paraphrase a phrase this ordinary.</p></details></li><li><p>Parents tell children they may go to the meadows or along the road (Potter, 1902/2004).</p><details><summary>Is this plagiarism?</summary><p><strong>Yes.</strong> Swapping in synonyms (<em>meadows</em> for <em>fields</em>, <em>road</em> for <em>lane</em>) keeps Potter’s sentence structure. That’s not a paraphrase, even with a citation.</p></details></li><li><p>Guardians inform their offspring that they are permitted to enter the grassy expanses or proceed along the narrow thoroughfare (Potter, 1902/2004).</p><details><summary>Is this plagiarism?</summary><p><strong>Yes.</strong> Fancier synonyms don’t help. This is still Potter’s sentence with the words replaced one by one.</p></details></li><li><p>Parental delineation of permissible and impermissible territories may paradoxically heighten the salience of the prohibited space for the child (Potter, 1902/2004).</p><details><summary>Is this plagiarism?</summary><p><strong>No.</strong> This is a real paraphrase: it restates Potter’s point in new words and a new structure. But it’s so dense that it’s hard to read.</p></details></li><li><p>When a parent forbids one place and allows the rest, the forbidden place can become the one a child wants most (Potter, 1902/2004).</p><details><summary>Is this plagiarism?</summary><p><strong>No.</strong> This is a clear, accurate paraphrase in the writer’s own words, with a citation.</p></details></li></ol>
+<h2 id="reference">The APA references</h2>
 <p class="ref-entry">Plain Writing Act of 2010, Pub. L. No. 111-274, 124 Stat. 2861 (2010). <a href="https://www.govinfo.gov/content/pkg/PLAW-111publ274/html/PLAW-111publ274.htm">https://www.govinfo.gov/content/pkg/PLAW-111publ274/html/PLAW-111publ274.htm</a></p>
-<p>The Plain Writing Act is a U.S. federal law, so its text is in the public domain. You still have to cite it. Public domain means anyone may reuse it; it doesn’t mean you can pass it off as your own writing.</p>
+<p class="ref-entry">Potter, B. (2004). <em>The tale of Peter Rabbit</em>. Project Gutenberg. <a href="https://www.gutenberg.org/ebooks/14838">https://www.gutenberg.org/ebooks/14838</a> (Original work published 1902)</p>
+<p>Both sources are in the public domain: the Plain Writing Act because it’s a U.S. federal law, and <em>Peter Rabbit</em> because its copyright has expired. You still have to cite it. Public domain means anyone may reuse it; it doesn’t mean you can pass it off as your own writing.</p>
 <h2 id="practice">Practice</h2>
 <ol class="questions">
 <li>Explain in your own words the difference between a paraphrase and a disguised copy.</li>
@@ -235,7 +241,7 @@ cite=f'''{CR}<h1>Citing Sources and Avoiding Plagiarism</h1>
 <li>When might a direct quotation be the better choice in technical writing? Give an example.</li>
 </ol>
 <h2 id="sources">Sources</h2>
-<p>This chapter is adapted from my course presentation, <em>Technical Writing: The Art of Clarity</em>. The four-version comparison follows a model from Nancy Halligan’s <em>A Short Course on Writing Technical Reports</em> (<a href="http://www.technical-writing-course.com/">technical-writing-course.com</a>). The example source and all four versions are new to this chapter.</p>
+<p>This chapter is adapted from my course presentation, <em>Technical Writing: The Art of Clarity</em>. The four-version comparison follows a model from Nancy Halligan’s <em>A Short Course on Writing Technical Reports</em> (<a href="http://www.technical-writing-course.com/">technical-writing-course.com</a>). The example source and all four versions are new to this chapter. The “Is this plagiarism?” exercise follows the format of Rosiana Azman and Stephen Fox’s presentation <em>Understanding Plagiarism … with Some Help from Dr. Seuss</em> (2013), which uses <em>Green Eggs and Ham</em>; this version uses a public-domain text instead.</p>
 {BACK}'''
 page("citing-sources-and-avoiding-plagiarism","Citing Sources and Avoiding Plagiarism","When and how to cite sources in technical writing, with four ways to use a source, from plagiarism to an effective paraphrase, and the APA reference.",cite)
 
@@ -347,13 +353,32 @@ pbj_good='<p><strong>How to Make a Peanut Butter and Jelly Sandwich</strong></p>
 instr=f"""{CR}<h1>Writing Instructions</h1>
 <p class="lede">Instructions tell a reader how to complete a task, one step at a time. They’re one of the most common technical documents, and one of the easiest to get wrong, because the writer already knows how to do the task and forgets what a beginner doesn’t know.</p>
 <div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
-<li><a href="#detail">Why detail matters</a></li><li><a href="#parts">Parts of a set of instructions</a></li><li><a href="#steps">Writing the steps</a></li><li><a href="#notices">Notes, cautions, and warnings</a></li><li><a href="#visuals">Visuals and screenshots</a></li><li><a href="#test">Testing your instructions</a></li><li><a href="#example">A short example</a></li><li><a href="#assignment">Assignment: Instructions</a></li></ol></div>
+<li><a href="#detail">Why detail matters</a></li><li><a href="#process">Process explanations versus instructions</a></li><li><a href="#parts">Parts of a set of instructions</a></li><li><a href="#steps">Writing the steps</a></li><li><a href="#notices">Notes, cautions, and warnings</a></li><li><a href="#visuals">Visuals and screenshots</a></li><li><a href="#test">Testing your instructions</a></li><li><a href="#example">A short example</a></li><li><a href="#assignment">Assignment: Instructions</a></li></ol></div>
 
 <h2 id="detail">Why detail matters</h2>
 <p>A classic classroom exercise asks students to write instructions for making a peanut butter and jelly sandwich, and then has someone follow them exactly as written. Steps like “put peanut butter on bread” fall apart fast: Open the jar first? With what? How much? Which side of the bread?</p>
 {pair(pbj_bad,pbj_good,"Not enough detail","Enough detail")}
 <p>The second version names the materials, gives amounts, uses one action per step, and ends with the task finished. Scientists care about this for the same reason technical writers do: a procedure is only useful if someone else can repeat it and get the same result.</p>
 
+<h2 id="process">Process explanations versus instructions</h2>
+<p>Instructions and process explanations both describe a sequence of steps, but they do different jobs.</p>
+<div class="tablewrap"><table>
+<caption>Process explanations and instructions compared</caption>
+<thead><tr><th scope="col"></th><th scope="col">Process explanation</th><th scope="col">Instructions</th></tr></thead>
+<tbody>
+<tr><th scope="row">Purpose</th><td>Helps readers understand how something was, is, or will be done</td><td>Helps readers do something themselves</td></tr>
+<tr><th scope="row">Reader’s role</th><td>Learns; doesn’t perform the steps</td><td>Performs each step</td></tr>
+<tr><th scope="row">Point of view</th><td>Third person and objective: <em>The lab technician centrifuges the sample.</em></td><td>Second person and imperative: <em>Centrifuge the sample.</em></td></tr>
+<tr><th scope="row">Detail</th><td>Enough to understand the process, not to repeat it</td><td>Enough to complete every step without help</td></tr>
+<tr><th scope="row">Examples</th><td>How a bill becomes law, how a hospital triages patients, how a vaccine is tested</td><td>How to reset a password, replace a filter, or file a claim</td></tr>
+</tbody></table></div>
+<p>Both work well in an <strong>ABC format</strong>:</p>
+<ul>
+<li><strong>Abstract:</strong> the purpose, a short overview, and any materials or requirements</li>
+<li><strong>Body:</strong> the steps in chronological order</li>
+<li><strong>Conclusion:</strong> what happens next, follow-up steps, and where to send questions</li>
+</ul>
+<p>For a process with steps that happen at the same time, or that branch depending on a decision, consider a flowchart.</p>
 <h2 id="parts">Parts of a set of instructions</h2>
 <dl class="qualities">
 <dt>Title</dt><dd>Name the task, usually starting with “How to”: <em>How to Save a Google Doc as a PDF</em>.</dd>
@@ -374,11 +399,14 @@ instr=f"""{CR}<h1>Writing Instructions</h1>
 <li><strong>Use second person and the imperative mood.</strong> Write <em>Click Save</em>, not <em>The user should click Save</em>.</li>
 <li><strong>Name interface elements exactly as they appear,</strong> and set them in bold: <em>Select <strong>File</strong> &gt; <strong>Download</strong></em>.</li>
 <li><strong>Tell readers what should happen</strong> after important steps, so they know they’re on track: <em>A dialog box opens.</em></li>
-<li><strong>Define terms</strong> your audience may not know, either in the step or in a short glossary.</li>
+<li><strong>Define terms</strong> your audience may not know, in parentheses within the step or in a short glossary: <em>Clear your cache (the temporary files your browser stores).</em></li>
+<li><strong>Keep steps parallel.</strong> If one step starts with a verb, they all should.</li>
+<li><strong>Group long procedures under task headings,</strong> such as <em>Installing the software</em> and <em>Setting up your account</em>.</li>
+<li><strong>Avoid subjective words</strong> such as <em>simply</em>, <em>just</em>, and <em>easy</em>. What’s easy for you may not be for your reader, and the words make a struggling reader feel worse.</li>
 </ul>
 
 <h2 id="notices">Notes, cautions, and warnings</h2>
-<p>Put notices before the step they apply to; a warning after the step comes too late. Use the label that matches the risk, and use it consistently.</p>
+<p>Put notices before the step they apply to; a warning after the step comes too late. If a hazard applies to the whole task, put the notice at the start, before step one. Use the label that matches the risk, and use it consistently.</p>
 <div class="tablewrap"><table>
 <caption>Common notice labels</caption>
 <thead><tr><th scope="col">Label</th><th scope="col">Use it when</th></tr></thead>
@@ -433,7 +461,7 @@ instr=f"""{CR}<h1>Writing Instructions</h1>
 <p>Perform the task yourself as you write, and test your instructions with someone from a general audience before you submit them. Format the document in Times New Roman, 12-point, and cite any sources in APA or MLA style.</p>
 </div>
 <h2 id="sources">Sources and further reading</h2>
-<p>This chapter is adapted from my course materials for the Instructions assignment. The peanut butter and jelly exercise is a long-standing classroom activity; Science Buddies offers a version, <a href="https://www.scientificamerican.com/article/robot-make-me-a-sandwich/">“Robot, Make Me a Sandwich!”</a>, published with <em>Scientific American</em>. The notice labels follow the signal words used in the ANSI Z535 safety-sign standards.</p>
+<p>This chapter is adapted from my course presentation <em>Process Explanations and Instructions</em> and my materials for the Instructions assignment. The peanut butter and jelly exercise is a long-standing classroom activity; Science Buddies offers a version, <a href="https://www.scientificamerican.com/article/robot-make-me-a-sandwich/">“Robot, Make Me a Sandwich!”</a>, published with <em>Scientific American</em>. The notice labels follow the signal words used in the ANSI Z535 safety-sign standards.</p>
 {BACK}"""
 page("writing-instructions","Writing Instructions","How to write clear, testable instructions: parts of a set of instructions, writing steps, notices, screenshots, testing, an example, and the Instructions assignment.",instr)
 

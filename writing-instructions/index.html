@@ -17,13 +17,32 @@
 <main class="band"><article class="prose tw"><p class="crumbs"><a href="/open-textbooks/">Open Textbooks</a> › <a href="/technical-writing/">Technical Writing</a></p><h1>Writing Instructions</h1>
 <p class="lede">Instructions tell a reader how to complete a task, one step at a time. They’re one of the most common technical documents, and one of the easiest to get wrong, because the writer already knows how to do the task and forgets what a beginner doesn’t know.</p>
 <div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
-<li><a href="#detail">Why detail matters</a></li><li><a href="#parts">Parts of a set of instructions</a></li><li><a href="#steps">Writing the steps</a></li><li><a href="#notices">Notes, cautions, and warnings</a></li><li><a href="#visuals">Visuals and screenshots</a></li><li><a href="#test">Testing your instructions</a></li><li><a href="#example">A short example</a></li><li><a href="#assignment">Assignment: Instructions</a></li></ol></div>
+<li><a href="#detail">Why detail matters</a></li><li><a href="#process">Process explanations versus instructions</a></li><li><a href="#parts">Parts of a set of instructions</a></li><li><a href="#steps">Writing the steps</a></li><li><a href="#notices">Notes, cautions, and warnings</a></li><li><a href="#visuals">Visuals and screenshots</a></li><li><a href="#test">Testing your instructions</a></li><li><a href="#example">A short example</a></li><li><a href="#assignment">Assignment: Instructions</a></li></ol></div>
 
 <h2 id="detail">Why detail matters</h2>
 <p>A classic classroom exercise asks students to write instructions for making a peanut butter and jelly sandwich, and then has someone follow them exactly as written. Steps like “put peanut butter on bread” fall apart fast: Open the jar first? With what? How much? Which side of the bread?</p>
 <div class="pair"><div class="ex before"><p class="tag">Not enough detail</p><p><strong>How to Make a Peanut Butter and Jelly Sandwich</strong></p><ol><li>Put peanut butter on bread.</li><li>Put jelly on bread.</li><li>Eat.</li></ol></div><div class="ex after"><p class="tag">Enough detail</p><p><strong>How to Make a Peanut Butter and Jelly Sandwich</strong></p><p class="note">You’ll need: two slices of bread, peanut butter, jelly, a butter knife, and a plate.</p><ol><li>Place two slices of bread side by side on the plate.</li><li>Open the peanut butter jar.</li><li>Use the knife to spread about two tablespoons of peanut butter evenly over one slice.</li><li>Wipe the knife clean, then open the jelly jar.</li><li>Spread about two tablespoons of jelly over the other slice.</li><li>Place one slice on top of the other, spread sides facing in.</li><li>Close both jars.</li></ol></div></div>
 <p>The second version names the materials, gives amounts, uses one action per step, and ends with the task finished. Scientists care about this for the same reason technical writers do: a procedure is only useful if someone else can repeat it and get the same result.</p>
 
+<h2 id="process">Process explanations versus instructions</h2>
+<p>Instructions and process explanations both describe a sequence of steps, but they do different jobs.</p>
+<div class="tablewrap"><table>
+<caption>Process explanations and instructions compared</caption>
+<thead><tr><th scope="col"></th><th scope="col">Process explanation</th><th scope="col">Instructions</th></tr></thead>
+<tbody>
+<tr><th scope="row">Purpose</th><td data-label="Process explanation">Helps readers understand how something was, is, or will be done</td><td data-label="Instructions">Helps readers do something themselves</td></tr>
+<tr><th scope="row">Reader’s role</th><td data-label="Process explanation">Learns; doesn’t perform the steps</td><td data-label="Instructions">Performs each step</td></tr>
+<tr><th scope="row">Point of view</th><td data-label="Process explanation">Third person and objective: <em>The lab technician centrifuges the sample.</em></td><td data-label="Instructions">Second person and imperative: <em>Centrifuge the sample.</em></td></tr>
+<tr><th scope="row">Detail</th><td data-label="Process explanation">Enough to understand the process, not to repeat it</td><td data-label="Instructions">Enough to complete every step without help</td></tr>
+<tr><th scope="row">Examples</th><td data-label="Process explanation">How a bill becomes law, how a hospital triages patients, how a vaccine is tested</td><td data-label="Instructions">How to reset a password, replace a filter, or file a claim</td></tr>
+</tbody></table></div>
+<p>Both work well in an <strong>ABC format</strong>:</p>
+<ul>
+<li><strong>Abstract:</strong> the purpose, a short overview, and any materials or requirements</li>
+<li><strong>Body:</strong> the steps in chronological order</li>
+<li><strong>Conclusion:</strong> what happens next, follow-up steps, and where to send questions</li>
+</ul>
+<p>For a process with steps that happen at the same time, or that branch depending on a decision, consider a flowchart.</p>
 <h2 id="parts">Parts of a set of instructions</h2>
 <dl class="qualities">
 <dt>Title</dt><dd>Name the task, usually starting with “How to”: <em>How to Save a Google Doc as a PDF</em>.</dd>
@@ -44,11 +63,14 @@
 <li><strong>Use second person and the imperative mood.</strong> Write <em>Click Save</em>, not <em>The user should click Save</em>.</li>
 <li><strong>Name interface elements exactly as they appear,</strong> and set them in bold: <em>Select <strong>File</strong> &gt; <strong>Download</strong></em>.</li>
 <li><strong>Tell readers what should happen</strong> after important steps, so they know they’re on track: <em>A dialog box opens.</em></li>
-<li><strong>Define terms</strong> your audience may not know, either in the step or in a short glossary.</li>
+<li><strong>Define terms</strong> your audience may not know, in parentheses within the step or in a short glossary: <em>Clear your cache (the temporary files your browser stores).</em></li>
+<li><strong>Keep steps parallel.</strong> If one step starts with a verb, they all should.</li>
+<li><strong>Group long procedures under task headings,</strong> such as <em>Installing the software</em> and <em>Setting up your account</em>.</li>
+<li><strong>Avoid subjective words</strong> such as <em>simply</em>, <em>just</em>, and <em>easy</em>. What’s easy for you may not be for your reader, and the words make a struggling reader feel worse.</li>
 </ul>
 
 <h2 id="notices">Notes, cautions, and warnings</h2>
-<p>Put notices before the step they apply to; a warning after the step comes too late. Use the label that matches the risk, and use it consistently.</p>
+<p>Put notices before the step they apply to; a warning after the step comes too late. If a hazard applies to the whole task, put the notice at the start, before step one. Use the label that matches the risk, and use it consistently.</p>
 <div class="tablewrap"><table>
 <caption>Common notice labels</caption>
 <thead><tr><th scope="col">Label</th><th scope="col">Use it when</th></tr></thead>
@@ -103,7 +125,7 @@
 <p>Perform the task yourself as you write, and test your instructions with someone from a general audience before you submit them. Format the document in Times New Roman, 12-point, and cite any sources in APA or MLA style.</p>
 </div>
 <h2 id="sources">Sources and further reading</h2>
-<p>This chapter is adapted from my course materials for the Instructions assignment. The peanut butter and jelly exercise is a long-standing classroom activity; Science Buddies offers a version, <a href="https://www.scientificamerican.com/article/robot-make-me-a-sandwich/">“Robot, Make Me a Sandwich!”</a>, published with <em>Scientific American</em>. The notice labels follow the signal words used in the ANSI Z535 safety-sign standards.</p>
+<p>This chapter is adapted from my course presentation <em>Process Explanations and Instructions</em> and my materials for the Instructions assignment. The peanut butter and jelly exercise is a long-standing classroom activity; Science Buddies offers a version, <a href="https://www.scientificamerican.com/article/robot-make-me-a-sandwich/">“Robot, Make Me a Sandwich!”</a>, published with <em>Scientific American</em>. The notice labels follow the signal words used in the ANSI Z535 safety-sign standards.</p>
 <p class="back"><a href="/technical-writing/">← Back to Technical Writing</a></p><div class="license"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license"><img src="/assets/cc-by-nc-sa.svg" alt="Creative Commons BY-NC-SA 4.0 license" width="88" height="31"></a><p>Commentary, study questions and original materials © Anita Gregory, PhD, licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a>. You may share and adapt them for non-commercial purposes with credit, as long as you share your version under the same license. Reprinted texts are in the public domain.</p></div></article></main>
 <section class="signup-band jacket"><div class="prose"><h2>Get occasional updates</h2><p>New writing and student guides, a few times a year.</p><form class="signup" action="https://app.kit.com/forms/10256160/subscriptions" method="post">
   <label for="su-email">Email address</label>
