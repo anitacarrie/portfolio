@@ -899,7 +899,7 @@ rc=f"""{CR}<h1>Résumés and Cover Letters</h1>
 <h3 id="format">Format</h3>
 <ul>
 <li>Use one readable font, 10 to 12 points, with clear headings and consistent spacing.</li>
-<li>Skip photos, graphics, and text boxes, which many applicant tracking systems can’t read.</li>
+<li>Skip photos, graphics, columns, and text boxes, which many applicant tracking systems can’t read. To test yours, try the <a href="/lab-testing-your-resume-with-ai/">Testing Your Résumé with an AI Tool</a> lab.</li>
 <li>Leave off references, “References available upon request,” and personal details such as age or marital status.</li>
 <li>Save and send it as a PDF unless the employer asks for another format, and give the file a professional name: <em>Ramirez_Jordan_Resume.pdf</em>.</li>
 </ul>
@@ -1047,13 +1047,50 @@ bi=f"""{CR}<h1>Lab: What Not to Do in an Interview</h1>
 {BACK}"""
 page("lab-what-not-to-do-in-an-interview","Lab: What Not to Do in an Interview","A self-check lab: watch a video of a bad job interview, list unprofessional behaviors, and say what the candidate should have done instead.",bi)
 
+
+# ---------------- Lab: AI resume check ----------------
+ai=f"""{CR}<h1>Lab: Testing Your Résumé with an AI Tool</h1>
+<p class="lede">For many jobs today, your résumé is read by software before a person sees it. Employers use applicant tracking systems, many with AI features, to sort, search, and rank applications. If the software can’t read your résumé correctly, a qualified person can be screened out. Creative layouts, graphics, columns, and text boxes look good to people but often confuse these systems.</p>
+<aside class="callout"><div class="kg-callout-text"><strong>Self-check.</strong> Run your own résumé and cover letter through one tool, then answer the questions below. The most important question is whether the tool understood your résumé.</div></aside>
+<h2 id="tools">Choose one tool</h2>
+<dl class="qualities">
+<dt>Writing checkers</dt><dd>Grammar and style tools such as <a href="https://www.grammarly.com/">Grammarly</a> (free version) or <a href="https://www.paperrater.com/">PaperRater</a>. Good for errors and clarity; they won’t tell you how a hiring system reads your layout.</dd>
+<dt>Résumé checkers</dt><dd>Job-search tools such as <a href="https://resumeworded.com/">Resume Worded</a> or <a href="https://www.jobscan.co/">Jobscan</a> (free versions). Some compare your résumé to a job posting and show what they extracted from it.</dd>
+<dt>Generative AI</dt><dd>Chatbots such as ChatGPT, Claude, or Gemini. Flexible, but the feedback is only as good as your prompt.</dd>
+</dl>
+<h3 id="prompt">A starting prompt for generative AI</h3>
+{box("Sample prompt",'<p>I’m applying for the job posting below. First, list the information you can extract from my résumé: my name, contact details, education, each job with dates, and skills. Then tell me which requirements in the posting my résumé and cover letter don’t clearly address. Don’t rewrite my documents; give me feedback I can act on myself.</p><p>[Paste the job posting]<br>[Paste your résumé]<br>[Paste your cover letter]</p>',"specimen")}
+<p>Asking the tool to <em>extract</em> information first shows you what it actually understood. Asking for feedback rather than a rewrite keeps the documents in your own voice.</p>
+<aside class="callout"><div class="kg-callout-text"><strong>Protect your privacy.</strong> Before pasting or uploading, remove your street address and phone number, or replace them with placeholders. Read the tool’s privacy policy if you’re not sure what happens to what you upload.</div></aside>
+<h2 id="reflect">Reflect</h2>
+<ol class="questions">
+<li>Did the tool understand your résumé clearly? Compare what it extracted, such as job titles, dates, and skills, with what you wrote.</li>
+<li>Did anything get lost, scrambled, or misread? What part of your layout might have caused that?</li>
+<li>What areas should you improve before sending these documents with an application?</li>
+<li>Did the tool help you find any of those areas? What did it miss, or get wrong?</li>
+</ol>
+<details><summary>Check your thinking: signs a résumé is hard for software to read</summary>
+<dl class="qualities">
+<dt>Columns and text boxes</dt><dd>Text gets read out of order, so a job title can end up attached to the wrong employer.</dd>
+<dt>Graphics and icons</dt><dd>Skill bars, charts, logos, and icons for phone and email are often skipped entirely.</dd>
+<dt>Headers and footers</dt><dd>Some systems ignore them, so contact information placed there can disappear.</dd>
+<dt>Creative headings</dt><dd>“Where I’ve Been” instead of <em>Experience</em> can keep a section from being recognized.</dd>
+<dt>Missing keywords</dt><dd>If the posting says “customer service” and your résumé says “helping guests,” a keyword search may not match.</dd>
+<dt>Inconsistent dates</dt><dd>Mixed formats such as “Jan 2024,” “3/23,” and “Summer ’22” are harder to parse; pick one.</dd>
+</dl>
+<p>Remember that these tools make mistakes too. Treat their feedback as a second opinion, not a verdict.</p>
+</details>
+<p>See also <a href="/resumes-and-cover-letters/">Résumés and Cover Letters</a>.</p>
+{BACK}"""
+page("lab-testing-your-resume-with-ai","Lab: Testing Your Résumé with an AI Tool","A self-check lab: run your résumé and cover letter through a writing, résumé, or AI tool, check whether it understood them, and decide what to improve.",ai)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
 ("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
 ("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Lab: Peer Review of a Brochure Draft","lab-peer-review-brochure"),L("Usability and Accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
-("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
+("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Lab: Testing Your Résumé with an AI Tool","lab-testing-your-resume-with-ai"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
 ("Research and persuasion",[L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
 u='<div class="units">'+"".join(f'<h2>{n}</h2><ul>{"".join(i)}</ul>' for n,i in units)+'</div>'
