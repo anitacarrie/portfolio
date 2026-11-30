@@ -633,11 +633,179 @@ aud=f"""{CR}<h1>Lab: Instructions for Two Audiences</h1>
 {BACK}"""
 page("lab-instructions-for-two-audiences","Lab: Instructions for Two Audiences","A self-check lab: outline instructions for making a peanut butter and jelly sandwich for an alien and for a Brit, then compare how audience changes your writing.",aud)
 
+
+# ---------------- Document design ----------------
+def bars(vals,ymin,ymax,title,desc):
+    W,H,pl,pb,pt=300,190,40,26,14; n=len(vals); bw=(W-pl-20)/n
+    out=[f'<svg viewBox="0 0 {W} {H}" role="img" aria-labelledby="t{ymin} d{ymin}" class="chart"><title id="t{ymin}">{title}</title><desc id="d{ymin}">{desc}</desc>']
+    for k in range(5):
+        v=ymin+(ymax-ymin)*k/4; y=H-pb-(H-pb-pt)*k/4
+        out.append(f'<line x1="{pl}" x2="{W-10}" y1="{y:.1f}" y2="{y:.1f}" class="grid"/><text x="{pl-6}" y="{y+4:.1f}" text-anchor="end" class="lab">{v:g}</text>')
+    for k,(lab,v) in enumerate(vals):
+        h=(H-pb-pt)*(v-ymin)/(ymax-ymin); x=pl+10+k*bw
+        out.append(f'<rect x="{x:.1f}" y="{H-pb-h:.1f}" width="{bw-20:.1f}" height="{h:.1f}" class="bar"/><text x="{x+(bw-20)/2:.1f}" y="{H-8}" text-anchor="middle" class="lab">{lab}</text>')
+    return "".join(out)+"</svg>"
+V=[("2023",48),("2024",50),("2025",52)]
+chart_bad=bars(V,46,52,"Truncated axis","Bar chart with the vertical axis starting at 46, which makes a rise from 48 to 52 look like the bars quadrupled.")
+chart_good=bars(V,0,60,"Axis from zero","The same data with the vertical axis starting at zero, showing a modest rise from 48 to 52.")
+dd=f"""{CR}<h1>Document Design and Visuals</h1>
+<p class="lede">Readers decide whether a document looks easy or hard before they read a word. Design choices such as white space, headings, lists, fonts, color, and graphics shape that first impression, and they determine how quickly readers can find what they need.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#white">White space</a></li><li><a href="#layout">Margins, spacing, and paragraphs</a></li><li><a href="#lists">Lists</a></li><li><a href="#fonts">Fonts</a></li><li><a href="#color">Color</a></li><li><a href="#graphics">Graphics</a></li><li><a href="#types">Choosing the right graphic</a></li><li><a href="#misuse">Misleading graphics</a></li><li><a href="#practice">Practice</a></li></ol></div>
+<h2 id="white">White space</h2>
+<p>White space is any part of the page without text or images: margins, the space between paragraphs, the room around headings and graphics. It isn’t wasted space. It groups related information, separates unrelated information, and gives the reader’s eye a place to rest. A page crammed edge to edge looks like work before anyone starts reading.</p>
+<h2 id="layout">Margins, spacing, and paragraphs</h2>
+<ul>
+<li><strong>Margins:</strong> 1 to 1.5 inches on all sides.</li>
+<li><strong>Headings:</strong> place headings and subheadings at the left margin, with more space above a heading than below it, so it clearly belongs to the text that follows. A thin rule (line) above a major heading can help separate sections.</li>
+<li><strong>Line spacing:</strong> single-space short documents such as letters, memos, and short reports, and add a blank line between paragraphs instead of indenting.</li>
+<li><strong>Paragraphs:</strong> one topic per paragraph, and in technical writing, usually no more than ten sentences, often far fewer.</li>
+</ul>
+<h2 id="lists">Lists</h2>
+<p>Lists pull important points out of paragraphs so readers can see and scan them.</p>
+<ul>
+<li><strong>Keep lists short,</strong> about five to nine items. Break longer lists into groups under subheadings.</li>
+<li><strong>Use numbers</strong> when order matters, as in steps, or when readers need to refer to items by number. Use bullets otherwise.</li>
+<li><strong>Make items parallel.</strong> Start every item with the same part of speech and use the same grammatical form. <em>Install the software, create an account, sign in</em> is parallel; <em>Install the software, account creation, then you sign in</em> is not.</li>
+<li><strong>Fragments are fine in lists,</strong> as long as you treat every item the same way.</li>
+<li><strong>Indent lists and use hanging bullets or numbers,</strong> so wrapped lines line up under the text, not under the bullet.</li>
+<li><strong>Be consistent</strong> with capitalization and end punctuation.</li>
+</ul>
+<h2 id="fonts">Fonts</h2>
+<ul>
+<li>Use 10- to 12-point type for body text. Assignments in this course use 12-point.</li>
+<li>Headings may use a different font from body text, which helps them stand out.</li>
+<li>Limit a document to two fonts, and use bold and italics sparingly.</li>
+<li>Avoid novelty and script fonts for anything people need to read; they’re hard to read and look unprofessional.</li>
+</ul>
+<h2 id="color">Color</h2>
+<p>Before adding color, consider:</p>
+<ul>
+<li><strong>Purpose.</strong> Color should do a job: highlight a warning, group related items, or match an organization’s brand.</li>
+<li><strong>Cost and output.</strong> Color printing costs more, and many documents get printed or photocopied in black and white. Check that yours still works in grayscale.</li>
+<li><strong>Culture.</strong> Colors carry different meanings in different cultures. White is associated with weddings in some places and with mourning in others; red can signal danger, luck, or celebration.</li>
+<li><strong>Accessibility.</strong> Red-green color vision deficiency affects about 1 in 12 men of Northern European ancestry. Never use color as the only way to convey meaning, and keep strong contrast between text and background.</li>
+</ul>
+<h2 id="graphics">Graphics</h2>
+<p>Every graphic should earn its place. Ask three questions:</p>
+<ol>
+<li><strong>Purpose:</strong> Does it help the reader understand something faster or better than text alone?</li>
+<li><strong>Accuracy:</strong> Is the data correct, and does the graphic represent it honestly?</li>
+<li><strong>Credit:</strong> If you didn’t create it, or the data came from somewhere else, have you cited the source?</li>
+</ol>
+<p>Then place it well:</p>
+<ul>
+<li>Put the graphic on the same page as the text that refers to it, right after the first reference, when you can.</li>
+<li>Put a complex graphic on the facing page, or in an appendix if readers only need it for reference.</li>
+<li>Refer to every graphic in your text (<em>see Figure 2</em>), and give it a number, a title, and a caption.</li>
+<li>Leave white space around it, and don’t crowd several graphics together.</li>
+<li>Add alt text to every graphic in a digital document.</li>
+</ul>
+<h2 id="types">Choosing the right graphic</h2>
+<div class="tablewrap"><table>
+<caption>Six common types of graphics</caption>
+<thead><tr><th scope="col">Type</th><th scope="col">Best for</th><th scope="col">Tips</th></tr></thead>
+<tbody>
+<tr><th scope="row">Table</th><td>Exact values and comparisons across several categories</td><td>Label rows and columns clearly; keep it as simple as the data allows.</td></tr>
+<tr><th scope="row">Pie chart</th><td>Parts of a whole, such as percentages of a budget</td><td>Use few slices; start at 12 o’clock and arrange slices clockwise from largest to smallest.</td></tr>
+<tr><th scope="row">Bar chart</th><td>Comparing amounts across categories</td><td>Limit the number of bars; keep bar width and spacing equal; start the axis at zero.</td></tr>
+<tr><th scope="row">Line chart</th><td>Trends over time</td><td>Use few lines and label each one directly.</td></tr>
+<tr><th scope="row">Flowchart</th><td>Processes, decisions, and sequences</td><td>Use standard shapes and arrows that flow in one direction.</td></tr>
+<tr><th scope="row">Technical drawing or photo</th><td>Showing what something looks like or how parts fit together, especially in instructions</td><td>Label parts and crop out distractions.</td></tr>
+</tbody></table></div>
+<h2 id="misuse">Misleading graphics</h2>
+<p>A graphic can be accurate and still mislead. Common problems include an axis that doesn’t start at zero, distorted 3D effects, uneven scales, and leaving out data that doesn’t fit the story. Both charts below show the same hypothetical numbers.</p>
+<div class="pair"><figure class="ex before"><p class="tag">Misleading</p>{chart_bad}<figcaption>The axis starts at 46, so a rise from 48 to 52 looks enormous.</figcaption></figure>
+<figure class="ex after"><p class="tag">Honest</p>{chart_good}<figcaption>The axis starts at zero, so the rise looks as modest as it is.</figcaption></figure></div>
+<h2 id="practice">Practice</h2>
+<ol class="questions">
+<li>Find a flyer, form, or web page that feels cluttered. Name two design changes that would make it easier to read.</li>
+<li>Rewrite this list so it’s parallel: <em>Checking the oil; replace the filter; the tires should be rotated.</em></li>
+<li>Which type of graphic would you use to show (a) the steps to apply for financial aid, (b) monthly enrollment over five years, (c) how a scholarship fund is divided?</li>
+<li>Print a page of your own writing in grayscale. Does anything you marked with color lose its meaning?</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<p>This chapter is adapted from my course presentation <em>Visual Design</em>. </p>
+<ul class="refs"><li>MedlinePlus Genetics. (n.d.). <em>Color vision deficiency</em>. National Library of Medicine. <a href="https://medlineplus.gov/genetics/condition/color-vision-deficiency/">https://medlineplus.gov/genetics/condition/color-vision-deficiency/</a></li></ul>
+{BACK}"""
+page("document-design-and-visuals","Document Design and Visuals","White space, layout, lists, fonts, color, graphics, choosing the right chart, and spotting misleading graphics.",dd)
+
+# ---------------- Brochure ----------------
+panels=('<figure class="trifold" aria-label="Tri-fold brochure panel layout">'
+'<div class="side"><p class="sidelabel">Outside (printed side 1)</p><div class="row3"><div><b>5</b>Back flap: testimonials, coupons</div><div><b>6</b>Back: contact information, map, sources</div><div class="cover"><b>1</b>Front cover: the hook</div></div></div>'
+'<div class="side"><p class="sidelabel">Inside (printed side 2)</p><div class="row3"><div><b>2</b>Overview and FAQ</div><div><b>3</b>Details</div><div><b>4</b>Details</div></div></div>'
+'<figcaption>Panel layout for a tri-fold brochure printed on landscape letter paper. Panel 1 is on the right of the outside sheet, so it becomes the front when the brochure is folded.</figcaption></figure>')
+br=f"""{CR}<h1>Designing a Brochure</h1>
+<p class="lede">A brochure has to win a reader’s attention in seconds, then deliver information in small, well-organized pieces. That makes it a good place to practice everything in <a href="/document-design-and-visuals/">Document Design and Visuals</a>: white space, headings, lists, color, and graphics, all working together to persuade.</p>
+<h2 id="topic">1. Narrow your topic</h2>
+<p>Cover one product or service per brochure. A brochure that tries to cover everything ends up saying nothing memorable.</p>
+<h2 id="reader">2. Put yourself in your reader’s shoes</h2>
+<ul>
+<li>Identify your target audience. For most brochures, including the course assignment, that’s a general public audience.</li>
+<li>Choose a tone that sells without overwhelming.</li>
+<li>Don’t talk over your readers’ heads, and don’t insult their intelligence.</li>
+</ul>
+<h2 id="benefits">3. Stress the benefits</h2>
+<ul>
+<li>Lead with what the product or service does for the reader.</li>
+<li>Give evidence quickly, and cut anything that isn’t relevant.</li>
+<li>Consider a FAQ section; it answers questions before readers have to ask.</li>
+<li>Include a logo, a short blurb about the company, and who to contact. If you didn’t create the logo, cite it.</li>
+</ul>
+<h2 id="layout">4. Set up the layout</h2>
+<p>A tri-fold brochure is one sheet of landscape paper, printed on both sides and folded into thirds, which gives you six panels.</p>
+{panels}
+<dl class="qualities">
+<dt>Panel 1</dt><dd>The front cover. This is your hook: a strong visual and a few words that make someone pick the brochure up.</dd>
+<dt>Panel 2</dt><dd>The first inside panel. Give a broad overview; a FAQ works well here.</dd>
+<dt>Panels 3 and 4</dt><dd>The rest of the inside. Go into detail and explain.</dd>
+<dt>Panel 5</dt><dd>The back flap. Use it for testimonials or coupons. Cite any testimonial from an outside source.</dd>
+<dt>Panel 6</dt><dd>The middle of the back. Put contact information here, such as phone, email, website, and a map, plus your source citations.</dd>
+</dl>
+<h2 id="space">5. Make the most of your space</h2>
+<ul>
+<li>Don’t write too much, and don’t shrink the text to fit more in. Too much text scares readers off.</li>
+<li>Let pictures and graphs do some of the work, with a few words to explain them.</li>
+<li>Use headings that stand out to break up each panel.</li>
+</ul>
+<h2 id="hints">6. Final checks</h2>
+<ul>
+<li>Avoid industry jargon and buzzwords.</li>
+<li>Keep sentences short.</li>
+<li>Remember your goal: persuade the reader to try the product or service.</li>
+<li>Proofread for spelling and grammar, then print a test copy and fold it, to make sure every panel lands where you expect.</li>
+</ul>
+<h2 id="templates">7. Using a template</h2>
+<p>In Microsoft Word, go to <strong>File</strong> &gt; <strong>New</strong> and search for <em>brochure</em>. Microsoft Publisher also has brochure templates. Replace the sample pictures (<strong>Insert</strong> &gt; <strong>Pictures</strong>) and all of the sample text.</p>
+<aside class="callout"><div class="kg-callout-text"><strong>Note:</strong> A template doesn’t guarantee good design. Check every panel against the principles in this chapter, and change what doesn’t work.</div></aside>
+<h2 id="assignment">Assignment: Visual Design</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>Create a two-page, six-panel brochure that promotes a product or service to a public audience. The product or service can be real or one you invent.</p>
+<ul>
+<li>Select, create, and use visual design elements appropriately.</li>
+<li>Include at least one graphic or table that you created yourself.</li>
+<li>Give visual elements appropriate headings and captions.</li>
+<li>Cite all images, visual elements, and information from other sources in APA or MLA style on panel six.</li>
+<li>Use a Word brochure template, or build your own with Word’s landscape and column features or Microsoft Publisher.</li>
+</ul></div>
+<h2 id="selfcheck">Self-check</h2>
+<ol class="questions">
+<li>Would someone pick up your brochure based on the cover alone?</li>
+<li>Can a reader find the main benefit in five seconds?</li>
+<li>Is there white space on every panel?</li>
+<li>Does every visual have a heading or caption, and is every borrowed element cited on panel six?</li>
+<li>Did you print and fold a test copy?</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<p>This chapter is adapted from my course handout <em>How to Write Brochures</em>.</p>
+{BACK}"""
+page("designing-a-brochure","Designing a Brochure","How to plan and lay out a tri-fold brochure: topic, audience, benefits, panel layout, space, templates, and the Visual Design assignment.",br)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
 ("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
-("Designing documents",[L("Document Design and Visuals"),L("Usability and Accessibility")]),
+("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Usability and Accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
 ("Getting the job",[L("Résumés and Cover Letters"),L("Preparing for the Interview")]),
 ("Research and persuasion",[L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),

@@ -109,3 +109,10 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .tw details[open] summary{margin-bottom:6px}.tw details p{margin:.3em 0}
 .tw .ex.specimen{border-left-color:var(--soft);font-size:.95em}
 .tw details dl.qualities{margin:.6em 0}
+.tw svg.chart{width:100%;height:auto;display:block}.tw svg.chart .bar{fill:var(--link)}.tw svg.chart .grid{stroke:var(--line);stroke-width:1}.tw svg.chart .lab{fill:var(--soft);font:12px Inter,system-ui,sans-serif}
+.tw figure.ex{margin:0}.tw figcaption{font-size:.88em;color:var(--soft);margin-top:6px}
+.tw .trifold{margin:1.2em 0}.tw .trifold .side{margin:0 0 12px}.tw .trifold .sidelabel{font-weight:600;font-size:.9em;margin:0 0 6px}
+.tw .row3{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);border-radius:6px;overflow:hidden}
+.tw .row3>div{padding:12px;min-height:110px;border-left:1px dashed var(--soft);font-size:.9em;line-height:1.4}.tw .row3>div:first-child{border-left:0}
+.tw .row3 b{display:block;font:700 1.6em/1 Newsreader,Georgia,serif;margin-bottom:6px}
+.tw .row3 .cover{background:var(--lilac)}
