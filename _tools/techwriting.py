@@ -1206,7 +1206,7 @@ lme=f"""{CR}<h1>Letters, Memos, and Email</h1>
 <h2 id="proposals">Informal proposals</h2>
 <p>A proposal is a persuasive document: it tries to convince readers to adopt an idea, a project, a product, or a service. Readers might be people inside your organization, clients, or funders. Some proposals are <strong>solicited</strong>, written in response to a request, and some are <strong>unsolicited</strong>, written because you see a need.</p>
 <p>Organizations often ask for proposals with an <strong>RFP</strong>, or request for proposals, when they want several approaches to a problem, competing prices or bids, or applications for grants and fellowships.</p>
-<p>An <strong>informal proposal</strong> is short, usually one to three pages, and uses letter or memo format. A <strong>formal proposal</strong> is much longer and has distinct parts, such as a title page, table of contents, and executive summary; it gets its own chapter later in this book.</p>
+<p>An <strong>informal proposal</strong> is short, five pages or fewer, and uses letter or memo format. A <strong>formal proposal</strong> is longer and has distinct parts, such as a title page, table of contents, and executive summary; see <a href="/writing-a-formal-proposal/">Writing a Formal Proposal</a>.</p>
 <h3 id="abc">Use the ABC format</h3>
 <dl class="qualities">
 <dt>Abstract</dt><dd>An opening summary: the problem in a sentence or two and the solution you propose.</dd>
@@ -1581,6 +1581,73 @@ apc=f"""{CR}<h1>Audience, Purpose, and Context</h1>
 {BACK}"""
 page("audience-purpose-and-context","Audience, Purpose, and Context","How to analyze primary and secondary readers, state your purpose, and account for context, with an audience analysis worksheet and a sample.",apc)
 
+
+# ---------------- Formal proposal ----------------
+fp=f"""{CR}<h1>Writing a Formal Proposal</h1>
+<p class="lede">A proposal is a document written to convince readers to adopt an idea, a product, or a service. A formal proposal is built almost exactly like a formal report, with the same nine parts. The difference is purpose: a report informs and analyzes, while a proposal persuades readers to take a specific action.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#kinds">Kinds of proposals</a></li><li><a href="#vs">Reports and proposals compared</a></li><li><a href="#parts">The nine parts, tuned for persuasion</a></li><li><a href="#benefits">Features and benefits</a></li><li><a href="#ideas">Finding a topic</a></li><li><a href="#assignment">Assignment</a></li><li><a href="#check">Self-check</a></li></ol></div>
+<h2 id="kinds">Kinds of proposals</h2>
+<ul>
+<li><strong>Solicited or unsolicited.</strong> A solicited proposal answers a request; an unsolicited proposal is one you initiate because you see a need.</li>
+<li><strong>RFPs.</strong> Organizations send out a request for proposals when they want approaches to a problem, bids or pricing, or applications for grants and fellowships. An RFP sets out what the proposal must include, and you must follow it exactly.</li>
+<li><strong>In-house, sales, and grant proposals.</strong> In-house proposals go to decision-makers in your own organization; sales proposals go to potential clients; grant proposals ask a funder for money for a project.</li>
+</ul>
+<div class="tablewrap"><table><caption>Informal and formal proposals</caption><thead><tr><th scope="col"></th><th scope="col">Informal proposal</th><th scope="col">Formal proposal</th></tr></thead><tbody>
+<tr><th scope="row">Length</th><td>Five pages or fewer</td><td>More than five pages</td></tr>
+<tr><th scope="row">Projects</th><td>Small</td><td>Larger</td></tr>
+<tr><th scope="row">Format</th><td>Letter or memo, using the ABC format</td><td>Nine parts, like a formal report</td></tr>
+</tbody></table></div>
+<p>For informal proposals, see <a href="/letters-memos-and-email/#proposals">Letters, Memos, and Email</a>.</p>
+<h2 id="vs">Reports and proposals compared</h2>
+<p>You might write a report that evaluates a product and a proposal to adopt it. The topic is the same, but every section of the proposal is aimed at persuasion.</p>
+{pair('<p><strong>Report</strong></p><p>Purpose: inform and analyze.</p><p>Discussion: what we found, presented objectively.</p><p>Conclusion: what the findings mean and what we recommend.</p>','<p><strong>Proposal</strong></p><p>Purpose: persuade readers to act.</p><p>Discussion: why this solution is the right one, how it will work, and what it will cost.</p><p>Conclusion: a clear call to adopt the proposal, and the benefits of doing so.</p>',"Formal report","Formal proposal")}
+<h2 id="parts">The nine parts, tuned for persuasion</h2>
+<p>The parts are the same as in a <a href="/writing-a-formal-report/#parts">formal report</a>. Here’s what changes:</p>
+<dl class="qualities">
+<dt>1. Cover or title page</dt><dd>Make the title state what you’re proposing: <em>A Proposal to Add Telehealth Follow-Up Visits</em>.</dd>
+<dt>2. Letter or memo of transmittal</dt><dd>A letter for external readers, a memo for internal ones. Name the proposal and its main benefit.</dd>
+<dt>3. Table of contents</dt><dd>Finish it last, once page numbers are final.</dd>
+<dt>4. List of illustrations</dt><dd>As in a report.</dd>
+<dt>5. Executive summary</dt><dd>The most persuasive page in the document, because it may be the only one a decision-maker reads. Summarize the problem or opportunity, your solution, its main benefits, and what you’re asking for. Write it last.</dd>
+<dt>6. Introduction</dt><dd>Introduce the problem or opportunity and why it matters now. Because proposal readers are often a mix of technical and non-technical people, define the key terms and ideas readers need to understand your proposal.</dd>
+<dt>7. Discussion sections</dt><dd>Describe the solution, its features and benefits, and why it’s feasible. Address readers’ likely concerns, and lay out the implementation plan: steps, timeline, people, and costs.</dd>
+<dt>8. Conclusion</dt><dd>Restate the key benefits and clearly ask for the action you want. Leave no doubt about what should happen next.</dd>
+<dt>9. Appendices</dt><dd>Supporting data, detailed budgets, research, and references.</dd>
+</dl>
+<h2 id="benefits">Features and benefits</h2>
+<p>A <strong>feature</strong> is what something is or does. A <strong>benefit</strong> is what that feature does for the reader. Proposals persuade with benefits, backed by features.</p>
+{pair('<p>The scheduling system includes automated text reminders.</p>','<p>Automated text reminders could reduce missed appointments, recovering revenue and freeing staff from reminder calls.</p>',"Feature only","Feature plus benefit")}
+<h2 id="ideas">Finding a topic</h2>
+<p>Think about a business or organization in the field you plan to work in. What could it offer, or do better?</p>
+<ul>
+<li>A <strong>product</strong> you’d like a business in your field to offer</li>
+<li>A <strong>service</strong> you’d like a business in your field to offer</li>
+<li>A way for an organization to <strong>operate better or more efficiently</strong></li>
+</ul>
+<h2 id="assignment">Assignment: Formal Proposal</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>Write a formal proposal of seven to nine pages that includes all nine parts. The topic must come from your intended field of employment.</p>
+<ul>
+<li>The audience is external, so use a <strong>letter of transmittal</strong>.</li>
+<li>Because proposal readers often include both technical and non-technical people, your introduction must explain the terms and ideas needed to understand your proposal.</li>
+<li>Include an introduction, a description of features and benefits, and a conclusion.</li>
+<li>The cover page, table of contents, and list of illustrations don’t count toward the page length.</li>
+</ul></div>
+<h2 id="check">Self-check</h2>
+<ol class="questions">
+<li>Could a busy decision-maker understand what you propose, and why, from the executive summary alone?</li>
+<li>Does your introduction define every term a non-technical reader would need?</li>
+<li>Does each feature you describe come with a benefit to the reader?</li>
+<li>Have you answered the reader’s likely objections, such as cost, time, or risk?</li>
+<li>Does your conclusion ask for a specific action?</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<p>This chapter is adapted from my course materials <em>Proposals</em> and <em>Formal Proposals</em>. For more detail and a full sample proposal, see the chapter on proposals in Pfeiffer and Adkins.</p>
+<ul class="refs"><li>Pfeiffer, W. S., &amp; Adkins, K. A. (2012). <em>Technical communication fundamentals</em>. Pearson.</li></ul>
+{BACK}"""
+page("writing-a-formal-proposal","Writing a Formal Proposal","How formal proposals differ from formal reports, kinds of proposals and RFPs, the nine parts tuned for persuasion, features and benefits, and the Formal Proposal assignment.",fp)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
@@ -1589,7 +1656,7 @@ units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","n
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email","letters-memos-and-email")]),
 ("Presenting and collaborating",[L("Working in Groups","working-in-groups"),L("Delivering Presentations","delivering-presentations")]),
 ("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Lab: Testing Your Résumé with an AI Tool","lab-testing-your-resume-with-ai"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
-("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report","writing-a-formal-report"),L("Lab: The Four Common Reports in Your Field","lab-four-common-reports")]),
+("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal","writing-a-formal-proposal"),L("Writing a Formal Report","writing-a-formal-report"),L("Lab: The Four Common Reports in Your Field","lab-four-common-reports")]),
 ("Review",[L("Midterm Review","midterm-review")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
 u='<div class="units">'+"".join(f'<h2>{n}</h2><ul>{"".join(i)}</ul>' for n,i in units)+'</div>'
