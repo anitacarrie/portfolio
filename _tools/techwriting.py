@@ -1084,6 +1084,56 @@ ai=f"""{CR}<h1>Lab: Testing Your Résumé with an AI Tool</h1>
 {BACK}"""
 page("lab-testing-your-resume-with-ai","Lab: Testing Your Résumé with an AI Tool","A self-check lab: run your résumé and cover letter through a writing, résumé, or AI tool, check whether it understood them, and decide what to improve.",ai)
 
+
+# ---------------- Evaluating sources ----------------
+def vid(i,title): return f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{i}" title="{title}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note"><a href="https://youtu.be/{i}">Watch on YouTube</a>. Turn on captions with the CC button.</p>'
+srcs=[("A product page from a company that sells water filters, explaining why tap water is unsafe","Purpose is the problem: the page exists to sell filters. It may cite real data, but check its claims against an independent source such as the EPA or your local water utility.","Use with caution"),
+("A 2009 government report on smartphone use among college students","Authority and reliability are strong, but currency fails for a fast-changing topic. Look for a newer report, or use this one only for historical comparison.","Probably not"),
+("A peer-reviewed journal article from last year, written by nursing researchers, on hand-washing compliance in hospitals","Current, evidence-based, written by experts, and meant to inform. This passes all four tests.","Yes"),
+("An anonymous blog post with no sources claiming a supplement cures anxiety","No author, no evidence, and likely a sales or attention motive. It fails authority, reliability, and purpose.","No")]
+quiz='<ol class="quiz">'+"".join(f'<li><p>{a}</p><details><summary>Would you use it?</summary><p><strong>{v}.</strong> {e}</p></details></li>' for a,e,v in srcs)+'</ol>'
+ev=f"""{CR}<h1>Evaluating and Organizing Research</h1>
+<p class="lede">Technical communication is about how we communicate ideas, but those ideas also have to be credible and supported. Sometimes support comes from internal research, such as your organization’s own data, and sometimes from external sources. Either way, you need to judge whether a source deserves your reader’s trust, and keep track of what came from where.</p>
+<h2 id="before">Before you watch</h2>
+<p>Think about a time you relied on a source that later turned out to be questionable. What did you learn? What do you hope to learn about evaluating and organizing sources?</p>
+<h2 id="crap">The CRAP test</h2>
+<p>The CRAP test is a quick way to evaluate any source. (You may also see a longer version, the CRAAP test, which adds a separate check for relevance.)</p>
+<dl class="qualities">
+<dt>Currency</dt><dd>Is the information up to date, and recent enough for your topic?</dd>
+<dt>Reliability</dt><dd>Is it accurate and supported by evidence, such as data, citations, or a clear method?</dd>
+<dt>Authority</dt><dd>Who wrote or published it, and what are their qualifications?</dd>
+<dt>Purpose</dt><dd>Why does it exist: to inform, persuade, entertain, or sell?</dd>
+</dl>
+{vid("FKaH7PlXx1Q","Evaluating Sources with the CRAP Test, by Columbus State Library")}
+<h2 id="why">Why credibility matters</h2>
+<ul>
+<li><strong>Better decisions.</strong> Readers act on technical documents. Credible sources mean they act on accurate information.</li>
+<li><strong>Integrity.</strong> Checking sources keeps misinformation out of your work.</li>
+<li><strong>Persuasion.</strong> Reliable sources make your recommendations and arguments stronger.</li>
+</ul>
+<h2 id="try">Try it: would you use this source?</h2>
+<p>Imagine each source below turned up while you were researching a report. Apply the CRAP test, decide, then open the answer.</p>
+{quiz}
+<h2 id="notes">Organizing your research</h2>
+<p>Disorganized notes are one of the most common causes of accidental plagiarism: weeks later, you can’t remember which words are yours and which you copied.</p>
+{vid("tEnctzdmC3M","Taking Notes for Research Papers, by Jared Chandler")}
+<ul>
+<li><strong>Record the full citation</strong> for every source as soon as you find it: author, date, title, publisher, and URL or DOI.</li>
+<li><strong>Tag every note with its source</strong> and page or paragraph number.</li>
+<li><strong>Mark exact words with quotation marks</strong> in your notes, every time.</li>
+<li><strong>Write paraphrases with the source closed,</strong> then check them against the original.</li>
+<li><strong>Keep your own ideas separate,</strong> for example with your initials or a different color.</li>
+<li><strong>Use a system,</strong> whether a spreadsheet, a document with headings, or a citation manager such as Zotero.</li>
+</ul>
+<p>For more on quoting, paraphrasing, and citing, see <a href="/citing-sources-and-avoiding-plagiarism/">Citing Sources and Avoiding Plagiarism</a>.</p>
+<h2 id="credits">Credits</h2>
+<ul class="refs">
+<li>Chandler, J. (n.d.). <em>Taking notes for research papers</em> [Video]. YouTube. <a href="https://youtu.be/tEnctzdmC3M">https://youtu.be/tEnctzdmC3M</a></li>
+<li>Columbus State Library. (n.d.). <em>Evaluating sources with the CRAP test</em> [Video]. YouTube. <a href="https://youtu.be/FKaH7PlXx1Q">https://youtu.be/FKaH7PlXx1Q</a></li>
+</ul>
+{BACK}"""
+page("evaluating-and-organizing-research","Evaluating and Organizing Research","Evaluate sources with the CRAP test (currency, reliability, authority, purpose), practice on sample sources, and organize research notes to avoid plagiarism.",ev)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
@@ -1091,7 +1141,7 @@ units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","n
 ("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Lab: Peer Review of a Brochure Draft","lab-peer-review-brochure"),L("Usability and Accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
 ("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Lab: Testing Your Résumé with an AI Tool","lab-testing-your-resume-with-ai"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
-("Research and persuasion",[L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),
+("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
 u='<div class="units">'+"".join(f'<h2>{n}</h2><ul>{"".join(i)}</ul>' for n,i in units)+'</div>'
 f="technical-writing/index.html"; s=open(f).read()
