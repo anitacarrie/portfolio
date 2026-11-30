@@ -69,3 +69,30 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .tb-list a{font-family:Newsreader,Georgia,serif;font-size:22px}
 .tb-list p{margin:4px 0 0;color:var(--soft);font-size:15px}
 @media(min-width:601px){nav{position:sticky;top:0;z-index:5}html{scroll-padding-top:90px}}
+/* Technical Writing chapters */
+.tw .lede{font-size:1.15em;line-height:1.6}
+.tw .toc{background:var(--lilac);border-radius:14px;padding:18px 24px;margin:1.6em 0 2em}
+.tw .toc p{margin:0 0 .4em}.tw .toc ol{margin:0;padding-left:1.4em;columns:2 14em;column-gap:32px}.tw .toc li{margin:3px 0}
+.tw h3{margin-top:2em}
+.tw .ex{border:1px solid var(--line);border-left-width:5px;border-radius:10px;padding:14px 18px;margin:1em 0;background:var(--bg)}
+.tw .ex.before{border-left-color:#c2410c}.tw .ex.after{border-left-color:#15803d}.tw .ex.mid{border-left-color:#a16207}
+.tw .ex p{margin:.4em 0}.tw .ex ul,.tw .ex ol{margin:.4em 0;padding-left:1.3em}
+.tw .ex .tag{font:600 .78rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 .5em;color:var(--soft)}
+.tw .ex.before .tag::before{content:"✕ ";color:#c2410c}.tw .ex.after .tag::before{content:"✓ ";color:#15803d}.tw .ex.mid .tag::before{content:"! ";color:#a16207}
+.tw .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:1em 0}.tw .pair .ex{margin:0}
+@media(max-width:700px){.tw .pair{grid-template-columns:1fr}}
+.tw .count,.tw .note{font-size:.88em;color:var(--soft)}
+.tw .tablewrap{overflow-x:auto;margin:1.2em 0}
+.tw table{display:table;width:100%;border-collapse:collapse;font-size:.95em}
+.tw caption{text-align:left;font-weight:600;padding:0 0 .6em}
+.tw th,.tw td{border-bottom:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+.tw thead th{background:var(--lilac)}.tw tbody th{font-weight:600;white-space:nowrap}
+.tw table.words{max-width:30em}
+.tw dl.qualities{display:grid;grid-template-columns:max-content 1fr;gap:10px 22px;margin:1.2em 0}
+.tw dl.qualities dt{font-weight:700}.tw dl.qualities dd{margin:0}
+@media(max-width:520px){.tw dl.qualities{grid-template-columns:1fr;gap:2px}.tw dl.qualities dd{margin-bottom:10px}}
+.tw .checklist li,.tw .questions li,.tw .ambig li{margin:.5em 0}
+.tw .email{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:1em 0;background:var(--lilac)}
+.tw .email p{margin:.5em 0}.tw .email .k{font-weight:600}
+.tw blockquote.src{color:var(--ink)}.tw blockquote.src .attr{font-size:.88em;color:var(--soft)}
+.tw .refs li,.tw .ref-entry{padding-left:2em;text-indent:-2em;list-style:none}.tw .refs{padding-left:0}
