@@ -593,10 +593,50 @@ sg=f"""{CR}<h1>Building Your Own Style Guide</h1>
 {BACK}"""
 page("building-your-own-style-guide","Building Your Own Style Guide","What a style guide is, why writers keep one, examples to learn from, and a starter template for your own.",sg)
 
+
+# ---------------- Lab: two audiences ----------------
+aud=f"""{CR}<h1>Lab: Instructions for Two Audiences</h1>
+<p class="lede">Did you know that peanut butter and jelly sandwiches are mostly an American thing? In many other countries, children grow up eating other foods, and plenty of people have never tried a PB&amp;J, let alone made one. In this lab, you’ll write instructions for the same task twice, for two very different readers.</p>
+<aside class="callout"><div class="kg-callout-text"><strong>Self-check.</strong> Write both outlines first, then open the “Check your thinking” panel at the end and compare.</div></aside>
+<h2 id="audiences">Your two audiences</h2>
+<dl class="qualities">
+<dt>An alien</dt><dd>Your reader has never encountered human food and doesn’t understand Earth-based concepts. They know nothing about our ingredients, tools, or cooking methods.</dd>
+<dt>A Brit</dt><dd>Your reader knows how to make a sandwich but has never made, or eaten, a peanut butter and jelly sandwich. They don’t need basic kitchen instructions; they want clear, efficient steps.</dd>
+</dl>
+<h2 id="task">Your task</h2>
+<p>Create an outline of instructions for each audience, clearly separated, with headings and subheadings. Title each one <em>Creating a Peanut Butter and Jelly Sandwich: Instructions for [an Alien / a Brit]</em>, and include:</p>
+<ol>
+<li><strong>Introduction:</strong> the purpose of the instructions and any background this reader needs.</li>
+<li><strong>Step-by-step instructions:</strong>
+<ul><li><em>For the alien,</em> describe every ingredient, tool, and process, and use analogies or comparisons to explain unfamiliar ideas.</li>
+<li><em>For the Brit,</em> keep steps concise, skip the basics, and focus on what’s different about this sandwich, with any practical tips.</li></ul></li>
+<li><strong>Visuals (optional):</strong> diagrams or illustrations, especially for the alien.</li>
+<li><strong>Safety and warnings,</strong> written at the right level for each reader.</li>
+<li><strong>Conclusion:</strong> a summary of key points and any final tips.</li>
+</ol>
+<h2 id="criteria">What makes each outline strong</h2>
+<ul>
+<li><strong>Alien:</strong> clear explanations, creative analogies, and complete information for a reader who knows nothing.</li>
+<li><strong>Brit:</strong> precise, efficient steps with practical tips and no redundant detail.</li>
+</ul>
+<details><summary>Check your thinking: what changes between the two audiences</summary>
+<dl class="qualities">
+<dt>Vocabulary</dt><dd>For the alien, every noun needs a definition: <em>bread</em>, <em>slice</em>, <em>jar</em>, <em>knife</em>, even <em>eat</em>. For the Brit, one word does: in British English, <em>jelly</em> usually means a wobbly gelatin dessert, and what Americans call jelly is close to what Brits call <em>jam</em>. Saying so up front prevents a very strange sandwich.</dd>
+<dt>Analogies</dt><dd>Analogies help the alien and would only slow the Brit down. Compare ingredients to things the alien might plausibly know, such as textures, colors, and materials, and stay consistent once you pick a comparison.</dd>
+<dt>Level of detail</dt><dd>The alien needs steps like opening the jar, which way to turn the lid, and which part of the knife to hold. The Brit needs perhaps five steps, plus tips such as spreading peanut butter on both slices so the jelly doesn’t soak into the bread.</dd>
+<dt>Warnings</dt><dd>Both readers need to know about peanut allergies, which can be severe. The alien also needs to know that knives are sharp, which end to hold, and that the jar and lid are not food.</dd>
+<dt>Length</dt><dd>The alien outline should be several times longer than the Brit outline. If yours are close in length, one of them is probably pitched at the wrong reader.</dd>
+</dl>
+<div class="pair"><div class="ex specimen"><p class="tag">For the alien</p><p><strong>Step 3.</strong> Pick up the <em>knife</em>, a flat metal tool about as long as your hand. Hold it by the thick, rounded end (the handle). The thin, flat end (the blade) is what you will use to move the peanut butter.</p></div><div class="ex specimen"><p class="tag">For the Brit</p><p><strong>Step 3.</strong> Spread a thin layer of peanut butter on both slices. It acts as a barrier and keeps the jam from making the bread soggy.</p></div></div>
+</details>
+<p>For more on adapting to your reader, see <a href="/technical-writing-the-art-of-clarity/#audience">Know your audience</a> and <a href="/writing-instructions/">Writing Instructions</a>.</p>
+{BACK}"""
+page("lab-instructions-for-two-audiences","Lab: Instructions for Two Audiences","A self-check lab: outline instructions for making a peanut butter and jelly sandwich for an alien and for a Brit, then compare how audience changes your writing.",aud)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
-("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
+("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
 ("Designing documents",[L("Document Design and Visuals"),L("Usability and Accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
 ("Getting the job",[L("Résumés and Cover Letters"),L("Preparing for the Interview")]),
