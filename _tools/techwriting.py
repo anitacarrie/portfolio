@@ -498,7 +498,7 @@ notice=[
 ]
 nt='<dl class="qualities">'+"".join(f"<dt>{a}</dt><dd>{b}</dd>" for a,b in notice)+'</dl>'
 lab=f"""{CR}<h1>Lab: Following Someone Else’s Instructions</h1>
-<p class="lede">The fastest way to learn what makes instructions work is to follow a set that someone else wrote and notice where you get stuck. In this lab, you’ll use a sample set of instructions to make a logo in Canva, a free online design tool, and then reflect on the experience.</p>
+<p class="lede">The fastest way to learn what makes instructions work is to follow a set that someone else wrote and notice where you get stuck. In this lab, you’ll use a set of instructions I wrote for this activity to make a logo in Canva, a free online design tool, and then reflect on the experience.</p>
 <aside class="callout"><div class="kg-callout-text"><strong>Self-check.</strong> This lab is for your own practice. Your logo doesn’t have to be good; what matters is what you notice about the instructions. If you get stuck and can’t finish, that’s useful too: note where and why.</div></aside>
 <h2 id="task">Your task</h2>
 <ol>
@@ -508,7 +508,7 @@ lab=f"""{CR}<h1>Lab: Following Someone Else’s Instructions</h1>
 <li>Answer the reflection questions.</li>
 </ol>
 <h2 id="instructions">The instructions</h2>
-<p>These are reproduced as written, including their errors, so you can evaluate them.</p>
+<p>I wrote these instructions for this lab. They’re reproduced as written, including their errors, so you can evaluate them.</p>
 <div class="ex specimen"><p class="tag">Instructions to evaluate</p>{canva_steps}</div>
 <h2 id="reflect">Reflect</h2>
 <ol class="questions">
@@ -526,10 +526,77 @@ lab=f"""{CR}<h1>Lab: Following Someone Else’s Instructions</h1>
 {BACK}"""
 page("lab-following-instructions","Lab: Following Someone Else’s Instructions","A self-check lab: follow a set of instructions to make a logo in Canva, then reflect on what made them clear or confusing.",lab)
 
+
+# ---------------- Lab: Elevator pitch ----------------
+pitch=f"""{CR}<h1>Lab: Your Elevator Pitch</h1>
+<p class="lede">An elevator pitch is a short introduction, about 30 to 60 seconds, that tells someone who you are, what you do, and what you’re looking for. The name comes from the idea that you could deliver it to someone during a short elevator ride. You’ll use one at career fairs, networking events, interviews (“Tell me about yourself”), and the first day of class.</p>
+<aside class="callout"><div class="kg-callout-text"><strong>Self-check.</strong> Record a short video of your pitch and use the checklist below to review it. If your class shares pitches, watching your classmates’ is a good way to meet them and pick up ideas.</div></aside>
+<h2 id="structure">A simple structure</h2>
+<ol class="checklist">
+<li><strong>Who you are:</strong> your name, plus your program, job, or field.</li>
+<li><strong>What you do or want to do:</strong> the work you’re training for or the problem you like to solve.</li>
+<li><strong>Something specific:</strong> one skill, experience, or accomplishment that makes you memorable.</li>
+<li><strong>What you’re looking for:</strong> an internship, a job, a connection, advice, or simply to get to know classmates.</li>
+</ol>
+{box("Example",'<p>Hi, I’m Jordan Lee. I’m in the respiratory therapy program, and I’m especially interested in pediatric care. Last summer I volunteered at a children’s asthma camp, where I helped campers learn to use their inhalers correctly, and that’s when I knew I’d picked the right field. I’m looking for a clinical rotation with a pediatric team next fall, so I’d love to hear about your experience at the hospital.</p><p class="count">About 75 words, or 30 seconds spoken</p>',"after")}
+<h2 id="tips">Tips</h2>
+<ul>
+<li><strong>Write it, then say it out loud.</strong> Spoken language uses shorter sentences than written language. Revise anything you stumble over.</li>
+<li><strong>Cut jargon</strong> unless you know your listener shares it.</li>
+<li><strong>Practice until it sounds natural, not memorized.</strong></li>
+<li><strong>Adapt it</strong> for different listeners: a recruiter, a professor, a classmate.</li>
+<li><strong>When you record,</strong> face a light source, frame your head and shoulders, use a quiet room, and turn on captions if your video platform offers them.</li>
+</ul>
+<h2 id="check">Check your pitch</h2>
+<ol class="questions">
+<li>Is it under 60 seconds?</li>
+<li>Would a listener remember one specific thing about you?</li>
+<li>Is it clear what you’re looking for?</li>
+<li>Did you speak clearly, at a comfortable pace, and look at the camera?</li>
+<li>What would you change for a different listener?</li>
+</ol>
+{BACK}"""
+page("lab-elevator-pitch","Lab: Your Elevator Pitch","A self-check lab: plan, practice, and record a 30- to 60-second elevator pitch, with a structure, an example, and a checklist.",pitch)
+
+# ---------------- Style guide ----------------
+sg=f"""{CR}<h1>Building Your Own Style Guide</h1>
+<p class="lede">A style guide is a set of rules a writer or organization follows so that documents are consistent: how to format dates and numbers, which terms to use, when to capitalize, how to cite sources. Companies, newsrooms, publishers, and software teams all keep one. In this course, you’ll build your own and use it on your major assignments.</p>
+<h2 id="why">Why keep a style guide?</h2>
+<ul>
+<li><strong>Consistency.</strong> Readers trust documents that handle the same thing the same way every time.</li>
+<li><strong>Speed.</strong> You decide once whether it’s <em>email</em> or <em>e-mail</em>, and stop re-deciding.</li>
+<li><strong>Teamwork.</strong> When several people write one document, a shared guide makes it sound like one voice.</li>
+<li><strong>Your career.</strong> Learning the conventions of your field now, such as units, abbreviations, and terminology, makes you more credible later.</li>
+</ul>
+<h2 id="examples">Style guides you can learn from</h2>
+<ul>
+<li><a href="https://apastyle.apa.org/">APA Style</a>: psychology, education, nursing, and many social sciences</li>
+<li><a href="https://www.chicagomanualofstyle.org/">The Chicago Manual of Style</a>: publishing and history</li>
+<li><a href="https://learn.microsoft.com/en-us/style-guide/welcome/">Microsoft Writing Style Guide</a>: software and user interfaces</li>
+<li><a href="https://developers.google.com/style">Google developer documentation style guide</a>: technical documentation</li>
+<li><a href="https://digital.gov/guides/plain-language">Federal plain language guidelines</a>: writing for the public</li>
+</ul>
+<h2 id="two-parts">Your style guide has two parts</h2>
+<dl class="qualities">
+<dt>Conventions</dt><dd>Rules for writing in your field or future workplace: terminology, abbreviations, numbers and units, formatting, citation style, and tone.</dd>
+<dt>Weekly notes</dt><dd>Each week, a short entry on what you learned and how it applies to your own writing.</dd>
+</dl>
+<h2 id="start">Getting started</h2>
+<p>Start with these headings and add to each one as the course goes on:</p>
+{box("Starter template",'<ol><li><strong>Audience and purpose:</strong> who reads documents in my field, and what they need</li><li><strong>Tone:</strong> how formal, and when</li><li><strong>Word choice:</strong> preferred terms, terms to avoid, and jargon to define</li><li><strong>Numbers, dates, and units</strong></li><li><strong>Abbreviations and acronyms</strong></li><li><strong>Capitalization and punctuation</strong> decisions, such as the serial comma</li><li><strong>Formatting:</strong> headings, lists, fonts, and visuals</li><li><strong>Citation style</strong></li><li><strong>Weekly notes</strong></li></ol>',"after")}
+<aside class="callout"><div class="kg-callout-text"><strong>Save as you go.</strong> If you write your style guide in an online tool, save your progress at the end of every session, and keep a copy for yourself. Some browser-based tools lose your work if you switch browsers or clear your cache and cookies.</div></aside>
+<h2 id="practice">Practice</h2>
+<ol class="questions">
+<li>Find a style guide used in your field or by a company you’d like to work for. Name three rules it sets.</li>
+<li>Look at a document you wrote recently. Find one thing you handled inconsistently, and write a rule for it.</li>
+</ol>
+{BACK}"""
+page("building-your-own-style-guide","Building Your Own Style Guide","What a style guide is, why writers keep one, examples to learn from, and a starter template for your own.",sg)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
-units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions")]),
-("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Building Your Own Style Guide")]),
+units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
+("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
 ("Designing documents",[L("Document Design and Visuals"),L("Usability and Accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
 ("Getting the job",[L("Résumés and Cover Letters"),L("Preparing for the Interview")]),
