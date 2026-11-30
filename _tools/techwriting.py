@@ -465,9 +465,70 @@ instr=f"""{CR}<h1>Writing Instructions</h1>
 {BACK}"""
 page("writing-instructions","Writing Instructions","How to write clear, testable instructions: parts of a set of instructions, writing steps, notices, screenshots, testing, an example, and the Instructions assignment.",instr)
 
+
+# ---------------- Lab: Canva logo ----------------
+canva_steps="""<p><strong>How to make a logo in Canva.</strong> Following these instructions will allow you to customize a logo for your organization with Canva.</p>
+<p><strong>Creating a free account</strong> – if you already have an account, you can skip to “Logging In”</p>
+<p>Step 1: Go to canva.com<br>Step 2: Select “Sign Up”<br>Step 3: Choose how you want to sign up<br>Step 4: Input your account details</p>
+<p>Note: If using email, you will need to retrieve a code from your email to verify your account on the next screen.</p>
+<p><strong>Logging In</strong></p>
+<p>Step 1: Select “Login”<br>Step 2: Select how you signed up</p>
+<p>If it is your first time signing on, you may need to select some options regarding why you are using Canva. They will also ask if you want to start a free trial. You can skip this.</p>
+<p><strong>Creating a Logo</strong></p>
+<p>Step 1: Type ‘logo’ into the search bar<br>Step 2: Hit enter</p>
+<p>There will be several sample logos to choose from. Several of the options are available of the free account. These are the ones that do not say ‘pro’ or have a ‘$.’</p>
+<p><strong>Filter for free options</strong></p>
+<p>Step 1: Select ‘All Filters.’<br>Step 2: In the window that popped up, scroll down until you see ‘price’<br>Step 3: Select the square that says ‘Free’<br>Step 4: Select the purple button ‘Apply’<br>Step 5: Select the logo option that you like the best.</p>
+<p><strong>Customize the Logo</strong></p>
+<p>After selecting the logo, a window will appear.</p>
+<p>Step 1: Select the purple button that says ‘Customize this template’<br>Step 2: Select the name or initial of the company by double-clicking on the text<br>Step 3: Type the new name or initial<br>Step 4: Adjust sizing if needed by selecting the object and dragging the corner<br>Step 5: Adjust options such as color or font by highlighting the object and selecting options from the tool bar<br>Step 6: Add or subtract objects by selecting the object and pressing delete or selecting ‘elements’ from the left took bar, and selecting the element you want to insert</p>
+<p><strong>Downloading your logo</strong></p>
+<p>Step 1: Select the button ‘Share’<br>Step 2: Select ‘download’<br>You can choose JPG or PNG<br>Step 3: Select the purple button ‘download’</p>
+<p>Congratulations. You have successfully created an organizational logo. If you have any trouble with using Canva, you can consult the resources from the Canva help center below:</p>
+<p>For help with your account: <a href="https://www.canva.com/help/account-settings/">canva.com/help/account-settings</a><br>For design help: <a href="https://www.canva.com/help/editing-and-designing/">canva.com/help/editing-and-designing</a><br>For help downloading: <a href="https://www.canva.com/help/downloading-saving-and-sharing/">canva.com/help/downloading-saving-and-sharing</a></p>"""
+notice=[
+("Purpose and audience","The opening says what you’ll make, but not why a logo is useful, who the instructions are for, or how long the task takes."),
+("Requirements","There’s no list of what you need first: a device with a web browser, an email address or Google account, and a business name in mind."),
+("Step numbering","Numbering restarts at Step 1 in every section, so “Step 2” could mean any of five different steps. Numbering straight through, or labeling sections clearly, would help readers keep their place."),
+("One action per step","Step 6 under <em>Customize the Logo</em> packs several actions and two different tasks (deleting and adding objects) into one step."),
+("Vague steps","“Choose how you want to sign up” and “Input your account details” don’t tell a beginner what the options are or which to pick."),
+("Proofreading","Typos such as “left took bar” and “available of the free account” make readers stop and guess."),
+("Interface changes","Software changes often. If Canva has moved a button or renamed a menu since these were written, every step after that point fails. Good instructions note the date or version they were tested on."),
+("What works","The sections follow the order of the task, the skip-ahead note for existing users saves time, the tip about filtering for free templates heads off a common problem, and the help links at the end give readers somewhere to go when they get stuck."),
+]
+nt='<dl class="qualities">'+"".join(f"<dt>{a}</dt><dd>{b}</dd>" for a,b in notice)+'</dl>'
+lab=f"""{CR}<h1>Lab: Following Someone Else’s Instructions</h1>
+<p class="lede">The fastest way to learn what makes instructions work is to follow a set that someone else wrote and notice where you get stuck. In this lab, you’ll use a sample set of instructions to make a logo in Canva, a free online design tool, and then reflect on the experience.</p>
+<aside class="callout"><div class="kg-callout-text"><strong>Self-check.</strong> This lab is for your own practice. Your logo doesn’t have to be good; what matters is what you notice about the instructions. If you get stuck and can’t finish, that’s useful too: note where and why.</div></aside>
+<h2 id="task">Your task</h2>
+<ol>
+<li>Follow the instructions below to create a logo for a real or fictional business. Choose the business carefully; you can reuse it in later assignments.</li>
+<li>Download or screenshot your logo.</li>
+<li>As you work, jot down every place you hesitated, guessed, or had to look something up.</li>
+<li>Answer the reflection questions.</li>
+</ol>
+<h2 id="instructions">The instructions</h2>
+<p>These are reproduced as written, including their errors, so you can evaluate them.</p>
+<div class="ex specimen"><p class="tag">Instructions to evaluate</p>{canva_steps}</div>
+<h2 id="reflect">Reflect</h2>
+<ol class="questions">
+<li>Were you able to make your logo? If not, where did you stop, and what would have helped?</li>
+<li>What made these instructions easy to follow?</li>
+<li>What made them hard to follow?</li>
+<li>What would you change to improve them?</li>
+<li>Who do these instructions seem written for? Were they a good fit for you, or would they suit a different group of users better?</li>
+</ol>
+<p>Write your answers in your own words, from your own experience. The point is to sharpen your eye for instructions before you write your own.</p>
+<details><summary>Check your thinking: what a careful reader might notice</summary>{nt}</details>
+<p>Ready to write your own? See <a href="/writing-instructions/">Writing Instructions</a>.</p>
+<h2 id="sources">Credits</h2>
+<p>Canva is a trademark of Canva Pty Ltd. This lab is not affiliated with or endorsed by Canva. Help-center links point to Canva’s own documentation.</p>
+{BACK}"""
+page("lab-following-instructions","Lab: Following Someone Else’s Instructions","A self-check lab: follow a set of instructions to make a logo in Canva, then reflect on what made them clear or confusing.",lab)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
-units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette")]),
+units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions")]),
 ("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Building Your Own Style Guide")]),
 ("Designing documents",[L("Document Design and Visuals"),L("Usability and Accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),

@@ -107,3 +107,5 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .tw details{border:1px solid var(--line);border-radius:10px;padding:8px 14px}
 .tw details summary{cursor:pointer;font-weight:600;color:var(--link)}
 .tw details[open] summary{margin-bottom:6px}.tw details p{margin:.3em 0}
+.tw .ex.specimen{border-left-color:var(--soft);font-size:.95em}
+.tw details dl.qualities{margin:.6em 0}
