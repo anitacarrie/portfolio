@@ -136,3 +136,10 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 @media(max-width:520px){.tw .letter{padding:18px}}
 .tw .video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;margin:1em 0 .4em}
 .tw .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tw .memo .memo-title{font:700 1.3em/1 Newsreader,Georgia,serif;letter-spacing:.12em;margin-bottom:.8em}
+.tw table.memo-head{width:auto;border-bottom:2px solid #1c1a24;margin-bottom:1.2em;font-size:1em}
+.tw table.memo-head th,.tw table.memo-head td{border:0;padding:3px 14px 3px 0;color:#1c1a24;background:none}
+.tw .memo ul{padding-left:1.3em;margin:0 0 1em}
+@media(max-width:600px){.tw table.memo-head,.tw table.memo-head tbody,.tw table.memo-head tr{display:table;display:revert}.tw table.memo-head th,.tw table.memo-head td{display:table-cell}}
+.tw table.memo-head th,.tw table.memo-head td{background:none!important;border:0!important;border-radius:0!important;margin:0!important;white-space:nowrap;vertical-align:top}
+.tw table.memo-head td{white-space:normal}.tw table.memo-head tr{border:0!important;margin:0!important;padding:0!important}

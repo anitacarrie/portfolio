@@ -48,7 +48,7 @@ net=f'''{CR}<h1>Netiquette: A Crash Course in Online Etiquette</h1>
 <p>ALL CAPS READS AS SHOUTING. It’s also harder to read, because the letters lose their distinctive shapes. Use bold or italics sparingly if you need emphasis.</p>
 <h2 id="wait">5. Wait before you respond to a stressful message</h2>
 <p>Take a deep breath, and maybe wait overnight, before you reply to a message that upsets you. The same goes for sending one: reread it the next morning before you hit send.</p>
-<aside class="callout"><div class="kg-callout-text">We’ll cover email in more depth later in the course, in <em>Letters, Memos, and Email</em>. This is a good start.</div></aside>
+<aside class="callout"><div class="kg-callout-text">We’ll cover email in more depth later in <a href="/letters-memos-and-email/">Letters, Memos, and Email</a>. This is a good start.</div></aside>
 {BACK}'''
 page("netiquette","Netiquette: A Crash Course in Online Etiquette","Five rules for professional email and online communication: subject lines, specific details, privacy, all caps, and waiting before you reply.",net)
 
@@ -1134,12 +1134,122 @@ ev=f"""{CR}<h1>Evaluating and Organizing Research</h1>
 {BACK}"""
 page("evaluating-and-organizing-research","Evaluating and Organizing Research","Evaluate sources with the CRAP test (currency, reliability, authority, purpose), practice on sample sources, and organize research notes to avoid plagiarism.",ev)
 
+
+# ---------------- Letters, memos, email ----------------
+memo='''<div class="letter memo" role="group" aria-label="Sample memo">
+<p class="memo-title">MEMORANDUM</p>
+<table class="memo-head"><tr><th scope="row">DATE:</th><td>October 14, 2027</td></tr><tr><th scope="row">TO:</th><td>Students enrolled in evening and online courses</td></tr><tr><th scope="row">FROM:</th><td>Sam Patel, Student Government Representative</td></tr><tr><th scope="row">SUBJECT:</th><td>Proposal to extend tutoring center hours</td></tr></table>
+<p>I’m proposing that the tutoring center add evening and weekend hours, and I’d like your support before I present the idea to the college president next month.</p>
+<p><strong>The problem</strong></p>
+<ul><li>The tutoring center closes at 5 p.m. on weekdays and is closed on weekends.</li><li>More than a third of our students take evening or online classes and work during the day.</li><li>Students who can’t reach tutoring often fall behind in gateway courses such as math and English.</li></ul>
+<p><strong>The solution</strong></p>
+<p>Keep the center open until 8 p.m. Monday through Thursday, and offer online tutoring on Saturday mornings. Trained peer tutors could cover most of these hours at a lower cost than additional staff.</p>
+<p><strong>How you can help</strong></p>
+<p>Please complete the two-minute survey linked in this week’s student newsletter by October 28. Your responses will show the president how many students would use extended hours.</p>
+<p>Questions? Email me at spatel@student.example.edu.</p>
+</div>'''
+choose=[("Your department needs to tell all employees about a new parking policy, and the notice will be posted in the break room.","Memo","It’s internal, it affects many people, and it will be printed and posted."),
+("You need to ask a coworker one quick question about tomorrow’s meeting time.","Email","It’s internal, quick, and about a single subject."),
+("You’re asking a supplier outside your company to correct an invoice.","Letter (or a formal email)","The reader is outside your organization, and the request may become part of a record."),
+("You’re proposing to your manager that your team switch to a new scheduling tool, with costs and a timeline.","Memo","It’s an internal informal proposal, and your manager may forward or print it for others who must approve it.")]
+cq='<ol class="quiz">'+"".join(f'<li><p>{a}</p><details><summary>Letter, memo, or email?</summary><p><strong>{b}.</strong> {c}</p></details></li>' for a,b,c in choose)+'</ol>'
+lme=f"""{CR}<h1>Letters, Memos, and Email</h1>
+<p class="lede">Letters, memos, and email are the everyday documents of the workplace. Choosing the right one, and formatting it correctly, tells readers you understand professional conventions before they read a word. All three can also carry a short persuasive message called an informal proposal.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#which">Letter, memo, or email?</a></li><li><a href="#letters">Letters</a></li><li><a href="#memos">Memos</a></li><li><a href="#email">Email</a></li><li><a href="#proposals">Informal proposals</a></li><li><a href="#sample">Sample memo proposal</a></li><li><a href="#assignment">Assignment</a></li><li><a href="#practice">Practice</a></li></ol></div>
+
+<h2 id="which">Letter, memo, or email?</h2>
+<dl class="qualities">
+<dt>Letter</dt><dd>For readers <em>outside</em> your organization, such as clients, other businesses, and officials, or for formal matters that need a record.</dd>
+<dt>Memo</dt><dd>For readers <em>inside</em> your organization, especially when the message will be printed, distributed to many people, or posted.</dd>
+<dt>Email</dt><dd>For quick, single-subject messages, inside or outside the organization.</dd>
+</dl>
+
+<h2 id="letters">Letters</h2>
+<p>A business letter has these parts, in order:</p>
+<ol>
+<li><strong>Sender’s information</strong>, or letterhead: name, address, and contact details</li>
+<li><strong>Date</strong></li>
+<li><strong>Recipient’s name, title, and address</strong></li>
+<li><strong>Salutation</strong>, followed by a colon in business letters: <em>Dear Dr. Smith:</em></li>
+<li><strong>Body</strong>, with the purpose stated in the first paragraph</li>
+<li><strong>Closing and signature</strong>: <em>Sincerely,</em> then space for your signature and your typed name</li>
+<li><strong>Enclosure or attachment line</strong>, if you include other documents</li>
+</ol>
+<p>Two formats are common:</p>
+<ul>
+<li><strong>Block format:</strong> every line starts at the left margin. It’s the most common and the simplest. See the sample cover letter in <a href="/resumes-and-cover-letters/#sample">Résumés and Cover Letters</a>.</li>
+<li><strong>Modified block format:</strong> the date, closing, and signature start at the center of the page; everything else is aligned left.</li>
+</ul>
+
+<h2 id="memos">Memos</h2>
+<p>A memo opens with a heading block, then gets straight to the point:</p>
+<ul>
+<li><strong>Heading:</strong> DATE, TO, FROM, and SUBJECT, each on its own line. The subject line should tell readers exactly what the memo is about.</li>
+<li><strong>Body:</strong> clear, brief, and tactful, with the purpose in the first sentence or two. Use headings and lists to break up longer memos.</li>
+<li><strong>No salutation or signature.</strong> Some writers initial next to their name in the FROM line.</li>
+</ul>
+
+<h2 id="email">Email</h2>
+<ol>
+<li><strong>Match your style to the reader</strong> and the subject. An email to a college president isn’t a text to a friend.</li>
+<li><strong>Write a specific subject line:</strong> <em>Proposal: extended tutoring hours</em>, not <em>Idea</em>.</li>
+<li><strong>Think before you reply all.</strong> Only include people who need the message.</li>
+<li><strong>Format for easy reading</strong> with short paragraphs, bullets, or numbered lists.</li>
+<li><strong>Chunk information</strong> into short sections so readers can scan it.</li>
+<li><strong>Offer an opt-out</strong> when you write to a group, if it applies.</li>
+<li><strong>Use BCC</strong> (blind carbon copy) when emailing a large group, to protect recipients’ addresses.</li>
+<li><strong>Draft important emails in a word processor</strong> first, so you can revise before anything is accidentally sent.</li>
+</ol>
+<p>See also <a href="/netiquette/">Netiquette</a>.</p>
+
+<h2 id="proposals">Informal proposals</h2>
+<p>A proposal is a persuasive document: it tries to convince readers to adopt an idea, a project, a product, or a service. Readers might be people inside your organization, clients, or funders. Some proposals are <strong>solicited</strong>, written in response to a request, and some are <strong>unsolicited</strong>, written because you see a need.</p>
+<p>Organizations often ask for proposals with an <strong>RFP</strong>, or request for proposals, when they want several approaches to a problem, competing prices or bids, or applications for grants and fellowships.</p>
+<p>An <strong>informal proposal</strong> is short, usually one to three pages, and uses letter or memo format. A <strong>formal proposal</strong> is much longer and has distinct parts, such as a title page, table of contents, and executive summary; it gets its own chapter later in this book.</p>
+<h3 id="abc">Use the ABC format</h3>
+<dl class="qualities">
+<dt>Abstract</dt><dd>An opening summary: the problem in a sentence or two and the solution you propose.</dd>
+<dt>Body</dt><dd>The problem and why it matters, often as a bulleted list; a transition to your solution; the solution itself; and any people, schedule, or costs involved.</dd>
+<dt>Conclusion</dt><dd>The benefits of your solution, what should happen next, and how to reach you or when you’ll follow up.</dd>
+</dl>
+<h3 id="design">Make it easy to read</h3>
+<ul>
+<li>Plan before you write: know your reader, your solution, and what you’re asking for.</li>
+<li>Use headings, short chunks, bullets, and white space.</li>
+<li>Align text to the left. Most readers find a ragged right edge easier to read than justified text, which can leave uneven gaps between words, especially for readers with dyslexia.</li>
+<li>Move secondary details, such as cost breakdowns, into attachments to keep the main document short.</li>
+<li>Edit carefully before you send it.</li>
+</ul>
+
+<h2 id="sample">Sample memo proposal</h2>
+<p>The writer, college, and details below are fictional.</p>
+{memo}
+
+<h2 id="assignment">Assignment: Letter, Memo, and Email</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>Choose an area for improvement at your college, such as course offerings, student life, child care, tutoring, student wellness, technology, athletic facilities, online courses, or study abroad. Then write three short documents that explain the need for change and a feasible solution, following the conventions of correspondence and informal proposals:</p>
+<ul>
+<li><strong>A letter</strong> to the college president</li>
+<li><strong>A memo</strong> to the students affected by the issue</li>
+<li><strong>An email</strong> to your instructor, with the letter and memo attached</li>
+</ul>
+<p>Each audience is different, so adjust your language, level of detail, and tone for each one, and use correct titles.</p></div>
+
+<h2 id="practice">Practice</h2>
+<p>For each situation, decide which form fits best, then open the answer.</p>
+{cq}
+<h2 id="sources">Sources</h2>
+<p>This chapter is adapted from my course handout <em>Letters, Memos, Emails, and Proposals</em> and my presentation <em>Writing Proposals: Introduction to Informal Proposals</em>.</p>
+{BACK}"""
+page("letters-memos-and-email","Letters, Memos, and Email","When to use a letter, memo, or email; how to format each; how to write an informal proposal; a sample memo; and the Letter, Memo, and Email assignment.",lme)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
 ("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
 ("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Lab: Peer Review of a Brochure Draft","lab-peer-review-brochure"),L("Usability and Accessibility")]),
-("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
+("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email","letters-memos-and-email")]),
 ("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Lab: Testing Your Résumé with an AI Tool","lab-testing-your-resume-with-ai"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
 ("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
