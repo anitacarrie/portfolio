@@ -1476,6 +1476,7 @@ fr=f"""{CR}<h1>Writing a Formal Report</h1>
 <li><strong>Separate fact from opinion.</strong> Move logically from findings, to conclusions, to recommendations, and make it clear which is which.</li>
 <li><strong>Make the text easy to read</strong> with headings, lists, and white space.</li>
 <li><strong>Use visuals to clarify and persuade:</strong> tables for exact values, charts for trends and comparisons, diagrams for processes. See <a href="/document-design-and-visuals/">Document Design and Visuals</a>.</li>
+<li><strong>Analyze your audience first.</strong> Use the worksheet in <a href="/audience-purpose-and-context/#analysis">Audience, Purpose, and Context</a>.</li>
 <li><strong>Edit carefully:</strong> first for clarity and organization, then for conciseness, then for style-guide consistency, and finally for spelling and grammar. Have someone else read it too.</li>
 </ol>
 <h2 id="principles">Three principles of formal reports</h2>
@@ -1541,10 +1542,49 @@ lr=f"""{CR}<h1>Lab: The Four Common Reports in Your Field</h1>
 {BACK}"""
 page("lab-four-common-reports","Lab: The Four Common Reports in Your Field","A self-check lab: connect equipment evaluations, progress reports, problem analyses, and recommendation reports to your own field.",lr)
 
+
+# ---------------- Audience, purpose, context ----------------
+qs=[("Who are your readers?","The student success committee at our college."),
+("What organization do they work for, and what are their positions or titles?","The college. The committee includes the dean of students, the director of advising, two faculty members, and the orientation coordinator."),
+("What is their occupation, profession, or field?","Higher education administration, academic advising, and teaching."),
+("What do they need from this report, or why are they interested?","They choose which tools to recommend to new students at orientation, and they want students to succeed in their first semester. They need to know whether this app actually helps students and whether recommending it could cause problems."),
+("How will they use the information?","To decide whether to add the app to the orientation materials, and how to explain it to students. They may forward the executive summary to the vice president, who approves orientation changes."),
+("What do they know, and not know, about the topic? What are their technical limitations?","They know a lot about student success and the college’s learning management system, but most haven’t used this app. They’re comfortable with common technology but aren’t app developers, so we should define terms like <em>sync</em> and <em>push notification</em> and avoid technical detail about how the app is built.")]
+ws='<ol class="questions">'+"".join(f"<li>{q}</li>" for q,_ in qs)+'</ol>'
+sm='<dl class="qualities">'+"".join(f"<dt>{q}</dt><dd>{a}</dd>" for q,a in qs)+'</dl>'
+apc=f"""{CR}<h1>Audience, Purpose, and Context</h1>
+<p class="lede">Every technical document is written for particular readers, for a particular reason, in a particular situation. Before you draft anything substantial, answer three questions: <em>Who will read this? Why am I writing it? What are the circumstances?</em> The answers drive every choice you make, from vocabulary and level of detail to format and length.</p>
+<h2 id="audience">Audience</h2>
+<p>Most documents have more than one kind of reader:</p>
+<dl class="qualities">
+<dt>Primary readers</dt><dd>The people you’re writing to, who will act on the document or make a decision with it.</dd>
+<dt>Secondary readers</dt><dd>People who will also read it or parts of it: a supervisor who approves the decision, a technician who carries it out, a colleague it gets forwarded to.</dd>
+</dl>
+<p>For each group, consider their position, their field, what they already know, what they need, and what they’ll do with your document. Readers with different technical backgrounds may need different parts of the same document, which is why a formal report has an executive summary for decision-makers and detailed discussion sections for specialists.</p>
+<h2 id="purpose">Purpose</h2>
+<p>Technical documents usually aim to <strong>inform</strong>, <strong>instruct</strong>, or <strong>persuade</strong>, and many do more than one. Write your purpose in a sentence that names what the reader should know or do afterward: <em>After reading this report, the committee will be able to decide whether to recommend the app at orientation.</em></p>
+<h2 id="context">Context</h2>
+<p>Context is everything about the situation that affects how your document will be read:</p>
+<ul>
+<li><strong>Timing:</strong> is there a deadline or a meeting where the decision will be made?</li>
+<li><strong>Medium:</strong> will it be read on paper, on a laptop, or on a phone?</li>
+<li><strong>Attitude:</strong> are readers likely to welcome your message, or resist it?</li>
+<li><strong>Constraints:</strong> budget, policy, regulations, or your organization’s style guide.</li>
+</ul>
+<h2 id="analysis">Audience analysis worksheet</h2>
+<p>Answer these questions before you start a major document, such as a formal report. If you’re working in a group, answer them together so everyone writes for the same reader.</p>
+{ws}
+<details><summary>See a sample audience analysis</summary><p>This sample goes with the fictional app study used for the <a href="/writing-a-formal-report/#sample">sample executive summary</a> in <em>Writing a Formal Report</em>.</p>{sm}</details>
+<p>For practice adapting to very different readers, try the <a href="/lab-instructions-for-two-audiences/">Instructions for Two Audiences</a> lab.</p>
+<h2 id="sources">Sources</h2>
+<p>The audience analysis questions are from my course lab <em>Audience Analysis for the Formal Report</em>.</p>
+{BACK}"""
+page("audience-purpose-and-context","Audience, Purpose, and Context","How to analyze primary and secondary readers, state your purpose, and account for context, with an audience analysis worksheet and a sample.",apc)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
-("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
+("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context","audience-purpose-and-context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
 ("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Lab: Peer Review of a Brochure Draft","lab-peer-review-brochure"),L("Usability and Accessibility","usability-and-accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email","letters-memos-and-email")]),
 ("Presenting and collaborating",[L("Working in Groups","working-in-groups"),L("Delivering Presentations","delivering-presentations")]),
