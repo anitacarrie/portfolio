@@ -1244,14 +1244,205 @@ lme=f"""{CR}<h1>Letters, Memos, and Email</h1>
 {BACK}"""
 page("letters-memos-and-email","Letters, Memos, and Email","When to use a letter, memo, or email; how to format each; how to write an informal proposal; a sample memo; and the Letter, Memo, and Email assignment.",lme)
 
+
+# ---------------- Usability and accessibility ----------------
+us=f"""{CR}<h1>Usability and Accessibility</h1>
+<p class="lede">A website, app, or document is usable when the people it’s meant for can do what they came to do quickly and without frustration. It’s accessible when that includes people with disabilities. Designers often build for their own needs and preferences and assume everyone else shares them. Testing with real users is how you find out.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#audience">Start with audience analysis</a></li><li><a href="#what">What a usability study is</a></li><li><a href="#steps">Four steps to a usability study</a></li><li><a href="#accessibility">Checking accessibility</a></li><li><a href="#report">Reporting your findings</a></li><li><a href="#assignment">Assignment</a></li></ol></div>
+<h2 id="audience">Start with audience analysis</h2>
+<p>Before you can test whether something works for its users, you need to know who they are.</p>
+<ul>
+<li><strong>Identify the audience:</strong> who uses the website or product?</li>
+<li><strong>Analyze their needs:</strong> what problems are they trying to solve, and what do they expect?</li>
+<li><strong>Consider demographics and experience:</strong> age, education, comfort with technology, and other relevant factors.</li>
+<li><strong>Take an interest inventory:</strong> which features matter most to them?</li>
+</ul>
+<p>Surveys, interviews, focus groups, and <em>user personas</em> (short profiles of typical users) all help. Use what you learn to decide which tasks to test and whom to recruit.</p>
+<h2 id="what">What a usability study is</h2>
+<p>A usability study, or usability test, means watching representative users try to complete realistic tasks. It shows where a design isn’t working as intended, and it often reveals user behavior nobody anticipated.</p>
+<h2 id="steps">Four steps to a usability study</h2>
+<dl class="qualities">
+<dt>1. Find representative users</dt><dd>Recruit people from the target audience. For an online store, that’s shoppers who buy that kind of product. For a college website, it might be prospective students, current students, or parents.</dd>
+<dt>2. Give them representative tasks</dt><dd>For an online store: find a specific product, add it to the cart and go to checkout, and find a customer service phone number. What would a prospective student, a current student, or a parent try to do on a college website?</dd>
+<dt>3. Observe without helping</dt><dd>Write down every step each user takes and whether they succeed. Consider recording the session, with permission. Don’t help, even when they struggle; note how they solve problems on their own. Tell participants at the start that you’re testing the website, not them.</dd>
+<dt>4. Summarize your results</dt><dd>After several users, look for patterns. Where did people hesitate, take wrong turns, or give up? How could the design be improved?</dd>
+</dl>
+<h2 id="accessibility">Checking accessibility</h2>
+<p>The international standard for web accessibility is the W3C’s Web Content Accessibility Guidelines (WCAG). They’re organized around four principles: content must be <strong>perceivable</strong>, <strong>operable</strong>, <strong>understandable</strong>, and <strong>robust</strong>. A few quick checks anyone can do:</p>
+<ul>
+<li><strong>Keyboard:</strong> put the mouse away and use the Tab key. Can you reach and use every link, button, and form field, and can you see where you are?</li>
+<li><strong>Images:</strong> do meaningful images have alt text that describes them?</li>
+<li><strong>Contrast:</strong> is text easy to read against its background? Light gray on white often fails.</li>
+<li><strong>Zoom:</strong> enlarge the page to 200%. Does anything get cut off or overlap?</li>
+<li><strong>Video:</strong> are there captions?</li>
+<li><strong>Headings and links:</strong> do headings describe their sections, and do links say where they go, instead of “click here”?</li>
+</ul>
+<p>Free tools such as WebAIM’s <a href="https://wave.webaim.org/">WAVE</a> checker flag many common problems automatically, but they can’t catch everything. Testing with real users, including people who use assistive technology, catches the rest.</p>
+<h2 id="report">Reporting your findings</h2>
+<ol>
+<li><strong>Introduce the website:</strong> its URL, with a screenshot or short video.</li>
+<li><strong>Identify the target audience,</strong> such as college students and their parents, or shoppers in a certain age group.</li>
+<li><strong>Explain your procedure:</strong> the tasks participants performed.</li>
+<li><strong>Describe your participants:</strong> how many, and why they represent the audience. Don’t include names or other identifying details.</li>
+<li><strong>Report your results:</strong> common problems, plus any other concerns, including accessibility issues.</li>
+<li><strong>Recommend improvements,</strong> each tied to a finding.</li>
+</ol>
+<h2 id="assignment">Assignment: Usability Study Presentation (group)</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>With your group, assess a website’s usability: analyze its design features and how accessible its information and services are, and recommend how to improve it.</p>
+<ul>
+<li>Present your findings in a 15-minute narrated presentation, using PowerPoint or a similar tool.</li>
+<li>Write a mock external email to the website’s administrator summarizing your suggestions, and send a copy to your instructor.</li>
+</ul>
+<p>See <a href="/working-in-groups/">Working in Groups</a> and <a href="/delivering-presentations/">Delivering Presentations</a>.</p></div>
+<h2 id="sources">Sources</h2>
+<p>This chapter is adapted from my course handouts <em>Introduction to a Usability Study</em> and <em>Audience Analysis, Usability Study, and Working Effectively in Groups</em>.</p>
+<ul class="refs"><li>W3C. (2023). <em>Web content accessibility guidelines (WCAG) 2.2</em>. <a href="https://www.w3.org/TR/WCAG22/">https://www.w3.org/TR/WCAG22/</a></li></ul>
+{BACK}"""
+page("usability-and-accessibility","Usability and Accessibility","Audience analysis, the four steps of a usability study, quick accessibility checks, how to report findings, and the Usability Study group assignment.",us)
+
+# ---------------- Working in groups ----------------
+wg=f"""{CR}<h1>Working in Groups</h1>
+<p class="lede">Most technical documents are team efforts. Working in a group, especially a remote one, takes deliberate organization: clear communication, defined roles, shared files, deadlines, and a plan for handling disagreements.</p>
+<h2 id="practices">Best practices for remote collaboration</h2>
+<dl class="qualities">
+<dt>Communication</dt><dd>Agree on one main channel, such as Microsoft Teams, Slack, a group text, or email, and schedule regular video check-ins.</dd>
+<dt>Roles</dt><dd>Define each person’s role, such as project manager, researcher, writer, editor, and presenter, based on strengths and availability.</dd>
+<dt>Tasks</dt><dd>Break the project into small tasks, each with one owner and a due date.</dd>
+<dt>Shared documents</dt><dd>Work in one cloud document, such as Google Docs or Microsoft OneDrive, instead of emailing copies back and forth. Keep a tracker with the timeline, tasks, owners, and deadlines.</dd>
+<dt>Deadlines</dt><dd>Set milestones for each phase, with internal deadlines a few days before the real one.</dd>
+<dt>Accountability</dt><dd>Check progress at every meeting. If someone falls behind, raise it early, privately and kindly.</dd>
+<dt>Conflict</dt><dd>Talk about disagreements openly and focus on solving the problem, not on blame.</dd>
+</dl>
+<h2 id="organize">Organizing the project</h2>
+<ol>
+<li><strong>Kick-off meeting:</strong> discuss goals, scope, and deliverables; assign roles; set expectations, including how quickly to reply to messages.</li>
+<li><strong>Planning:</strong> build a timeline with milestones and a shared task tracker.</li>
+<li><strong>Doing the work:</strong> update the tracker as you go, and meet regularly to review progress and solve problems.</li>
+<li><strong>Finishing:</strong> combine everyone’s work, then review the whole thing together and edit for consistency.</li>
+<li><strong>Submitting:</strong> check every requirement, and submit on time.</li>
+</ol>
+<h2 id="narrated">Creating a narrated group presentation</h2>
+<ul>
+<li>Each member contributes a section and records the narration for their own slides.</li>
+<li>Agree on one template, font, and color scheme before anyone builds slides.</li>
+<li>Rehearse together so transitions between speakers are smooth.</li>
+<li>Test the recording equipment and software before the final recording.</li>
+<li>Have one person combine the clips, then watch the full presentation together before submitting.</li>
+</ul>
+<h2 id="charter">Self-check: write a team charter</h2>
+<p>At your first meeting, write a short agreement that answers these questions. Everyone should have a copy.</p>
+<ol class="questions">
+<li>How will we communicate, and how quickly will we reply?</li>
+<li>Who is responsible for each role and task?</li>
+<li>Where will our shared files live?</li>
+<li>What are our internal deadlines?</li>
+<li>What will we do if someone misses a deadline or we disagree?</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<p>This chapter is adapted from my course handout <em>Audience Analysis, Usability Study, and Working Effectively in Groups</em>.</p>
+{BACK}"""
+page("working-in-groups","Working in Groups","How to collaborate effectively, especially remotely: communication, roles, shared documents, deadlines, conflict, narrated group presentations, and a team charter.",wg)
+
+# ---------------- Presentations ----------------
+def vid2(i,title): return f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{i}" title="{title}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note"><a href="https://youtu.be/{i}">Watch on YouTube</a>. Turn on captions with the CC button.</p>'
+slides=('<div class="pair"><figure class="ex before"><p class="tag">Hard to use</p><div class="slide bad"><p class="st">Our Findings From The Usability Study That We Conducted</p><p class="sb">The participants in our study, of which there were five, were asked to complete a series of tasks on the website, including finding tuition costs, locating the application, and finding a phone number for financial aid, and most of them had trouble with at least one task, especially the tuition task, which took an average of 3 minutes and 40 seconds…</p></div><figcaption>A full paragraph in small type, a long title, and low-contrast text. The audience reads instead of listening.</figcaption></figure>'
+'<figure class="ex after"><p class="tag">Easy to use</p><div class="slide good"><p class="st">Tuition was hardest to find</p><p class="big">4 of 5</p><p class="sb2">participants needed more than 3 minutes</p></div><figcaption>One idea, large type, strong contrast. The speaker explains the details out loud.</figcaption></figure></div>')
+dp=f"""{CR}<h1>Delivering Presentations</h1>
+<p class="lede">Presentations are part of professional life. You may give one to get hired, to win or keep a client, to share research at a conference, to speak for your company in the community, or to make your case for a promotion. Good presentations are planned, practiced, and designed for listeners, not readers.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#prepare">Preparing and delivering</a></li><li><a href="#slides">Designing slides</a></li><li><a href="#software">Presentation software</a></li><li><a href="#watch">Spot the mistakes</a></li><li><a href="#assignment">Assignment</a></li></ol></div>
+<h2 id="prepare">Ten guidelines for preparing and delivering</h2>
+<ol>
+<li><strong>Know your listeners.</strong> Tailor your content to what they need, and keep it concise.</li>
+<li><strong>Use the preacher’s maxim:</strong> tell them what you’re going to tell them, tell them, then tell them what you told them. It’s the ABC format again: introduction, body, conclusion.</li>
+<li><strong>Stick to a few main points.</strong> Three well-supported points beat ten rushed ones.</li>
+<li><strong>Put your outline on note cards or in the speaker notes,</strong> not on the slides.</li>
+<li><strong>Practice, practice, practice:</strong> in front of a mirror, by recording audio to check your pace, in front of a friend for feedback, and on video to check your body language and eye contact.</li>
+<li><strong>Speak with energy and purpose,</strong> and show interest in your subject.</li>
+<li><strong>Avoid filler words</strong> such as <em>um</em>, <em>uh</em>, and <em>like</em>. A pause sounds more confident than a filler.</li>
+<li><strong>Use rhetorical questions</strong> as a hook at the start, to transition between points, or just before the conclusion.</li>
+<li><strong>Make eye contact.</strong> In a recorded presentation, look at the camera.</li>
+<li><strong>Use natural gestures and confident posture.</strong></li>
+</ol>
+<h2 id="slides">Designing slides</h2>
+<ul>
+<li><strong>Ask about your audience’s preferences</strong> if you can: slides, handouts, or a live demo?</li>
+<li><strong>Match every visual to your content.</strong> No random pictures.</li>
+<li><strong>Keep it simple.</strong> Avoid <em>chartjunk</em>, decoration that doesn’t carry information.</li>
+<li><strong>Limit text,</strong> and use white space. A slide is not a document.</li>
+<li><strong>Use large type:</strong> at least 24-point for body text, in a sans-serif font, so it can be read from the back of the room.</li>
+<li><strong>Vary your visuals</strong> with charts, diagrams, and images, not only bullet lists.</li>
+<li><strong>Use color carefully:</strong> three or four colors at most, strong contrast (no yellow on white), and awareness of color and culture.</li>
+<li><strong>Leave each slide up long enough</strong> for the audience to absorb it.</li>
+<li><strong>Save handouts for the end,</strong> or email the slides afterward, so the audience listens instead of reads.</li>
+<li><strong>Plan for technology to fail.</strong> Save copies in several places, and have a backup, such as a printout or an activity.</li>
+</ul>
+{slides}
+<h2 id="software">Presentation software</h2>
+<dl class="qualities">
+<dt>PowerPoint</dt><dd>The most common choice, with built-in tools for recording narration.</dd>
+<dt>Google Slides</dt><dd>Free, browser-based, and easy for groups to edit together.</dd>
+<dt>Keynote</dt><dd>Apple’s presentation app for Mac, iPhone, and iPad.</dd>
+<dt>LibreOffice Impress</dt><dd>A free, open-source alternative to PowerPoint.</dd>
+<dt>Prezi, Canva, and Visme</dt><dd>Design-focused tools with templates and motion. Use effects sparingly so they don’t distract.</dd>
+<dt>Screen recorders</dt><dd>Tools that capture your screen and voice, useful for narrated presentations and demos. Your school may provide one.</dd>
+</dl>
+<h2 id="watch">Spot the mistakes</h2>
+<p>Watch this short presentation and list everything the presenter does wrong. If you’re working with a group, compare lists.</p>
+{vid2("ATfY8dvbuFg","Delivering a bad presentation - spot the mistakes, by University of Bedfordshire")}
+<h2 id="assignment">Assignment: Industry Introduction</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>Create a narrated presentation of about 10 minutes, in PowerPoint, Prezi, or a similar tool, that introduces an industry linked to your major. Include:</p>
+<ul>
+<li>A description of the industry and its history</li>
+<li>A market analysis, including growth trends</li>
+<li>The major companies and competitors</li>
+<li>The types of products or services offered</li>
+<li>A demographic analysis of consumers</li>
+<li>Employment possibilities and trends</li>
+</ul>
+<p>Every statistic must come from a credible source and be cited in APA or MLA style, with in-text citations on the slides and a reference list on the final slide. See <a href="/evaluating-and-organizing-research/">Evaluating and Organizing Research</a>; the <a href="https://www.bls.gov/ooh/">Occupational Outlook Handbook</a> is a good place to start on employment.</p></div>
+<h2 id="sources">Sources</h2>
+<p>This chapter is adapted from my course materials <em>Preparing for Presentations</em>, <em>Delivering Presentations</em>, and <em>Types of Presentation Software</em>.</p>
+<ul class="refs"><li>University of Bedfordshire. (n.d.). <em>Delivering a bad presentation: Spot the mistakes</em> [Video]. YouTube. <a href="https://youtu.be/ATfY8dvbuFg">https://youtu.be/ATfY8dvbuFg</a></li></ul>
+{BACK}"""
+page("delivering-presentations","Delivering Presentations","Ten guidelines for preparing and delivering presentations, slide design, presentation software, a spot-the-mistakes video, and the Industry Introduction assignment.",dp)
+
+# ---------------- Midterm review ----------------
+mr=[("What does KISS stand for, and why does it matter for readers whose first language isn’t English?","Keep it short and simple. Short sentences and simple words are easier for everyone to understand, and especially for readers working in a second language, who may translate as they read.","technical-writing-the-art-of-clarity/#kiss"),
+("What are first and second person, and how are they used in technical writing?","First person is the writer (<em>I</em>, <em>we</em>); second person is the reader (<em>you</em>). Second person is standard in instructions because it speaks directly to the person doing the task. First person works for recommendations (<em>I recommend</em>) and correspondence.","style-in-technical-writing/#inclusive"),
+("When should you use bullets, and when numbered lists?","Use numbers when order matters, as in steps, or when readers need to refer to items. Use bullets when order doesn’t matter.","document-design-and-visuals/#lists"),
+("What’s the difference between active and passive voice, and why is active usually preferred?","In active voice the subject does the action; in passive voice it receives the action. Active voice is shorter and clearer, and it shows who is responsible.","technical-writing-the-art-of-clarity/#active"),
+("Why does audience matter? Compare a general audience with a technical one.","Audience decides your vocabulary, level of detail, and examples. A general audience needs terms defined and steps spelled out; a technical audience can handle specialized terms and less background.","technical-writing-the-art-of-clarity/#audience"),
+("Why use action verbs in directions?","They tell the reader exactly what to do, make each step one clear action, and keep steps short.","writing-instructions/#steps"),
+("What does parallelism mean in a list? Give an example.","Every item uses the same grammatical form. <em>Install the software, create an account, sign in</em> is parallel because each item starts with a verb.","document-design-and-visuals/#lists"),
+("What’s the difference between plain English and Simplified English?","Plain language is writing your audience can understand the first time, required in many U.S. federal documents. Simplified Technical English is stricter: a controlled vocabulary and sentence rules, developed in aerospace for international readers.","style-in-technical-writing/#plain"),
+("How long should a cover letter and a résumé be?","A cover letter: one page. A résumé: one page, or two if you have extensive relevant experience.","resumes-and-cover-letters/#resume"),
+("How do process explanations and instructions differ?","Process explanations help readers understand a process they won’t perform, in objective third person. Instructions help readers do the task themselves, in second person and the imperative mood.","writing-instructions/#process"),
+("What is the Occupational Outlook Handbook, and what does it offer?","A free guide from the U.S. Bureau of Labor Statistics describing hundreds of occupations: duties, education, pay, and job outlook.","resumes-and-cover-letters/#posting"),
+("Why should a résumé and cover letter be specific to each job?","Employers want evidence you meet their particular needs, and applicant tracking systems often screen for the posting’s keywords. Generic materials get passed over.","resumes-and-cover-letters/#posting"),
+("How can a tool such as PaperRater help in a job search?","It checks your résumé and cover letter for grammar and spelling errors before you send them. Résumé-specific tools can also show how software reads your résumé.","lab-testing-your-resume-with-ai"),
+("What’s the difference between a letter and a memo, and who reads each?","Letters go to readers outside your organization; memos go to readers inside it, especially when the message will be printed or posted.","letters-memos-and-email/#which"),
+("What’s the difference between a simple and a compound sentence, and why are they preferred for a general audience?","A simple sentence has one independent clause; a compound sentence joins two. Both are easy to follow in one reading, so they work well for a general audience.","style-in-technical-writing/#sentences")]
+q='<ol class="quiz">'+"".join(f'<li><p>{a}</p><details><summary>Check your answer</summary><p>{b} <a href="/{c}{"" if "#" in c else "/"}">Review this topic</a></p></details></li>' for a,b,c in [(a,b,c if "#" in c else c) for a,b,c in mr])+'</ol>'
+mid=f"""{CR}<h1>Midterm Review</h1>
+<p class="lede">Use these questions to check your understanding of the first half of the course. Try answering each one in your own words, out loud or on paper, before you open the sample answer. Each answer links to the chapter where the topic is covered.</p>
+{q}
+{BACK}"""
+page("midterm-review","Midterm Review","Fifteen self-check questions covering the first half of the Technical Writing textbook, with sample answers and links to each topic.",mid)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
 ("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
-("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Lab: Peer Review of a Brochure Draft","lab-peer-review-brochure"),L("Usability and Accessibility")]),
+("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Lab: Peer Review of a Brochure Draft","lab-peer-review-brochure"),L("Usability and Accessibility","usability-and-accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email","letters-memos-and-email")]),
+("Presenting and collaborating",[L("Working in Groups","working-in-groups"),L("Delivering Presentations","delivering-presentations")]),
 ("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Lab: Testing Your Résumé with an AI Tool","lab-testing-your-resume-with-ai"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
 ("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),
+("Review",[L("Midterm Review","midterm-review")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
 u='<div class="units">'+"".join(f'<h2>{n}</h2><ul>{"".join(i)}</ul>' for n,i in units)+'</div>'
 f="technical-writing/index.html"; s=open(f).read()
