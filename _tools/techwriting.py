@@ -579,12 +579,19 @@ sg=f"""{CR}<h1>Building Your Own Style Guide</h1>
 <h2 id="two-parts">Your style guide has two parts</h2>
 <dl class="qualities">
 <dt>Conventions</dt><dd>Rules for writing in your field or future workplace: terminology, abbreviations, numbers and units, formatting, citation style, and tone.</dd>
-<dt>Weekly notes</dt><dd>Each week, a short entry on what you learned and how it applies to your own writing.</dd>
+<dt>Weekly takeaways</dt><dd>Each week, a short entry on what you learned and how it applies to the work you actually do.</dd>
 </dl>
 <h2 id="start">Getting started</h2>
 <p>Start with these headings and add to each one as the course goes on:</p>
 {box("Starter template",'<ol><li><strong>Audience and purpose:</strong> who reads documents in my field, and what they need</li><li><strong>Tone:</strong> how formal, and when</li><li><strong>Word choice:</strong> preferred terms, terms to avoid, and jargon to define</li><li><strong>Numbers, dates, and units</strong></li><li><strong>Abbreviations and acronyms</strong></li><li><strong>Capitalization and punctuation</strong> decisions, such as the serial comma</li><li><strong>Formatting:</strong> headings, lists, fonts, and visuals</li><li><strong>Citation style</strong></li><li><strong>Weekly notes</strong></li></ol>',"after")}
 <aside class="callout"><div class="kg-callout-text"><strong>Save as you go.</strong> If you write your style guide in an online tool, save your progress at the end of every session, and keep a copy for yourself. Some browser-based tools lose your work if you switch browsers or clear your cache and cookies.</div></aside>
+<h2 id="weekly">Weekly entries</h2>
+<p>Keep your style guide as one continuous document for the whole term; don’t start a new one each week. Each week, add a dated entry with both halves: the conventions you added or revised, and your takeaway from that week.</p>
+{box("Sample weekly entry",'<p><strong>Week 4 · September 22</strong></p><p><strong>Conventions added or revised</strong></p><ul><li>Numbers: spell out one through nine; use numerals for 10 and up, and always for measurements (5 mL).</li><li>Lists: start every item with a verb when the list gives directions.</li><li>Fonts: one sans-serif font for headings, one serif font for body text.</li></ul><p><strong>Takeaway</strong></p><p>This week’s work on visual design made me realize that the patient handouts at my clinical site are walls of text. In my field, readers are often anxious or in a hurry, so white space and short lists aren’t decoration; they’re how people actually find the instructions they need.</p>',"specimen")}
+<h2 id="assignment">Assignment: Style Guide</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>Build a personal style guide across the entire term. It does two jobs: it records the writing conventions you adopt for your field, and it captures what you take away each week about how the course content applies to the work you actually do.</p>
+<ul><li>Add a dated weekly entry with both halves, and submit the current version each week.</li><li>Keep it as one continuous document all term.</li><li>At the end of the term, compile your entries into a final, organized style guide.</li></ul></div>
 <h2 id="practice">Practice</h2>
 <ol class="questions">
 <li>Find a style guide used in your field or by a company you’d like to work for. Name three rules it sets.</li>
@@ -1648,6 +1655,39 @@ fp=f"""{CR}<h1>Writing a Formal Proposal</h1>
 {BACK}"""
 page("writing-a-formal-proposal","Writing a Formal Proposal","How formal proposals differ from formal reports, kinds of proposals and RFPs, the nine parts tuned for persuasion, features and benefits, and the Formal Proposal assignment.",fp)
 
+
+# ---------------- Final portfolio ----------------
+pf=f"""{CR}<h1>Building Your Final Portfolio</h1>
+<p class="lede">A portfolio shows what you can do. Instead of telling an employer you can write instructions or a proposal, you show them, and you explain the skills and process behind the work. Your final portfolio collects your best work from this course, revised using the feedback you received.</p>
+<h2 id="revise">1. Revise with feedback</h2>
+<p>Go back to each assignment and your instructor’s feedback. Make the changes the feedback asks for, and look for patterns: if several assignments had the same comment, fix it everywhere. A portfolio should show your best version of each piece, not the first draft.</p>
+<h2 id="platform">2. Choose a platform</h2>
+<dl class="qualities">
+<dt>LinkedIn</dt><dd>Add documents to the Featured or Projects sections of your profile, where recruiters already look.</dd>
+<dt>A personal website or blog</dt><dd>The most flexible option, and one you can keep growing after graduation.</dd>
+<dt>Google Drive or OneDrive</dt><dd>A shared folder with a clear landing document. Check the sharing settings so anyone with the link can view.</dd>
+<dt>Your school’s portfolio tool</dt><dd>Many learning management systems include one, such as Canvas Portfolium.</dd>
+</dl>
+<p>Whatever you choose, remove personal information you don’t want public, such as your home address or phone number, and get permission before including anything with classmates’ names or work.</p>
+<h2 id="reflect">3. Explain each piece</h2>
+<p>For each item, write a short reflection that answers:</p>
+<ul>
+<li><strong>What is it?</strong> The assignment and its audience and purpose.</li>
+<li><strong>What skills does it show?</strong> Name them in the words an employer would use: audience analysis, document design, primary research, persuasive writing.</li>
+<li><strong>How did you make it?</strong> Your process, from research and drafting to feedback and revision.</li>
+<li><strong>What did you change?</strong> What you revised for the portfolio, and why.</li>
+</ul>
+{box("Sample reflection",'<p><strong>Instructions: How to Save a Google Doc as a PDF</strong></p><p>These instructions were written for a general, nontechnical audience. They show my ability to break a task into single-action steps, use annotated screenshots, and anticipate where readers get stuck. I tested the first draft with a family member who had never used Google Docs; she couldn’t find the File menu, so I added a screenshot with an arrow. For the portfolio, I revised the purpose statement to include the time required and added alt text to every image, based on my instructor’s feedback.</p>',"specimen")}
+<h2 id="check">Self-check</h2>
+<ol class="questions">
+<li>Did you revise every piece based on feedback?</li>
+<li>Does each piece have a reflection naming the skills it shows and the process you used?</li>
+<li>Can someone who has never met you find their way around your portfolio easily?</li>
+<li>Have you removed private information and checked that every link and file opens?</li>
+</ol>
+{BACK}"""
+page("building-your-final-portfolio","Building Your Final Portfolio","How to revise your work with feedback, choose a portfolio platform, and write reflections that explain the skills and process behind each piece.",pf)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
@@ -1657,7 +1697,7 @@ units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","n
 ("Presenting and collaborating",[L("Working in Groups","working-in-groups"),L("Delivering Presentations","delivering-presentations")]),
 ("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Lab: Testing Your Résumé with an AI Tool","lab-testing-your-resume-with-ai"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
 ("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal","writing-a-formal-proposal"),L("Writing a Formal Report","writing-a-formal-report"),L("Lab: The Four Common Reports in Your Field","lab-four-common-reports")]),
-("Review",[L("Midterm Review","midterm-review")]),
+("Review and portfolio",[L("Midterm Review","midterm-review"),L("Building Your Final Portfolio","building-your-final-portfolio")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
 u='<div class="units">'+"".join(f'<h2>{n}</h2><ul>{"".join(i)}</ul>' for n,i in units)+'</div>'
 f="technical-writing/index.html"; s=open(f).read()
