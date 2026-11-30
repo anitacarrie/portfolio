@@ -801,11 +801,59 @@ br=f"""{CR}<h1>Designing a Brochure</h1>
 {BACK}"""
 page("designing-a-brochure","Designing a Brochure","How to plan and lay out a tri-fold brochure: topic, audience, benefits, panel layout, space, templates, and the Visual Design assignment.",br)
 
+
+# ---------------- Lab: peer review ----------------
+broch=('<div class="brochure" role="group" aria-label="Sample rough draft brochure">'
+'<p class="sidelabel">Outside</p><div class="bro-row">'
+'<section class="bp"><p class="pn">Panel 5</p><h4 class="f-imp">What Our Customers Say</h4><p>“Best groomer ever! My dog actually likes bath day now.” – Google review</p><p>“So convenient. I don’t have to leave work early anymore.” – Dana R.</p><div class="coupon">10% off your frist visit!</div></section>'
+'<section class="bp"><p class="pn">Panel 6</p><h4 class="f-imp">Contact Us</h4><p>Call: (740) 555-0142</p><p>www.pawsandgo.example</p><p>Serving central Ohio, Monday–Saturday</p></section>'
+'<section class="bp cover"><p class="pn">Panel 1 (cover)</p><h4 class="f-script">Paws &amp; Go</h4><p class="f-script small">Mobile Pet Grooming</p><div class="ph">[Photo: smiling dog in a bathtub]</div><p class="tiny">Paws &amp; Go is a mobile pet grooming company that was founded in 2025 by two friends who love animals and wanted to make grooming easier for busy pet owners in central Ohio, we come to your home in our fully equipped van and groom your dog or cat right in your driveway so you never have to sit in a waiting room or leave your pet in a kennel all day while you are at work.</p></section>'
+'</div><p class="sidelabel">Inside</p><div class="bro-row">'
+'<section class="bp"><p class="pn">Panel 2</p><h4 class="f-imp">Why Mobile Grooming?</h4><p><b>Is it less stressful for my pet?</b> Yes. Pets stay close to home, with no cages and no barking dogs.</p><p><b>Do I need to be home?</b> Only at the start and end of the appointment.</p><p><b>How long does it take?</b> Most grooms take 60 to 90 minutes.</p></section>'
+'<section class="bp"><p class="pn">Panel 3</p><h4 class="f-imp">Our Services</h4><ul><li>Bath and brush</li><li>Nail trimming</li><li>We also clean ears</li><li>Teeth brushing (cats and dogs)</li></ul><table class="mini"><tr><th scope="col">Pet size</th><th scope="col">Full groom</th></tr><tr><td>Small (under 20 lb)</td><td>$65</td></tr><tr><td>Medium (20–50 lb)</td><td>$80</td></tr><tr><td>Large (over 50 lb)</td><td>$95</td></tr><tr><td>Cats</td><td>$75</td></tr></table></section>'
+'<section class="bp"><p class="pn">Panel 4</p><h4 class="f-imp">Meet Our Groomers</h4><p class="tiny">Our groomers are certified and have over ten years of combined experience with all breeds, including large dogs, senior pets, and anxious animals. Every groomer completes pet first aid and CPR training and follows a strict cleaning protocol between every appointment, and our van is climate controlled with a hydraulic table and a warm-water tub, so your pet is comfortable in any season.</p><div class="ph">[Photo: groomer trimming a poodle]</div></section>'
+'</div></div>')
+fb=[
+("Cover hook","The name and photo idea are a strong start. The paragraph under the photo is too long for a cover, and it’s a run-on (comma splice after “central Ohio”). Try one short line instead, such as <em>Professional grooming, right in your driveway.</em>"),
+("General to specific","Yes. Panel 2 answers broad questions, and panels 3 and 4 get into services, prices, and groomers. This flow works."),
+("Fonts","There are three fonts: a script font for the name, a heavy display font for headings, and the body font. The script is hard to read at small sizes. Keep it for the logo only, and use one heading font throughout."),
+("Bold and large type","Headings stand out well. The text on panels 1 and 4 is so small it’s hard to read; cut words instead of shrinking the type."),
+("White space","Panels 2 and 6 have good breathing room. Panels 1 and 4 are crowded."),
+("Contact information","There’s a phone number and website, but no email address or service-area map. Many people would rather email than call."),
+("Back panels","The testimonials and coupon are a great idea. “Frist” should be “first.” The coupon also needs terms, such as an expiration date or code."),
+("Visuals and citations","The price table is clear and easy to read; give it a heading or caption. The two photos have no sources listed. Add citations on panel 6, as the assignment requires. The Google review quotation also needs a source."),
+("Unanswered questions","How do I book? Do you serve my town? What payment methods do you take? A short “How to book” section would answer all three."),
+("Errors and lists","The services list isn’t parallel. “We also clean ears” should match the others: <em>Ear cleaning</em>. Fix the run-on on the cover and the typo on the coupon."),
+("Other suggestions","This draft has a strong structure and a clear product. The biggest next step is cutting text on panels 1 and 4 so the brochure is easier to skim. Then add your citations on panel 6."),
+]
+fbhtml='<ol class="feedback">'+"".join(f"<li><strong>{a}.</strong> {b}</li>" for a,b in fb)+'</ol>'
+sheet=["Does the first page have a clear graphic and limited, general information that hooks the reader?","Does the brochure move from general to specific information?","Are appropriate fonts used, and not too many?","Is bold and large type used appropriately?","Is there enough white space, or too much?","Does the brochure include appropriate contact information, such as an email address and phone number?","Is the last page effective? Are there testimonials, coupons, or offers?","Are the visuals acceptable and clear? Are they cited where needed?","Does the brochure answer all your important questions about the product or service?","Are spelling and sentence errors avoided? Are lists parallel? Are bullets and numbers used correctly?","What other suggestions do you have?"]
+pr=f"""{CR}<h1>Lab: Peer Review of a Brochure Draft</h1>
+<p class="lede">Writers need readers. Feedback helps you judge how readable your work is and catch mistakes you can’t see on your own. Reviewing someone else’s draft helps too: you notice, as a reader, what works and what doesn’t, and you bring that back to your own writing.</p>
+<aside class="callout"><div class="kg-callout-text"><strong>Self-check.</strong> If you don’t have a classmate to trade drafts with, practice on the sample draft below. Write your own review using the editing sheet, then open the sample feedback and compare.</div></aside>
+<h2 id="feedback">Giving useful feedback</h2>
+<ul>
+<li><strong>Be specific.</strong> “Panel 4 is crowded” helps more than “It’s good.”</li>
+<li><strong>Start with what works,</strong> so the writer knows what to keep.</li>
+<li><strong>Suggest a next step,</strong> not just a problem. Point to a fix the writer can make.</li>
+<li><strong>Prioritize.</strong> Lead with the two or three changes that matter most, before commas and typos.</li>
+<li><strong>Respond as a reader.</strong> “I couldn’t find how to book” tells the writer exactly where you got lost.</li>
+</ul>
+<h2 id="sheet">Editing sheet for the Visual Design assignment</h2>
+<ol class="questions">{"".join(f"<li>{q}</li>" for q in sheet)}</ol>
+<h2 id="sample">Sample rough draft</h2>
+<p>Paws &amp; Go is a fictional business created for this lab. The draft is laid out as a tri-fold, with the outside and inside shown separately; photos are marked as placeholders.</p>
+{broch}
+<details><summary>Sample feedback: compare with your review</summary>{fbhtml}</details>
+<p>For the full assignment and design guidance, see <a href="/designing-a-brochure/">Designing a Brochure</a>.</p>
+{BACK}"""
+page("lab-peer-review-brochure","Lab: Peer Review of a Brochure Draft","A self-check lab: review a sample brochure rough draft with an editing sheet, then compare your feedback with a model review.",pr)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
 ("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
-("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Usability and Accessibility")]),
+("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Lab: Peer Review of a Brochure Draft","lab-peer-review-brochure"),L("Usability and Accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
 ("Getting the job",[L("Résumés and Cover Letters"),L("Preparing for the Interview")]),
 ("Research and persuasion",[L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),

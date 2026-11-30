@@ -116,3 +116,18 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .tw .row3>div{padding:12px;min-height:110px;border-left:1px dashed var(--soft);font-size:.9em;line-height:1.4}.tw .row3>div:first-child{border-left:0}
 .tw .row3 b{display:block;font:700 1.6em/1 Newsreader,Georgia,serif;margin-bottom:6px}
 .tw .row3 .cover{background:var(--lilac)}
+.tw .brochure{margin:1em 0 1.4em}.tw .brochure .sidelabel{font-weight:600;font-size:.9em;margin:.8em 0 6px}
+.tw .bro-row{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);border-radius:6px;overflow:hidden;background:#fffdf7;color:#1c1a24}
+.tw .bp{padding:14px;border-left:1px dashed #9a94ab;font-size:.85em;line-height:1.45}.tw .bp:first-child{border-left:0}
+.tw .bp .pn{font:600 .7rem/1 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#6b6680;margin:0 0 8px}
+.tw .bp h4{margin:0 0 8px;font-size:1.25em;color:#0f5e63}.tw .bp p{margin:.4em 0}.tw .bp ul{padding-left:1.2em;margin:.4em 0}
+.tw .f-imp{font-family:Impact,"Arial Black",sans-serif;font-weight:400;letter-spacing:.02em}
+.tw .f-script{font-family:"Brush Script MT","Segoe Script","Comic Sans MS",cursive;font-size:1.9em!important;font-weight:400;color:#0f5e63;margin:0}
+.tw .f-script.small{font-size:1.2em!important}
+.tw .bp .tiny{font-size:.78em;line-height:1.3}
+.tw .bp .ph{border:1px dashed #9a94ab;border-radius:6px;padding:16px 8px;text-align:center;color:#6b6680;font-style:italic;margin:8px 0;background:#f1eee6}
+.tw .bp.cover{background:#e8f4f2}
+.tw .coupon{border:2px dashed #c2410c;border-radius:6px;padding:8px;text-align:center;font-weight:700;margin-top:10px}
+.tw table.mini{font-size:.9em;margin-top:8px}.tw table.mini th,.tw table.mini td{padding:4px 6px;border-bottom:1px solid #d6d1c4;color:#1c1a24}.tw table.mini th{background:#e8f4f2}
+@media(max-width:700px){.tw .bro-row{grid-template-columns:1fr}.tw .bp{border-left:0;border-top:1px dashed #9a94ab}.tw .bp:first-child{border-top:0}}
+.tw ol.feedback li{margin:.6em 0}
