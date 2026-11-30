@@ -151,3 +151,6 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .tw ol.anatomy li::before{content:counter(part);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--jacket);color:#fff;font:700 15px/30px Inter,system-ui,sans-serif;text-align:center}
 .tw ol.anatomy .pt{font-weight:700;margin:0 0 4px}.tw ol.anatomy li p{margin:0}
 .tw ol.anatomy li::before{background:var(--link);color:var(--bg)}
+.tw .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:12px;margin:.8em 0}
+.tw .field{border:1px solid var(--line);border-radius:10px;padding:12px 14px}.tw .field h3{margin:0 0 6px;font-size:1.05em}
+.tw .field dl{margin:0}.tw .field dt{font-weight:600;font-size:.85em;color:var(--soft);margin-top:6px}.tw .field dd{margin:0;font-size:.95em}

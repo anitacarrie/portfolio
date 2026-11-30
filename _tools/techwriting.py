@@ -1501,11 +1501,45 @@ fr=f"""{CR}<h1>Writing a Formal Report</h1>
 <p>See <a href="/working-in-groups/">Working in Groups</a> and <a href="/evaluating-and-organizing-research/">Evaluating and Organizing Research</a>.</p></div>
 <h2 id="practice">Practice: which type of report?</h2>
 {rq}
+<p>To connect these types to your own career, try the <a href="/lab-four-common-reports/">Four Common Reports in Your Field</a> lab.</p>
 <h2 id="sources">Sources</h2>
 <p>This chapter is adapted from my course materials <em>Week Overview: Report Writing</em> and <em>Informal and Formal Reports</em>. The four report types and the nine-part structure follow Pfeiffer and Adkins.</p>
 <ul class="refs"><li>Pfeiffer, W. S., &amp; Adkins, K. A. (2012). <em>Technical communication fundamentals</em>. Pearson.</li></ul>
 {BACK}"""
 page("writing-a-formal-report","Writing a Formal Report","Informal and formal reports, four common report types, guidelines, the nine parts of a formal report, a sample executive summary, and the group Formal Report assignment.",fr)
+
+
+# ---------------- Lab: reports in your field ----------------
+ex=[("Nursing and health","Comparing two models of infusion pump on accuracy, safety alarms, and cost","Monthly update on a hospital unit’s fall-prevention initiative","Investigating why medication errors rose on the night shift","Recommending a new patient discharge checklist"),
+("Information technology","Deciding whether to repair or replace aging office laptops","Weekly status of a network upgrade","Finding the root cause of repeated email outages","Choosing between two help-desk ticketing systems"),
+("Business and accounting","Evaluating whether a point-of-sale system is worth its fees","Quarterly sales report to managers","Analyzing why customer returns increased","Recommending whether to open a second location"),
+("Criminal justice","Testing body-worn cameras for battery life and video quality","Progress on a community policing program","Studying why response times are longer in one district","Recommending a new evidence-tracking procedure"),
+("Early childhood education","Evaluating classroom tablets for durability and learning value","Periodic report to parents on a reading program","Analyzing why attendance drops on Fridays","Recommending a new curriculum"),
+("Engineering technology and trades","Comparing two welding machines on output and maintenance","Progress report on a construction project’s milestones","Investigating repeated failures of a production-line part","Recommending a preventive maintenance schedule")]
+lab4=["Equipment evaluation","Progress report","Problem analysis","Recommendation"]
+et='<div class="fields">'+"".join(f'<section class="field"><h3>{r[0]}</h3><dl>'+"".join(f"<dt>{lab4[k]}</dt><dd>{c}</dd>" for k,c in enumerate(r[1:]))+'</dl></section>' for r in ex)+'</div>'
+lr=f"""{CR}<h1>Lab: The Four Common Reports in Your Field</h1>
+<p class="lede">The four common report types show up in almost every career. This lab asks you to imagine where you’ll write, or read, each one in yours.</p>
+<aside class="callout"><div class="kg-callout-text"><strong>Self-check.</strong> Write your answers first, then open the examples to compare.</div></aside>
+<h2 id="types">The four reports</h2>
+<dl class="qualities">
+<dt>Equipment evaluations</dt><dd>Assess the performance, functionality, and cost-effectiveness of equipment or technology, often to decide whether to upgrade, replace, or keep it.</dd>
+<dt>Progress or periodic reports</dt><dd>Update stakeholders on ongoing projects or tasks, so they can track progress, spot challenges, and adjust.</dd>
+<dt>Problem analyses</dt><dd>Identify and understand the root cause of a problem, analyze its impact, and suggest possible solutions.</dd>
+<dt>Recommendation reports</dt><dd>Compare options for solving a problem, weigh their pros and cons, and make a well-supported recommendation.</dd>
+</dl>
+<h2 id="reflect">Reflect</h2>
+<ol class="questions">
+<li>For each of the four types, describe one report you might write or read in your field. Be specific: what would it evaluate, track, investigate, or recommend?</li>
+<li>Who would read each report, and what decision would it help them make?</li>
+<li>What kind of evidence would each report need: measurements, cost figures, interviews, observations, or something else?</li>
+<li>Which type do you expect to write most often in your career, and why?</li>
+</ol>
+<details><summary>Check your thinking: examples from different fields</summary>{et}
+<p>Notice that the types often connect: a problem analysis leads to a recommendation report, and a progress report tracks the recommendation once it’s adopted.</p></details>
+<p>See <a href="/writing-a-formal-report/#types">Four common types</a> in <em>Writing a Formal Report</em>.</p>
+{BACK}"""
+page("lab-four-common-reports","Lab: The Four Common Reports in Your Field","A self-check lab: connect equipment evaluations, progress reports, problem analyses, and recommendation reports to your own field.",lr)
 
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
@@ -1515,7 +1549,7 @@ units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","n
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email","letters-memos-and-email")]),
 ("Presenting and collaborating",[L("Working in Groups","working-in-groups"),L("Delivering Presentations","delivering-presentations")]),
 ("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Lab: Testing Your Résumé with an AI Tool","lab-testing-your-resume-with-ai"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
-("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report","writing-a-formal-report")]),
+("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report","writing-a-formal-report"),L("Lab: The Four Common Reports in Your Field","lab-four-common-reports")]),
 ("Review",[L("Midterm Review","midterm-review")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
 u='<div class="units">'+"".join(f'<h2>{n}</h2><ul>{"".join(i)}</ul>' for n,i in units)+'</div>'
