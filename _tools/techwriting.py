@@ -1601,7 +1601,7 @@ fp=f"""{CR}<h1>Writing a Formal Proposal</h1>
 <p>For informal proposals, see <a href="/letters-memos-and-email/#proposals">Letters, Memos, and Email</a>.</p>
 <h2 id="vs">Reports and proposals compared</h2>
 <p>You might write a report that evaluates a product and a proposal to adopt it. The topic is the same, but every section of the proposal is aimed at persuasion.</p>
-{pair('<p><strong>Report</strong></p><p>Purpose: inform and analyze.</p><p>Discussion: what we found, presented objectively.</p><p>Conclusion: what the findings mean and what we recommend.</p>','<p><strong>Proposal</strong></p><p>Purpose: persuade readers to act.</p><p>Discussion: why this solution is the right one, how it will work, and what it will cost.</p><p>Conclusion: a clear call to adopt the proposal, and the benefits of doing so.</p>',"Formal report","Formal proposal")}
+<div class="pair"><div class="ex specimen"><p class="tag">Formal report</p><p><strong>Report</strong></p><p>Purpose: inform and analyze.</p><p>Discussion: what we found, presented objectively.</p><p>Conclusion: what the findings mean and what we recommend.</p></div><div class="ex specimen"><p class="tag">Formal proposal</p><p><strong>Proposal</strong></p><p>Purpose: persuade readers to act.</p><p>Discussion: why this solution is the right one, how it will work, and what it will cost.</p><p>Conclusion: a clear call to adopt the proposal, and the benefits of doing so.</p></div></div>
 <h2 id="parts">The nine parts, tuned for persuasion</h2>
 <p>The parts are the same as in a <a href="/writing-a-formal-report/#parts">formal report</a>. Here’s what changes:</p>
 <dl class="qualities">
