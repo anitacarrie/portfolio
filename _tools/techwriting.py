@@ -1433,6 +1433,80 @@ mid=f"""{CR}<h1>Midterm Review</h1>
 {BACK}"""
 page("midterm-review","Midterm Review","Fifteen self-check questions covering the first half of the Technical Writing textbook, with sample answers and links to each topic.",mid)
 
+
+# ---------------- Formal report ----------------
+types=[("Equipment evaluation","Assesses the performance, condition, cost, and value of equipment or software","Purpose and equipment description; performance data from tests and observation; costs, including purchase, maintenance, energy, and repairs; strengths, weaknesses, and a recommendation to keep, repair, upgrade, or replace"),
+("Progress or periodic report","Updates stakeholders on a project at regular intervals, such as weekly or monthly","Timeline and milestones; work completed and in progress; who did what; measures of progress; problems encountered and how they were handled; next steps"),
+("Problem analysis","Investigates a specific problem to find its root causes","A clear definition and scope of the problem; evidence gathered from data, interviews, or documents; analysis of causes; possible solutions and how to judge them"),
+("Recommendation report","Argues for a specific course of action, often after a problem analysis","Problem statement; analysis of options with pros and cons; specific, actionable recommendations; an implementation plan with timeline, resources, and risks")]
+tt='<div class="tablewrap"><table><caption>Four common types of reports</caption><thead><tr><th scope="col">Type</th><th scope="col">Purpose</th><th scope="col">Usually includes</th></tr></thead><tbody>'+"".join(f'<tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>' for a,b,c in types)+'</tbody></table></div>'
+parts=[("cover","Cover or title page","The report’s title, the authors, the date, and the organization or the reader it’s prepared for. If you’re given a template, follow it; it may differ from APA."),
+("transmittal","Letter or memo of transmittal","A short cover note that hands the report to its reader. Use a memo for internal readers and a letter for external ones. Place it right after the cover page, state the report’s purpose and one major finding, thank anyone who helped, and follow normal memo or letter conventions."),
+("toc","Table of contents","An outline of the report with page numbers, so readers can jump to what they need. Keep it readable, use parallel wording for entries, consider leaving out low-level headings, list the appendices, and proofread it against the final page numbers."),
+("illustrations","List of illustrations","The number, title, and page of every table and figure."),
+("summary","Executive summary","A one-page overview for busy readers, often the only page a decision-maker reads. It must make sense on its own: no jargon, no references to the body, only the most important findings, conclusions, and recommendations, in paragraph form. Write it last."),
+("intro","Introduction","The report’s purpose, a description of the project, its scope (what is and isn’t covered), and, if helpful, a preview of how the report is organized."),
+("discussion","Discussion sections","The heart of the report: methods, findings, and analysis. Move logically from facts to interpretation, use frequent headings and subheadings, break up long paragraphs with lists and visuals, and move excessive detail to an appendix."),
+("conclusions","Conclusions and recommendations","What the findings mean, and what the reader should do. Make each recommendation specific and actionable, and tie it to a finding."),
+("end","End material","References, appendices, and a glossary if needed. Raw data, survey questions, and interview transcripts belong here.")]
+pl='<ol class="anatomy">'+"".join(f'<li id="{k}"><p class="pt">{t}</p><p>{d}</p></li>' for k,t,d in parts)+'</ol>'
+rtypes=[("Each month, a clinic manager reports how far along the new scheduling system rollout is, what’s finished, and what’s behind.","Progress or periodic report"),
+("A lab tests two models of 3D printer for speed, print quality, and maintenance cost to decide which to keep.","Equipment evaluation"),
+("Customer complaints doubled last quarter, and the support team investigates why.","Problem analysis"),
+("After studying three tutoring platforms, a committee argues for adopting one and explains how to roll it out.","Recommendation report")]
+rq='<ol class="quiz">'+"".join(f'<li><p>{a}</p><details><summary>Which type?</summary><p><strong>{b}.</strong></p></details></li>' for a,b in rtypes)+'</ol>'
+fr=f"""{CR}<h1>Writing a Formal Report</h1>
+<p class="lede">A report presents information in a structured, organized way so that readers can understand a situation and make decisions. Reports inform, analyze, and persuade, and they’re among the most important documents in any workplace, from a one-page weekly update to a long study with recommendations.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#informal">Informal and formal reports</a></li><li><a href="#types">Four common types</a></li><li><a href="#guidelines">Guidelines for every report</a></li><li><a href="#principles">Three principles of formal reports</a></li><li><a href="#parts">The nine parts of a formal report</a></li><li><a href="#sample">Sample executive summary</a></li><li><a href="#assignment">Assignment</a></li><li><a href="#practice">Practice</a></li></ol></div>
+<h2 id="informal">Informal and formal reports</h2>
+<div class="tablewrap"><table><caption>Informal and formal reports compared</caption><thead><tr><th scope="col"></th><th scope="col">Informal report</th><th scope="col">Formal report</th></tr></thead><tbody>
+<tr><th scope="row">Length</th><td>Short, often one to three pages</td><td>Longer, often six to ten pages or more</td></tr>
+<tr><th scope="row">Format</th><td>Memo, letter, or email</td><td>Nine distinct parts, from cover page to appendices</td></tr>
+<tr><th scope="row">Scope</th><td>One specific topic or update</td><td>A complex project, often for readers with different levels of technical knowledge</td></tr>
+<tr><th scope="row">Tone</th><td>Direct and conversational, but still professional</td><td>Objective and formal: no slang or contractions, and opinions clearly labeled as conclusions</td></tr>
+<tr><th scope="row">Readers</th><td>Usually inside the organization</td><td>Inside or outside the organization, such as executives, clients, investors, or agencies</td></tr>
+<tr><th scope="row">Examples</th><td>Weekly status updates, meeting minutes, short trip reports</td><td>Feasibility studies, annual reports, research and recommendation reports</td></tr>
+</tbody></table></div>
+<h2 id="types">Four common types</h2>
+{tt}
+<h2 id="guidelines">Guidelines for every report</h2>
+<ol>
+<li><strong>Plan before you write.</strong> Define your purpose, your readers, and what they expect, and build a detailed outline.</li>
+<li><strong>Separate fact from opinion.</strong> Move logically from findings, to conclusions, to recommendations, and make it clear which is which.</li>
+<li><strong>Make the text easy to read</strong> with headings, lists, and white space.</li>
+<li><strong>Use visuals to clarify and persuade:</strong> tables for exact values, charts for trends and comparisons, diagrams for processes. See <a href="/document-design-and-visuals/">Document Design and Visuals</a>.</li>
+<li><strong>Edit carefully:</strong> first for clarity and organization, then for conciseness, then for style-guide consistency, and finally for spelling and grammar. Have someone else read it too.</li>
+</ol>
+<h2 id="principles">Three principles of formal reports</h2>
+<dl class="qualities">
+<dt>Write different parts for different readers</dt><dd>An executive may read only the executive summary; a technical specialist may go straight to the discussion and appendices. Each part should serve the reader most likely to use it.</dd>
+<dt>Put important information first</dt><dd>Key findings and recommendations should be easy to find, in the executive summary and again at the start of the conclusions.</dd>
+<dt>Repeat key points when necessary</dt><dd>Because readers skip around, it’s fine for the most important points to appear in more than one part.</dd>
+</dl>
+<h2 id="parts">The nine parts of a formal report</h2>
+{pl}
+<h2 id="sample">Sample executive summary</h2>
+<p>This example is fictional. Notice that it stands on its own: no jargon, no references to sections of the report, and only the most important findings and recommendations.</p>
+<div class="letter"><p><strong>Executive Summary</strong></p>
+<p>Our team evaluated StudyBuddy, a free mobile app that helps college students plan study time, to decide whether the college should recommend it to new students. Each team member used a different research method: a survey of 42 students, interviews with five frequent users, a two-week diary study of our own use, and a feature comparison with two competing apps.</p>
+<p>Students found StudyBuddy’s reminders useful, and most survey respondents who tried it kept using it for at least two weeks. However, the app does not sync with the college’s learning management system, so students must enter every due date by hand, which was the most common complaint in both the survey and the interviews.</p>
+<p>We recommend that the college list StudyBuddy as one optional planning tool in new-student orientation, alongside instructions for entering due dates, and that it revisit the recommendation if the app adds calendar syncing.</p></div>
+<h2 id="assignment">Assignment: Formal Report (group)</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>With your group, write a formal report of seven to nine pages, for an internal audience, that includes all nine parts. Investigate one mobile or web application (an app, not a website), and have each member use a different primary research method on it, such as a survey, interviews, observation, or a feature comparison. This is not a usability study. Cite all outside sources.</p>
+<div class="tablewrap"><table class="words"><caption>Suggested page plan</caption><thead><tr><th scope="col">Part</th><th scope="col">Page</th></tr></thead><tbody>
+<tr><td>Cover or title page</td><td>1</td></tr><tr><td>Memo of transmittal</td><td>2</td></tr><tr><td>Table of contents</td><td>3</td></tr><tr><td>List of illustrations</td><td>4</td></tr><tr><td>Executive summary (write it last)</td><td>5</td></tr><tr><td>Introduction</td><td>6</td></tr><tr><td>Discussion sections (at least two pages)</td><td>7–8</td></tr><tr><td>Conclusions and recommendations</td><td>9</td></tr><tr><td>End material: references (usually APA, or the style your style guide specifies) and appendices</td><td>10</td></tr>
+</tbody></table></div>
+<p>See <a href="/working-in-groups/">Working in Groups</a> and <a href="/evaluating-and-organizing-research/">Evaluating and Organizing Research</a>.</p></div>
+<h2 id="practice">Practice: which type of report?</h2>
+{rq}
+<h2 id="sources">Sources</h2>
+<p>This chapter is adapted from my course materials <em>Week Overview: Report Writing</em> and <em>Informal and Formal Reports</em>. The four report types and the nine-part structure follow Pfeiffer and Adkins.</p>
+<ul class="refs"><li>Pfeiffer, W. S., &amp; Adkins, K. A. (2012). <em>Technical communication fundamentals</em>. Pearson.</li></ul>
+{BACK}"""
+page("writing-a-formal-report","Writing a Formal Report","Informal and formal reports, four common report types, guidelines, the nine parts of a formal report, a sample executive summary, and the group Formal Report assignment.",fr)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
@@ -1441,7 +1515,7 @@ units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","n
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email","letters-memos-and-email")]),
 ("Presenting and collaborating",[L("Working in Groups","working-in-groups"),L("Delivering Presentations","delivering-presentations")]),
 ("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Lab: Testing Your Résumé with an AI Tool","lab-testing-your-resume-with-ai"),L("Preparing for the Interview","preparing-for-the-interview"),L("Lab: What Not to Do in an Interview","lab-what-not-to-do-in-an-interview")]),
-("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),
+("Research and persuasion",[L("Evaluating and Organizing Research","evaluating-and-organizing-research"),L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report","writing-a-formal-report")]),
 ("Review",[L("Midterm Review","midterm-review")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
 u='<div class="units">'+"".join(f'<h2>{n}</h2><ul>{"".join(i)}</ul>' for n,i in units)+'</div>'

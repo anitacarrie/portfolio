@@ -146,3 +146,8 @@ nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text
 .tw .slide{aspect-ratio:16/9;border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;overflow:hidden}
 .tw .slide.bad{background:#fff;border:1px solid #ccc}.tw .slide.bad .st{font:700 15px/1.2 "Times New Roman",serif;color:#999;margin:0 0 6px}.tw .slide.bad .sb{font:11px/1.35 "Times New Roman",serif;color:#aaa;margin:0}
 .tw .slide.good{background:#2b2350;color:#fff;justify-content:center}.tw .slide.good .st{font:700 20px/1.2 Inter,system-ui,sans-serif;margin:0 0 8px}.tw .slide.good .big{font:700 44px/1 Inter,system-ui,sans-serif;color:#ffb4a3;margin:0}.tw .slide.good .sb2{font:18px/1.3 Inter,system-ui,sans-serif;margin:4px 0 0}
+.tw ol.anatomy{list-style:none;padding:0;counter-reset:part;margin:1em 0}
+.tw ol.anatomy li{counter-increment:part;position:relative;border:1px solid var(--line);border-radius:10px;padding:12px 16px 12px 58px;margin:0 0 10px}
+.tw ol.anatomy li::before{content:counter(part);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--jacket);color:#fff;font:700 15px/30px Inter,system-ui,sans-serif;text-align:center}
+.tw ol.anatomy .pt{font-weight:700;margin:0 0 4px}.tw ol.anatomy li p{margin:0}
+.tw ol.anatomy li::before{background:var(--link);color:var(--bg)}
