@@ -849,13 +849,181 @@ pr=f"""{CR}<h1>Lab: Peer Review of a Brochure Draft</h1>
 {BACK}"""
 page("lab-peer-review-brochure","Lab: Peer Review of a Brochure Draft","A self-check lab: review a sample brochure rough draft with an editing sheet, then compare your feedback with a model review.",pr)
 
+
+# ---------------- Resumes and cover letters ----------------
+letter='''<div class="letter" role="group" aria-label="Sample cover letter">
+<p>Jordan Ramirez<br>123 Elm Street<br>Newark, OH 43055<br>(740) 555-0188 · jordan.ramirez@email.example</p>
+<p>March 3, 2027</p>
+<p>Ms. Taylor Brooks<br>IT Services Manager<br>Riverbend Health Systems<br>400 River Road<br>Columbus, OH 43215</p>
+<p>Dear Ms. Brooks:</p>
+<p>I’m applying for the IT Support Technician position posted on Riverbend Health Systems’ careers page. I will graduate in May with an associate degree in information technology, and I’d bring two years of hands-on help-desk experience and a commitment to clear, patient communication with the people I support.</p>
+<p>Your posting asks for someone who can troubleshoot hardware and software issues and explain solutions to nontechnical staff. As a student help-desk assistant at my college, I resolve about 30 tickets a week, from password resets to classroom projector failures, and I wrote a set of illustrated how-to guides that reduced repeat calls about our learning management system. I also hold the CompTIA A+ certification.</p>
+<p>I’m especially interested in Riverbend because of your recent move to a single electronic health record system. Supporting clinicians through a change like that takes both technical skill and patience, and I enjoy helping people get comfortable with new technology.</p>
+<p>My résumé is enclosed. I’d welcome the chance to talk about how I can support your team, and I can be reached at (740) 555-0188 or jordan.ramirez@email.example. Thank you for your time and consideration.</p>
+<p>Sincerely,</p>
+<p class="sig">Jordan Ramirez</p>
+<p>Enclosure: Résumé</p>
+</div>'''
+rc=f"""{CR}<h1>Résumés and Cover Letters</h1>
+<p class="lede">A résumé and cover letter are persuasive technical documents with one audience, a hiring manager, and one purpose: to get you an interview. Like any technical document, they work best when they’re written for a specific reader, organized so that reader can scan them, and backed by concrete evidence.</p>
+<div class="toc" role="navigation" aria-label="In this chapter"><p><strong>In this chapter</strong></p><ol>
+<li><a href="#posting">Start with the job posting</a></li><li><a href="#resume">Writing your résumé</a></li><li><a href="#letter">Writing your cover letter</a></li><li><a href="#sample">Sample cover letter</a></li><li><a href="#social">Your online presence</a></li><li><a href="#assignment">Assignment</a></li><li><a href="#check">Self-check</a></li><li><a href="#reading">Further reading</a></li></ol></div>
+
+<h2 id="posting">Start with the job posting</h2>
+<p>Generic application materials get generic results. Find a real posting for the kind of job you want after graduation, on a general job site, in a publication for your field, or on a company’s careers page, and treat it as your audience analysis.</p>
+<ul>
+<li><strong>Highlight the requirements</strong>: degrees, certifications, software, and skills.</li>
+<li><strong>Note the repeated words.</strong> If the posting says “customer-focused” three times, the employer cares about it. Many employers also use applicant tracking software that scans for these terms.</li>
+<li><strong>Research the field.</strong> The U.S. Bureau of Labor Statistics’ <a href="https://www.bls.gov/ooh/">Occupational Outlook Handbook</a> describes what people in hundreds of occupations do, the education they need, typical pay, and job outlook.</li>
+<li><strong>Match your evidence</strong> to each requirement before you start writing.</li>
+</ul>
+
+<h2 id="resume">Writing your résumé</h2>
+<p>A résumé is a one-page summary of your qualifications, or two pages if you have extensive relevant experience. Hiring managers often skim it in seconds, so design it for scanning.</p>
+<h3 id="sections">Sections</h3>
+<dl class="qualities">
+<dt>Contact information</dt><dd>Name, phone, professional email address, city and state, and a LinkedIn profile if you have one. You don’t need a full street address.</dd>
+<dt>Summary (optional)</dt><dd>Two or three lines tailored to the job: who you are professionally and what you offer.</dd>
+<dt>Education</dt><dd>Degree, school, and graduation date (or expected date). Put this first if you’re a student or recent graduate.</dd>
+<dt>Experience</dt><dd>Job title, employer, location, and dates, with three to five bullets per position, most recent first. Internships, clinicals, and volunteer work count.</dd>
+<dt>Skills</dt><dd>Technical skills, software, languages, and certifications that match the posting.</dd>
+</dl>
+<h3 id="bullets">Write strong bullets</h3>
+<ul>
+<li><strong>Start with an action verb</strong>: <em>resolved</em>, <em>trained</em>, <em>designed</em>, <em>reduced</em>. Skip “Responsible for.”</li>
+<li><strong>Show results, with numbers when you can.</strong> <em>Trained 12 new cashiers on the point-of-sale system</em> says more than <em>Helped with training</em>.</li>
+<li><strong>Keep bullets parallel</strong>: past tense for past jobs, present tense for your current one.</li>
+<li><strong>Tailor</strong> the order and wording of bullets to each posting.</li>
+</ul>
+{pair('<p>Responsible for answering phones and helping customers with problems.</p>','<p>Resolved an average of 40 customer calls a day, earning a 96% satisfaction rating.</p>',"Weak bullet","Strong bullet")}
+<h3 id="format">Format</h3>
+<ul>
+<li>Use one readable font, 10 to 12 points, with clear headings and consistent spacing.</li>
+<li>Skip photos, graphics, and text boxes, which many applicant tracking systems can’t read.</li>
+<li>Leave off references, “References available upon request,” and personal details such as age or marital status.</li>
+<li>Save and send it as a PDF unless the employer asks for another format, and give the file a professional name: <em>Ramirez_Jordan_Resume.pdf</em>.</li>
+</ul>
+
+<h2 id="letter">Writing your cover letter</h2>
+<p>Your cover letter connects your résumé to this specific job. It should never be a form letter: name the company and the position, and show that you understand what they need.</p>
+<h3 id="block">Business letter format</h3>
+<p>Use full block format, with every line starting at the left margin, single spacing, and a blank line between parts:</p>
+<ol>
+<li>Your contact information</li>
+<li>Date</li>
+<li>Employer’s name, title, company, and address</li>
+<li>Salutation, followed by a colon: <em>Dear Ms. Brooks:</em> If you can’t find a name, use <em>Dear Hiring Manager:</em></li>
+<li>Body paragraphs</li>
+<li>Closing (<em>Sincerely,</em>), with room for a signature, then your typed name</li>
+<li><em>Enclosure: Résumé</em></li>
+</ol>
+<h3 id="body">The body</h3>
+<dl class="qualities">
+<dt>Opening</dt><dd>Name the position and where you found it, and give a one-sentence preview of why you’re a strong fit.</dd>
+<dt>Middle</dt><dd>One or two paragraphs that match the employer’s top requirements to your best evidence. Tell a short, specific story instead of repeating your résumé.</dd>
+<dt>Why this employer</dt><dd>Show you’ve done your research: something about the company’s work, values, or recent news that draws you to it.</dd>
+<dt>Closing</dt><dd>Mention your enclosed résumé, ask for an interview, give your contact information, and thank the reader.</dd>
+</dl>
+<p>Keep it to one page, and proofread it twice. A typo in a cover letter suggests you’ll be careless on the job.</p>
+
+<h2 id="sample">Sample cover letter</h2>
+<p>The applicant, company, and contact details below are fictional.</p>
+{letter}
+
+<h2 id="social">Your online presence</h2>
+<p>Employers often look beyond your résumé, and what they find online can help or hurt you. Smith (2013), writing for <em>Forbes</em>, described social media as a two-way street: job seekers can use it to research employers and hear about openings, while employers use it to get a sense of candidates beyond their application materials. The platforms have changed since then, but the advice holds up.</p>
+<ul>
+<li>Search for your own name and see what an employer would find.</li>
+<li>Review your privacy settings, and remove posts you wouldn’t want a hiring manager to see.</li>
+<li>Build a LinkedIn profile that matches your résumé, with a professional photo.</li>
+<li>Use a professional email address, such as your name, not a nickname.</li>
+</ul>
+
+<h2 id="assignment">Assignment: Cover Letter, Résumé, and Mock Interview</h2>
+<div class="ex"><p class="tag">Assignment</p>
+<p>Write a cover letter and résumé tailored to a specific job posting in the field you plan to work in after graduation. You may use a single posting or combine a few very similar ones. The person you address and the company may be placeholders, but use real information about yourself, so you can reuse and adapt the materials later.</p>
+<ul>
+<li>The cover letter must name a specific company and position, avoid generic language, and follow business letter format.</li>
+<li>The résumé must be tailored to the employer’s needs.</li>
+<li>After you finish both, complete a 20-minute mock interview with your instructor. Bring your materials and dress as you would for a real interview. You’ll be asked questions from instructors in your field along with common general questions, and you’ll receive feedback on your performance. See <a href="/preparing-for-the-interview/">Preparing for the Interview</a>.</li>
+</ul></div>
+
+<h2 id="check">Self-check</h2>
+<ol class="questions">
+<li>Could your cover letter be sent to any other company without changes? If so, it isn’t tailored enough.</li>
+<li>Does every major requirement in the posting appear somewhere in your materials?</li>
+<li>Does every résumé bullet start with an action verb, and do at least half include a number or result?</li>
+<li>Would your résumé make sense to someone who skimmed it for ten seconds?</li>
+<li>Did someone else proofread both documents?</li>
+</ol>
+
+<h2 id="reading">Further reading</h2>
+<ul class="refs">
+<li>Bureau of Labor Statistics. (n.d.). <em>Occupational outlook handbook</em>. U.S. Department of Labor. <a href="https://www.bls.gov/ooh/">https://www.bls.gov/ooh/</a></li>
+<li>Monster. (n.d.). <em>How to write a resume: Resume tips</em>. <a href="https://www.monster.com/career-advice/article/how-to-write-a-resume">https://www.monster.com/career-advice/article/how-to-write-a-resume</a></li>
+<li>Smith, J. (2013, April 16). How social media can help (or hurt) you in your job search. <em>Forbes</em>. <a href="https://www.forbes.com/sites/jacquelynsmith/2013/04/16/how-social-media-can-help-or-hurt-your-job-search/">https://www.forbes.com/sites/jacquelynsmith/2013/04/16/how-social-media-can-help-or-hurt-your-job-search/</a></li>
+<li>The Muse. (n.d.). <em>185+ action verbs that will majorly impress hiring managers</em>. <a href="https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome">https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome</a></li>
+</ul>
+{BACK}"""
+page("resumes-and-cover-letters","Résumés and Cover Letters","How to tailor a résumé and cover letter to a job posting, with résumé sections, strong bullets, business letter format, a sample cover letter, and the assignment.",rc)
+
+# ---------------- Interview ----------------
+iv=f"""{CR}<h1>Preparing for the Interview</h1>
+<p class="lede">An interview is a conversation with a purpose: the employer wants to know whether you can do the job and fit the team, and you want to know whether the job fits you. Preparation is what lets you have that conversation calmly.</p>
+<h2 id="research">Before the interview</h2>
+<ul>
+<li><strong>Research the employer</strong>: what they do, who they serve, recent news, and their values.</li>
+<li><strong>Reread the posting and your own materials.</strong> Be ready to talk about anything on your résumé.</li>
+<li><strong>Prepare examples</strong> that show the skills the posting asks for.</li>
+<li><strong>Prepare two or three questions</strong> to ask the interviewer.</li>
+<li><strong>Plan the logistics</strong>: the route or video link, what you’ll wear, and copies of your résumé. Arrive, or log in, ten minutes early.</li>
+</ul>
+<h2 id="star">Answering with STAR</h2>
+<p>Many interview questions ask about past experience: <em>Tell me about a time you…</em> The STAR method keeps answers focused:</p>
+<dl class="qualities">
+<dt>Situation</dt><dd>Set the scene briefly.</dd>
+<dt>Task</dt><dd>Explain what you needed to do.</dd>
+<dt>Action</dt><dd>Describe what <em>you</em> did. This is the longest part.</dd>
+<dt>Result</dt><dd>Share the outcome, with a number if you have one, and what you learned.</dd>
+</dl>
+{box("Sample STAR answer",'<p><strong>Question:</strong> Tell me about a time you dealt with a frustrated customer.</p><p><strong>Situation:</strong> At my help-desk job, a professor called ten minutes before class because her projector wouldn’t connect. <strong>Task:</strong> I needed to get her presenting before students arrived. <strong>Action:</strong> I stayed calm, walked her through switching the display input over the phone, and when that didn’t work, brought a spare adapter to her room. <strong>Result:</strong> She started class on time, and afterward I added a one-page projector guide to every classroom, which cut those calls noticeably.</p>',"after")}
+<h2 id="questions">Common questions to practice</h2>
+<ul>
+<li>Tell me about yourself. (Your <a href="/lab-elevator-pitch/">elevator pitch</a> is a good starting point.)</li>
+<li>Why do you want this job, and why here?</li>
+<li>What are your greatest strengths? What’s one area you’re working to improve?</li>
+<li>Tell me about a time you worked on a team, solved a problem, or made a mistake.</li>
+<li>Where do you see yourself in five years?</li>
+<li>Do you have any questions for us?</li>
+</ul>
+<h2 id="during">During the interview</h2>
+<ul>
+<li>Dress one step more formally than the workplace’s everyday dress.</li>
+<li>Bring copies of your résumé and cover letter.</li>
+<li>Listen to the whole question, and take a moment to think before you answer.</li>
+<li>Be specific and honest. If you don’t know something, say how you’d find out.</li>
+<li>For video interviews, test your camera, microphone, and lighting beforehand, and look at the camera when you speak.</li>
+</ul>
+<h2 id="after">After the interview</h2>
+<p>Send a short thank-you email within a day. Thank the interviewer by name, mention something specific from your conversation, and restate your interest in the position.</p>
+<h2 id="mock">The mock interview</h2>
+<p>In this course, you’ll complete a 20-minute mock interview with your instructor after writing your cover letter and résumé. Treat it like the real thing: bring your materials, dress for an interview, and expect questions from instructors in your field as well as common general questions. You’ll get feedback on your performance, which is the point of practicing where the stakes are low.</p>
+<h2 id="check">Self-check</h2>
+<ol class="questions">
+<li>Can you answer “Tell me about yourself” in under a minute?</li>
+<li>Do you have a STAR story ready for teamwork, problem solving, and a mistake you learned from?</li>
+<li>What two questions will you ask the interviewer?</li>
+</ol>
+{BACK}"""
+page("preparing-for-the-interview","Preparing for the Interview","How to prepare for a job interview: research, the STAR method, common questions, video interviews, thank-you notes, and the mock interview.",iv)
+
 # ---------------- Landing page outline ----------------
 L=lambda t,s=None: f'<li><a href="/{s}/">{t}</a></li>' if s else f'<li class="planned">{t}</li>'
 units=[("Getting started",[L("Netiquette: A Crash Course in Online Etiquette","netiquette"),L("Lab: Following Someone Else’s Instructions","lab-following-instructions"),L("Lab: Your Elevator Pitch","lab-elevator-pitch")]),
 ("Foundations",[L("Technical Writing: The Art of Clarity","technical-writing-the-art-of-clarity"),L("Style in Technical Writing","style-in-technical-writing"),L("Audience, Purpose, and Context"),L("Lab: Instructions for Two Audiences","lab-instructions-for-two-audiences"),L("Building Your Own Style Guide","building-your-own-style-guide")]),
 ("Designing documents",[L("Document Design and Visuals","document-design-and-visuals"),L("Designing a Brochure","designing-a-brochure"),L("Lab: Peer Review of a Brochure Draft","lab-peer-review-brochure"),L("Usability and Accessibility")]),
 ("Everyday workplace writing",[L("Writing Instructions","writing-instructions"),L("Letters, Memos, and Email")]),
-("Getting the job",[L("Résumés and Cover Letters"),L("Preparing for the Interview")]),
+("Getting the job",[L("Résumés and Cover Letters","resumes-and-cover-letters"),L("Preparing for the Interview","preparing-for-the-interview")]),
 ("Research and persuasion",[L("Citing Sources and Avoiding Plagiarism","citing-sources-and-avoiding-plagiarism"),L("Primary Research Methods"),L("Writing a Formal Proposal"),L("Writing a Formal Report")]),
 ("The writing process and AI",[L("I Shouldn’t Be Able to Tell You Used AI","i-shouldnt-be-able-to-tell-you-used-ai"),L("Showing Your Process: Drafts and Authorship Tracking")])]
 u='<div class="units">'+"".join(f'<h2>{n}</h2><ul>{"".join(i)}</ul>' for n,i in units)+'</div>'
